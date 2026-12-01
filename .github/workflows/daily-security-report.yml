@@ -152,9 +152,9 @@ jobs:
       - name: Detect email configuration
         env:
           MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
-          MAIL_APP_PASSWORD: ${{ secrets.MAIL_APP_PASSWORD }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
         run: |
-          if [ -n "$MAIL_USERNAME" ] && [ -n "$MAIL_APP_PASSWORD" ]; then
+          if [ -n "$MAIL_USERNAME" ] && [ -n "$MAIL_PASSWORD" ]; then
             echo "MAIL_CONFIGURED=true" >> "$GITHUB_ENV"
           else
             echo "MAIL_CONFIGURED=false" >> "$GITHUB_ENV"
@@ -169,7 +169,7 @@ jobs:
           from pathlib import Path
 
           user = os.environ['MAIL_USERNAME']
-          pwd = os.environ['MAIL_APP_PASSWORD']
+          pwd = os.environ['MAIL_PASSWORD']
           msg = EmailMessage()
           msg['Subject'] = 'Daily Security Report - SMC Computer Supervisor Exam Prep'
           msg['From'] = user
@@ -184,9 +184,9 @@ jobs:
           PY
         env:
           MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
-          MAIL_APP_PASSWORD: ${{ secrets.MAIL_APP_PASSWORD }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
 
       - name: Email not configured notice
         if: env.MAIL_CONFIGURED != 'true'
         run: |
-          echo "::warning::Email delivery pending: set MAIL_USERNAME and MAIL_APP_PASSWORD repository secrets (Gmail app password). Reports are stored as workflow artifacts until configured."
+          echo "::warning::Email delivery pending: set MAIL_USERNAME and MAIL_PASSWORD repository secrets (Gmail app password). Reports are stored as workflow artifacts until configured."
