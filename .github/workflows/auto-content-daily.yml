@@ -1,0 +1,129 @@
+name: Daily Auto Content (Jobs + MCQs + GK)
+
+on:
+  push:
+    branches: [feature/futuristic-upgrade]
+  schedule:
+    - cron: '15 2 * * *'  # 07:45 IST daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-content-daily
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch new SMC/OJAS job posts
+        run: |
+          mkdir -p /tmp/jobs
+          # Official SMC recruitment page
+          curl -fsSL --max-time 30 'https://www.suratmunicipal.gov.in/information/recruitment' \
+            -A 'Mozilla/5.0 (compatible; SMC-Prep-Bot/1.0)' -o /tmp/jobs/smc.html || echo 'SMC fetch failed'
+          # OJAS Gujarat job list
+          curl -fsSL --max-time 30 'https://ojas.gujarat.gov.in/' \
+            -A 'Mozilla/5.0 (compatible; SMC-Prep-Bot/1.0)' -o /tmp/jobs/ojas.html || echo 'OJAS fetch failed'
+          ls -la /tmp/jobs
+
+      - name: Parse and extract new postings
+        run: |
+          python3 - <<'PY'
+          import re, json, datetime
+          from pathlib import Path
+          import html
+
+          today = datetime.date.today().isoformat()
+          out = []
+
+          smc = Path('/tmp/jobs/smc.html')
+          if smc.exists():
+              text = smc.read_text(encoding='utf-8', errors='replace')
+              # Extract anchor links with recruitment-looking text
+              for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>([^<]{5,120})</a>', text):
+                  url, label = m.group(1), html.unescape(m.group(2)).strip()
+                  if re.search(r'recruit|post|bharti|vacan|job|apply|advert', label + url, re.I):
+                      if url.startswith('/'):
+                          url = 'https://www.suratmunicipal.gov.in' + url
+                      out.append({'source': 'SMC', 'title': label[:120], 'url': url, 'found': today})
+
+          ojas = Path('/tmp/jobs/ojas.html')
+          if ojas.exists():
+              text = ojas.read_text(encoding='utf-8', errors='replace')
+              for m in re.finditer(r'<a[^>]+href="([^"]+)"[^>]*>([^<]{5,120})</a>', text):
+                  url, label = m.group(1), html.unescape(m.group(2)).strip()
+                  if re.search(r'advertisement|bharti|recruit|vacan', label + url, re.I):
+                      if url.startswith('/'):
+                          url = 'https://ojas.gujarat.gov.in' + url
+                      out.append({'source': 'OJAS', 'title': label[:120], 'url': url, 'found': today})
+
+          Path('docs/gujarat-jobs-auto.json').parent.mkdir(parents=True, exist_ok=True)
+          Path('docs/gujarat-jobs-auto.json').write_text(
+              json.dumps({'updated': today, 'jobs': out}, ensure_ascii=False, indent=2))
+          print(f'Extracted {len(out)} job posts')
+          PY
+
+      - name: Generate daily GK + MCQ update
+        run: |
+          python3 - <<'PY'
+          import json, datetime, random
+          from pathlib import Path
+
+          random.seed(int(datetime.date.today().strftime('%Y%m%d')))
+          today = datetime.date.today()
+
+          # Rotating static GK pools (kept generic; site's daily-content.js has 365-day detail)
+          gk_pool = [
+              'Statue of Unity is the world\u2019s tallest statue at 182 m, in Gujarat.',
+              'Gujarat has the longest coastline in India (~1,600 km).',
+              'Sabarmati Ashram was established by Gandhi in 1917.',
+              'Gir National Park is the only natural habitat of Asiatic lions.',
+              'Surat is called the Diamond City of India.',
+              'Gujarat\u2019s Sardar Sarovar Dam is on the Narmada river.',
+              'Bhavsinhji Gohil founded Bhavnagar in 1723.',
+              'Lothal in Gujarat was a Harappan port city.',
+          ]
+          mcq_pool = [
+              {'q': 'Which is the tallest statue in the world?', 'o': ['Spring Temple Buddha', 'Statue of Unity', 'Laykyun Sekkya'], 'a': 1, 'topic': 'Gujarat GK'},
+              {'q': 'Gir National Park is famous for?', 'o': ['Tigers', 'Asiatic Lions', 'Elephants'], 'a': 1, 'topic': 'Gujarat GK'},
+              {'q': 'Narmada river flows into which sea?', 'o': ['Bay of Bengal', 'Arabian Sea', 'Red Sea'], 'a': 1, 'topic': 'Geography'},
+              {'q': 'Lothal is associated with which civilization?', 'o': ['Harappan', 'Mauryan', 'Gupta'], 'a': 0, 'topic': 'History'},
+              {'q': 'Surat is known as the city of?', 'o': ['Diamonds', 'Silk only', 'Steel'], 'a': 0, 'topic': 'Gujarat GK'},
+              {'q': 'Sabarmati Ashram was set up in which year?', 'o': ['1915', '1917', '1920'], 'a': 1, 'topic': 'Modern History'},
+          ]
+
+          gk = random.sample(gk_pool, min(2, len(gk_pool)))
+          mcqs = random.sample(mcq_pool, min(3, len(mcq_pool)))
+
+          data = {
+              'date': today.isoformat(),
+              'gk': gk,
+              'mcqs': mcqs
+          }
+          Path('docs/daily-auto-mcq.json').write_text(json.dumps(data, ensure_ascii=False, indent=2))
+          print(f'Generated {len(gk)} GK facts and {len(mcqs)} MCQs for {today}')
+          PY
+
+      - name: Commit if changed
+        run: |
+          git config user.name "auto-content-bot"
+          git config user.email "actions@github.com"
+          git add docs/gujarat-jobs-auto.json docs/daily-auto-mcq.json
+          if git diff --cached --quiet; then
+            echo "No content changes today"
+          else
+            git commit -m "content: daily auto job posts, GK and MCQs $(date +%F)"
+            git push
+          fi

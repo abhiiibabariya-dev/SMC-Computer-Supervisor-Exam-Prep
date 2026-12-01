@@ -1,0 +1,124 @@
+/* ===== FUTURISTIC UX OVERHAUL =====
+ * Design-system layer: glassmorphism, glow, micro-animations, skeleton loading,
+ * smooth transitions, dark futuristic theme consistent with existing palette.
+ */
+:root {
+  --smc-bg: #0b0f1a;
+  --smc-surface: #131a2a;
+  --smc-surface-2: #1e293b;
+  --smc-border: #1e293b;
+  --smc-accent: #4f46e5;
+  --smc-accent-2: #7c3aed;
+  --smc-success: #22c55e;
+  --smc-gold: #f59e0b;
+  --smc-text: #e0e7ff;
+  --smc-muted: #94a3b8;
+  --smc-glow: 0 0 24px rgba(79, 70, 229, .35);
+}
+
+/* Glass cards */
+.smc-glass {
+  background: rgba(19, 26, 42, 0.65);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(129, 140, 248, 0.18);
+  border-radius: 16px;
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.smc-glass:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--smc-glow);
+  border-color: rgba(129, 140, 248, 0.45);
+}
+
+/* Gradient headline */
+.smc-headline-gradient {
+  background: linear-gradient(135deg, #86efac 0%, #818cf8 55%, #c084fc 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* Animated primary buttons */
+.smc-btn-future {
+  position: relative;
+  background: linear-gradient(135deg, var(--smc-accent), var(--smc-accent-2));
+  color: #fff;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 22px;
+  font-weight: 700;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.smc-btn-future::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,.25) 50%, transparent 70%);
+  transform: translateX(-100%);
+  animation: smc-sheen 3.2s ease-in-out infinite;
+}
+.smc-btn-future:hover { transform: scale(1.04); box-shadow: var(--smc-glow); }
+@keyframes smc-sheen { 0%,60% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+
+/* Skeleton shimmer for loading states */
+.smc-skeleton {
+  background: linear-gradient(90deg, #1e293b 25%, #2b3a52 50%, #1e293b 75%);
+  background-size: 200% 100%;
+  animation: smc-shimmer 1.4s ease-in-out infinite;
+  border-radius: 10px;
+  min-height: 14px;
+}
+@keyframes smc-shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+
+/* XP progress bar */
+.smc-xp-bar {
+  height: 10px;
+  background: #1e293b;
+  border-radius: 999px;
+  overflow: hidden;
+}
+.smc-xp-bar > i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--smc-accent), var(--smc-gold));
+  border-radius: 999px;
+  transition: width .6s cubic-bezier(.4,0,.2,1);
+}
+
+/* Streak flame pulse */
+.smc-flame { display: inline-block; animation: smc-pulse 1.6s ease-in-out infinite; }
+@keyframes smc-pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.18); } }
+
+/* Live contest ticker */
+.smc-ticker {
+  overflow: hidden;
+  white-space: nowrap;
+  background: var(--smc-surface);
+  border: 1px solid var(--smc-border);
+  border-radius: 12px;
+  padding: 10px 16px;
+}
+.smc-ticker > span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: smc-scroll 22s linear infinite;
+  color: var(--smc-text);
+  font-size: 13px;
+}
+@keyframes smc-scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-100%); } }
+
+/* Focus-visible for accessibility */
+.smc-btn-future:focus-visible, .smc-glass:focus-within {
+  outline: 2px solid #818cf8;
+  outline-offset: 2px;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .smc-btn-future::after, .smc-skeleton, .smc-ticker > span, .smc-flame { animation: none; }
+  .smc-glass:hover { transform: none; }
+}

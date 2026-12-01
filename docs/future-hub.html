@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Futuristic Hub - SMC Exam Prep</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="ux-future.css">
+<style>
+body{background:#0b0f1a;color:#e0e7ff;font-family:system-ui,sans-serif;margin:0;padding:20px}
+.wrap{max-width:900px;margin:0 auto}
+h1{font-size:1.6rem}
+h1 span{background:linear-gradient(135deg,#86efac,#818cf8,#c084fc);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px}
+.card{padding:20px}
+.card h2{margin:0 0 6px;font-size:1.05rem;color:#fff}
+.card p{margin:0 0 14px;color:#94a3b8;font-size:13px;line-height:1.5}
+.muted{color:#64748b;font-size:12px;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>⚡ <span>Futuristic Hub</span></h1>
+  <p style="color:#94a3b8">Adaptive tests, contests, rewards and more — all included.</p>
+
+  <div class="grid">
+    <div class="card smc-glass">
+      <h2>🧠 Adaptive AI Test</h2>
+      <p>Smart mock tests that learn your weak topics and target them automatically. Gets harder as you improve.</p>
+      <button class="smc-btn-future" onclick="startAdaptive()">Start Adaptive Test</button>
+    </div>
+
+    <div class="card smc-glass">
+      <h2>🏆 Daily Live Contest</h2>
+      <p>Same 15 questions for everyone, scored on speed + accuracy. Top 50 on the live leaderboard.</p>
+      <button class="smc-btn-future" onclick="location.href='daily-quiz.html'">Join Today's Contest</button>
+    </div>
+
+    <div class="card smc-glass">
+      <h2>🔥 Streaks &amp; XP</h2>
+      <p>Earn XP for every quiz, unlock badges, climb from Aspirant to Topper.</p>
+      <div id="gami-profile"></div>
+    </div>
+
+    <div class="card smc-glass">
+      <h2>🤝 Refer &amp; Earn</h2>
+      <p>Friend gets +7 premium days, you get +14 days per referral.</p>
+      <div id="ref-widget"></div>
+    </div>
+  </div>
+
+  <div id="affiliate-block"></div>
+  <div id="donation-panel"></div>
+  <div id="paper-store"></div>
+
+  <p class="muted">Adaptive engine, gamification, contests, referrals and monetization are active on this site. Return to <a href="index.html" style="color:#818cf8">home</a>.</p>
+</div>
+
+<script src="adaptive-engine.js"></script>
+<script src="gamification.js"></script>
+<script src="live-contests.js"></script>
+<script src="referrals.js"></script>
+<script src="monetization.js"></script>
+<script>
+function startAdaptive() {
+  // Uses mcq-bank.js if present, else a small inline set
+  if (window.SMC_ADAPTIVE) {
+    var bank = (window.SMC_MCQ_BANK && SMC_MCQ_BANK.questions) || [];
+    if (bank.length) {
+      var paper = SMC_ADAPTIVE.buildPaper(bank, 20);
+      sessionStorage.setItem('smc_adaptive_paper', JSON.stringify(paper));
+      location.href = 'quiz.html?mode=adaptive';
+    } else {
+      location.href = 'quiz.html?mode=adaptive';
+    }
+  }
+}
+(function init() {
+  if (window.SMC_GAMIFICATION) SMC_GAMIFICATION.recordDailyLogin();
+  if (window.SMC_GAMIFICATION) {
+    var p = SMC_GAMIFICATION.getProfile();
+    var el = document.getElementById('gami-profile');
+    if (el) {
+      el.innerHTML = '<div style="font-size:13px">' + p.level.badge + ' <b>' + p.level.label + '</b> · Level ' + p.level.level + '<br>'
+        + p.xp + ' XP' + (p.nextLevel ? ' · ' + p.xpToNext + ' XP to ' + p.nextLevel.label : '')
+        + '<br>🔥 Streak: ' + p.streakDays + ' days · Accuracy: ' + p.accuracy + '%</div>'
+        + '<div class="smc-xp-bar" style="margin-top:8px"><i style="width:' + Math.min(100, Math.round((p.xp % 500) / 5)) + '%"></i></div>';
+    }
+  }
+  if (window.SMC_REFERRALS) SMC_REFERRALS.renderWidget(document.getElementById('ref-widget'));
+  if (window.SMC_MONETIZATION) {
+    SMC_MONETIZATION.renderAffiliateBlock(document.getElementById('affiliate-block'));
+    SMC_MONETIZATION.renderDonationPanel(document.getElementById('donation-panel'));
+    SMC_MONETIZATION.renderPaperStore(document.getElementById('paper-store'));
+  }
+})();
+</script>
+</body>
+</html>
