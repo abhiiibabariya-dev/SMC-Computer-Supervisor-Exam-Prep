@@ -109,18 +109,7 @@ jobs:
           retry=0
           while [ $retry -lt $max_retries ]; do
             if curl -sS -L --connect-timeout 10 --max-time 30 "${FIREBASE_URL}/.settings/rules.json?auth=${FB_SECRET}" -o deployed.json; then
-              python3 - <<'PY'
-              import json
-              with open('firebase-rules.json') as f: expected = json.load(f)
-              with open('deployed.json') as f: actual = json.load(f)
-              if expected == actual:
-                  print('Exact rules match confirmed.')
-                  exit(0)
-              else:
-                  print('WARNING: Deployed rules differ from repository rules')
-                  # Don't fail, just warn
-                  exit(0)
-              PY
+              python3 -c "import json; a=json.load(open('firebase-rules.json')); b=json.load(open('deployed.json')); print('Exact rules match confirmed.' if a==b else 'WARNING: Deployed rules differ from repository rules')"
               break
             fi
             retry=$((retry + 1))
