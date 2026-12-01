@@ -107,6 +107,58 @@
         ".write": "auth !== null && !data.exists() && newData.child('uid').val() === auth.uid",
         ".validate": "newData.hasChildren(['uid','name','subj','score','total','secs','t']) && !newData.hasChild('mobile') && !newData.hasChild('email') && !newData.hasChild('phone') && newData.child('uid').val() === auth.uid && newData.child('score').isNumber() && newData.child('total').isNumber() && newData.child('score').val() >= 0 && newData.child('score').val() <= newData.child('total').val() && newData.child('secs').isNumber() && newData.child('t').isString()"
       }
+    },
+    "gamification": {
+      "$uid": {
+        ".read": "auth !== null && (auth.uid === $uid || auth.token.admin === true)",
+        ".write": "auth !== null && auth.uid === $uid",
+        ".validate": "newData.hasChildren(['xp','level','streakDays']) && newData.child('xp').isNumber() && newData.child('xp').val() >= 0 && newData.child('xp').val() <= 1000000 && newData.child('level').isNumber() && newData.child('level').val() >= 1 && newData.child('level').val() <= 8 && newData.child('streakDays').isNumber() && newData.child('streakDays').val() >= 0"
+      }
+    },
+    "contests": {
+      "daily": {
+        "participants": {
+          "$uid": {
+            ".read": "auth !== null && (auth.uid === $uid || auth.token.admin === true)",
+            ".write": "auth !== null && auth.uid === $uid",
+            ".validate": "newData.hasChildren(['uid','joinedAt','score']) && newData.child('uid').val() === auth.uid && newData.child('score').isNumber() && newData.child('score').val() >= 0 && newData.child('score').val() <= 100000"
+          }
+        },
+        "leaderboard_public": {
+          ".read": "auth !== null",
+          "$uid": {
+            ".write": "auth !== null && !data.exists() && newData.child('uid').val() === auth.uid",
+            ".validate": "newData.hasChildren(['uid','name','score']) && !newData.hasChild('email') && !newData.hasChild('phone') && !newData.hasChild('mobile') && newData.child('name').isString() && newData.child('name').val().length <= 40 && newData.child('score').isNumber() && newData.child('score').val() >= 0 && newData.child('score').val() <= 100000"
+          }
+        }
+      }
+    },
+    "referrals": {
+      "byCode": {
+        "$code": {
+          ".read": "auth !== null",
+          ".write": "auth !== null && auth.token.admin === true",
+          ".validate": "newData.hasChildren(['owner']) && $code.length >= 4 && $code.length <= 20"
+        }
+      },
+      "credited": {
+        "$inviter": {
+          ".read": "auth !== null && (auth.uid === $inviter || auth.token.admin === true)",
+          "$friend": {
+            ".write": "auth !== null && (auth.uid === $friend || auth.token.admin === true)",
+            ".validate": "newData.hasChildren(['friend','at']) && newData.child('friend').val() === auth.uid && !newData.hasChild('email') && !newData.hasChild('phone') && !newData.hasChild('mobile')"
+          }
+        }
+      },
+      "credits": {
+        "$uid": {
+          ".read": "auth !== null && (auth.uid === $uid || auth.token.admin === true)",
+          "$other": {
+            ".write": "auth !== null && auth.token.admin === true",
+            ".validate": "newData.hasChildren(['days','at']) && newData.child('days').isNumber() && newData.child('days').val() >= 0 && newData.child('days').val() <= 365"
+          }
+        }
+      }
     }
   }
 }

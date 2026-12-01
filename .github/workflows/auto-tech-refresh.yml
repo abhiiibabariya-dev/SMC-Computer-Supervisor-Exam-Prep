@@ -1,0 +1,96 @@
+name: Auto Tech Refresh
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'  # Every Monday 08:30 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: auto-tech-refresh
+  cancel-in-progress: false
+
+jobs:
+  tech-refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check for outdated packages
+        id: outdated
+        run: |
+          npm install --ignore-scripts 2>/dev/null | tail -5 || true
+          OUTDATED_ROOT=$(npm outdated --json 2>/dev/null | python3 -c "import json,sys; d=json.load(sys.stdin); print(len(d))" 2>/dev/null || echo 0)
+          (cd functions && npm install --ignore-scripts 2>/dev/null | tail -5) || true
+          OUTDATED_FN=$(cd functions && npm outdated --json 2>/dev/null | python3 -c "import json,sys; d=json.load(sys.stdin); print(len(d))" 2>/dev/null || echo 0)
+          echo "outdated_root=$OUTDATED_ROOT" >> "$GITHUB_OUTPUT"
+          echo "outdated_fn=$OUTDATED_FN" >> "$GITHUB_OUTPUT"
+          echo "Root outdated: $OUTDATED_ROOT | Functions outdated: $OUTDATED_FN"
+
+      - name: Check Firebase SDK versions
+        id: firebase
+        run: |
+          CURRENT=$(node -e "console.log(require('./node_modules/firebase-admin/package.json').version)" 2>/dev/null || echo unknown)
+          LATEST=$(npm show firebase-admin version 2>/dev/null || echo unknown)
+          echo "current_admin=$CURRENT" >> "$GITHUB_OUTPUT"
+          echo "latest_admin=$LATEST" >> "$GITHUB_OUTPUT"
+          echo "firebase-admin: current=$CURRENT latest=$LATEST"
+
+      - name: Check GitHub Actions pinned versions
+        run: |
+          grep -r 'uses:' .github/workflows/ | grep -v '#' | sed 's/.*uses: //' | sort -u > /tmp/actions-used.txt
+          cat /tmp/actions-used.txt
+
+      - name: Run npm audit both scopes
+        run: |
+          echo "=== ROOT AUDIT ===" && npm audit --audit-level=moderate 2>&1 || true
+          echo "=== FUNCTIONS AUDIT ===" && (cd functions && npm audit --audit-level=moderate) 2>&1 || true
+
+      - name: Generate tech report
+        run: |
+          python3 - <<'PY'
+          import json, datetime
+          from pathlib import Path
+
+          today = datetime.date.today().isoformat()
+          report = f"""# Weekly Tech Refresh Report — {today}
+
+## Summary
+- Node.js version on runner: $(node -v)
+- Firebase Admin current vs latest: ${{ steps.firebase.outputs.current_admin }} vs ${{ steps.firebase.outputs.latest_admin }}
+- Root packages outdated: ${{ steps.outdated.outputs.outdated_root }}
+- Functions packages outdated: ${{ steps.outdated.outputs.outdated_fn }}
+
+## Actions
+- npm audit run on both root and functions directories
+- Outdated packages listed above
+- If upgrades are warranted, open a PR via the security-remediation workflow
+
+## Next Steps
+Review npm audit output in workflow logs. Run `security-remediation` workflow to patch critical/high issues.
+"""
+          Path('docs/tech-refresh-latest.txt').write_text(report)
+          print("Report written")
+          PY
+
+      - name: Commit report
+        run: |
+          git config user.name "tech-refresh-bot"
+          git config user.email "actions@github.com"
+          git add docs/tech-refresh-latest.txt
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: weekly tech refresh report $(date +%F)"
+            git push
+          fi
