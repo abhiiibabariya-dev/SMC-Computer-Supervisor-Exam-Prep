@@ -206,7 +206,7 @@
   }
 
   // Handle view transitions API (modern browsers)
-  if (document.startViewTransition) {
+  if (document.startViewTransition && window.pageTransitions) {
     const originalNavigate = navigateWithTransition;
     window.pageTransitions.navigate = async function(url) {
       if (isTransitioning) return;
