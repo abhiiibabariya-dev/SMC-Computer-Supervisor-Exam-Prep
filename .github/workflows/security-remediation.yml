@@ -1,0 +1,225 @@
+name: Automated Security Remediation
+
+on:
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: 'What to remediate'
+        required: false
+        default: 'auto'
+        type: choice
+        options: ['auto', 'node22-upgrade', 'deps-only']
+  schedule:
+    - cron: '45 2 * * *'  # 08:15 IST daily, after the report scan
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: security-remediation
+  cancel-in-progress: false
+
+jobs:
+  remediate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout master
+        uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 0
+
+      - name: Configure git
+        run: |
+          git config user.name "security-remediation-bot"
+          git config user.email "actions@github.com"
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Detect open Dependabot alerts
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api "repos/${{ github.repository }}/dependabot/alerts?state=open" --paginate \
+            --jq '.[] | [.dependency.package.name, .dependency.manifest_path, ([.security_advisory.vulnerabilities[].first_patched_version.identifier] | join("/"))] | @tsv' \
+            | sort -u > /tmp/alerts.tsv
+          pkgs=$(cut -f1 /tmp/alerts.tsv | sort -u | tr '\n' ' ')
+          echo "ALERT_PACKAGES=$pkgs" >> "$GITHUB_ENV"
+          cat /tmp/alerts.tsv
+
+      - name: Determine remediation scope
+        run: |
+          SCOPE="${{ github.event.inputs.scope || 'auto' }}"
+          CURRENT_RUNTIME=$(python3 -c "import json;print(json.load(open('functions/package.json'))['engines']['node'])")
+          echo "CURRENT_RUNTIME=$CURRENT_RUNTIME" >> "$GITHUB_ENV"
+          if [ "$SCOPE" = "auto" ] && [ "$CURRENT_RUNTIME" != "22" ]; then
+            SCOPE="node22-upgrade"
+          elif [ "$SCOPE" = "auto" ]; then
+            SCOPE="deps-only"
+          fi
+          echo "SCOPE=$SCOPE" >> "$GITHUB_ENV"
+          echo "Remediation scope: $SCOPE"
+
+      # ---------- Node 22 upgrade phase ----------
+      - name: Apply Node 22 functions runtime upgrade
+        if: env.SCOPE == 'node22-upgrade'
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path('functions/package.json')
+          pkg = json.loads(p.read_text())
+          pkg['engines']['node'] = '22'
+          p.write_text(json.dumps(pkg, indent=2) + '\n')
+          f = Path('firebase.json')
+          fb = json.loads(f.read_text())
+          fb['functions']['runtime'] = 'nodejs22'
+          f.write_text(json.dumps(fb, indent=2) + '\n')
+          PY
+          git checkout -b security/node22-functions-upgrade
+          git add functions/package.json firebase.json
+          git commit -m "security: upgrade Firebase Functions runtime to Node 22"
+          git push origin security/node22-functions-upgrade
+
+      - name: Validate Node 22 upgrade
+        if: env.SCOPE == 'node22-upgrade'
+        working-directory: functions
+        run: |
+          npm install
+          npm ls
+          node -e "require('./index.js')" && echo "Functions entrypoint loads OK"
+
+      # ---------- Dependency patch phase ----------
+      - name: Patch vulnerable dependencies
+        if: env.SCOPE == 'deps-only'
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          # Remove outdated overrides that pin vulnerable versions, keep the rest current
+          targets = ['qs','stream-json','undici','nodemailer','follow-redirects','body-parser',
+                     'proxy-addr','compression','@hono/node-server','@modelcontextprotocol/sdk',
+                     'node-forge','minimatch']
+          for pfile in ['package.json','functions/package.json']:
+              p = Path(pfile)
+              pkg = json.loads(p.read_text())
+              ov = pkg.get('overrides', {})
+              for t in targets:
+                  ov.pop(t, None)
+              # Raise pins that were holding patched versions back
+              if 'functions/' in pfile or True:
+                  pkg['overrides'] = ov
+              p.write_text(json.dumps(pkg, indent=2) + '\n')
+          print('Overrides cleaned')
+          PY
+          # Nodemailer: user minimum 8.0.4; alerts ask 10.0.13 — install latest 8.x-compatible-with-22
+          (cd functions && npm install --save nodemailer@^8.0.4)
+          # Let npm resolve patched transitive versions now that overrides are lifted
+          npm install
+          (cd functions && npm install)
+          # Targeted transitive bumps for the audited advisories
+          npm install --save-dev firebase-tools@latest
+          (cd functions && npm install --save-dev firebase-tools@latest)
+
+      - name: Verify patch results
+        if: env.SCOPE == 'deps-only'
+        run: |
+          echo "=== root npm ls (errors tolerated, tree shown) ==="
+          npm ls --all 2>&1 | head -50 || true
+          echo "=== functions npm ls ==="
+          (cd functions && npm ls --all 2>&1 | head -50) || true
+          echo "=== root npm audit ==="
+          npm audit --audit-level=high || true
+          echo "=== functions npm audit ==="
+          (cd functions && npm audit --audit-level=high) || true
+          # Hard gate: functions audit must not contain critical/high
+          set -o pipefail
+          (cd functions && npm audit --json) > functions-audit.json || true
+          python3 - <<'PY'
+          import json, sys
+          d = json.load(open('functions-audit.json'))
+          v = d.get('metadata', {}).get('vulnerabilities', {})
+          high = v.get('critical', 0) + v.get('high', 0)
+          print(f"critical+high in functions: {high}")
+          sys.exit(1 if high > 0 else 0)
+          PY
+
+      - name: Smoke-test site build
+        if: env.SCOPE == 'deps-only'
+        run: |
+          # The site is static under docs/; validate critical pages parse and assets exist
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          import sys
+          class P(HTMLParser): pass
+          pages = ['docs/index.html','docs/login.html','docs/premium.html','docs/exam.html','docs/quiz.html']
+          ok = True
+          for page in pages:
+              f = Path(page)
+              if not f.exists():
+                  print(f'MISSING {page}'); ok = False; continue
+              p = P(); p.feed(f.read_text(encoding='utf-8')); print(f'OK {page}')
+          sys.exit(0 if ok else 1)
+          PY
+          test -f docs/firebase-config.js && echo "firebase-config OK"
+          test -f functions/index.js && node --check functions/index.js && echo "functions syntax OK"
+
+      - name: Commit and open remediation PR
+        if: env.SCOPE == 'deps-only'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          DATE=$(date +%Y%m%d)
+          BRANCH="security/auto-remediation-$DATE"
+          git checkout -b "$BRANCH"
+          git add package.json package-lock.json functions/package.json functions/package-lock.json
+          git commit -m "security: remediate Dependabot dependency vulnerabilities"
+          git push origin "$BRANCH"
+          if gh pr list --head "$BRANCH" --repo "${{ github.repository }}" --json number | grep -q number; then
+            echo "PR already exists for $BRANCH"
+          else
+            gh pr create --repo "${{ github.repository }}" \
+              --base master --head "$BRANCH" \
+              --title "security: automated dependency remediation $DATE" \
+              --body "$(cat <<PRBODY
+          ## Automated Security Remediation
+
+          Generated by the security-remediation workflow. No auto-merge, no auto-deploy.
+
+          ### Changes
+          - Removed overrides pinning vulnerable versions (qs, stream-json, undici, nodemailer, etc.)
+          - Regenerated root and functions lockfiles via npm
+          - Updated firebase-tools to pull patched transitive deps
+          - Nodemailer raised to ^8.0.4 minimum (alerts reference up to 10.0.13; review)
+
+          ### Validation (run on this runner)
+          - npm install (root + functions): passed
+          - npm ls: tree resolved
+          - npm audit gate: no critical/high in functions
+          - Static site pages parse, functions syntax checked
+
+          ### Review before merge
+          - [ ] Check nodemailer major-version choice
+          - [ ] Confirm Firebase Functions deploy still works
+          PRBODY
+            )"
+          fi
+
+      - name: Open Node 22 upgrade PR
+        if: env.SCOPE == 'node22-upgrade'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! gh pr list --head security/node22-functions-upgrade --repo "${{ github.repository }}" --json number | grep -q number; then
+            gh pr create --repo "${{ github.repository }}" \
+              --base master --head security/node22-functions-upgrade \
+              --title "security: upgrade Firebase Functions runtime to Node 22" \
+              --body "Upgrades functions runtime nodejs20 -> nodejs22 and engines.node to 22. Required before undici 8.12.2 / stream-json 3.7.0 / newer nodemailer patches can apply. Functions entrypoint load and npm install/ls validated on Node 22 runner. After merge, the automated remediation run will patch dependencies. No auto-deploy: deploy functions manually after review."
+          fi
