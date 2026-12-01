@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: '30 2 * * *'  # 08:00 IST daily
   workflow_dispatch:
+    inputs:
+      send_test_mail:
+        description: 'Send a one-time confirmation email with the PDF report'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -137,6 +143,39 @@ jobs:
           print('Report generated:', overall)
           PY
 
+      - name: Generate PDF report
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          def esc(value):
+              return value.replace('\\', '\\\\').replace('(', '\\(').replace(')', '\\)')
+          lines = Path('security-report.md').read_text(encoding='utf-8').splitlines()
+          stream = ['BT', '/F1 9 Tf', '40 800 Td']
+          for line in lines:
+              chunks = [line[i:i+105] for i in range(0, max(len(line), 1), 105)]
+              for chunk in chunks:
+                  stream.append(f'({esc(chunk)}) Tj')
+                  stream.append('0 -13 Td')
+          stream.append('ET')
+          body = '\\n'.join(stream).encode('latin-1', 'replace')
+          objects = [
+              b'<< /Type /Catalog /Pages 2 0 R >>',
+              b'<< /Type /Pages /Kids [3 0 R] /Count 1 >>',
+              b'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>',
+              b'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>',
+              b'<< /Length ' + str(len(body)).encode() + b' >>\\nstream\\n' + body + b'\\nendstream',
+          ]
+          out = bytearray(b'%PDF-1.4\\n')
+          offsets = [0]
+          for index, obj in enumerate(objects, 1):
+              offsets.append(len(out)); out += f'{index} 0 obj\\n'.encode() + obj + b'\\nendobj\\n'
+          xref = len(out); out += f'xref\\n0 {len(objects)+1}\\n0000000000 65535 f \\n'.encode()
+          for offset in offsets[1:]: out += f'{offset:010d} 00000 n \\n'.encode()
+          out += f'trailer\\n<< /Size {len(objects)+1} /Root 1 0 R >>\\nstartxref\\n{xref}\\n%%EOF\\n'.encode()
+          Path('security-report.pdf').write_bytes(out)
+          PY
+
       - name: Upload report artifact
         uses: actions/upload-artifact@v4
         with:
@@ -144,6 +183,7 @@ jobs:
           path: |
             security-report.html
             security-report.md
+            security-report.pdf
             dependabot-open.tsv
             root-ls.txt
             functions-ls.txt
@@ -171,11 +211,13 @@ jobs:
           user = os.environ['MAIL_USERNAME']
           pwd = os.environ['MAIL_PASSWORD']
           msg = EmailMessage()
-          msg['Subject'] = 'Daily Security Report - SMC Computer Supervisor Exam Prep'
+          test_mail = os.environ.get('TEST_MAIL', 'false') == 'true'
+          msg['Subject'] = ('TEST — ' if test_mail else '') + 'Daily Security Report - SMC Computer Supervisor Exam Prep'
           msg['From'] = user
           msg['To'] = os.environ['TO_EMAIL']
           msg.set_content(Path('security-report.md').read_text())
           msg.add_alternative(Path('security-report.html').read_text(), subtype='html')
+          msg.add_attachment(Path('security-report.pdf').read_bytes(), maintype='application', subtype='pdf', filename='whole-site-security-report.pdf')
 
           with smtplib.SMTP_SSL('smtp.gmail.com', 465, context=ssl.create_default_context()) as s:
               s.login(user, pwd)
@@ -185,6 +227,7 @@ jobs:
         env:
           MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
           MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          TEST_MAIL: ${{ inputs.send_test_mail || 'false' }}
 
       - name: Email not configured notice
         if: env.MAIL_CONFIGURED != 'true'
