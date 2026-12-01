@@ -1,10 +1,34 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 770,
-  "new_items": 0,
+  "total": 777,
+  "new_items": 12,
   "updated_items": 0,
   "items": [
+    {
+      "id": "28e7cb646282b518a247",
+      "source": "Gujarat Jobs Google News Discovery",
+      "title": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts - Adda247",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EaGgzcmFFeldVRFlKaHE0emhVNzBMNXFRVjVOZ0Y5UHhlWDdxaGo1UVQ2emE1TFFnWHdRTXhGSEh1eDczdWhFblUwTXR4YlFHOHVRUVhlNlQ0WldHS3Y2OTZHT2ZzQzZIN1JjVzdldU04cDR2cmFfeGVrMUE?oc=5",
+      "priority": "high",
+      "source_type": "discovery",
+      "checked_at": "2026-12-01T23:40:45.941306+00:00",
+      "first_seen_at": "2026-12-01T23:42:27.454101+00:00",
+      "last_changed_at": "2026-12-01T23:42:27.454101+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "e89005b439633b17d87a",
+      "source": "Gujarat Jobs Google News Discovery",
+      "title": "GSSSB Junior Geologist Recruitment 2026 Out, Last Date To Apply Online for 43 Posts - Adda247",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnNTMmZhMGpoRGd2T2dkN1laVzRzc3dNdDQ0bVFYZ05vc0tOMkZRVkNqako0cWEzZ21Da3JNTi1JaXFzWUlnY0NPQUZVSHhDaDdjajNlUmZXLUxCak5fY0lmVmw1NVp5NmI1WDNEZGxQcHpySHRwaHlIbFFwME1VaGpyb2drdHJx?oc=5",
+      "priority": "high",
+      "source_type": "discovery",
+      "checked_at": "2026-12-01T23:40:45.941306+00:00",
+      "first_seen_at": "2026-12-01T23:42:27.454101+00:00",
+      "last_changed_at": "2026-12-01T23:42:27.454101+00:00",
+      "change_type": "new"
+    },
     {
       "id": "b10b314ffdc130c00f29",
       "source": "Gujarat Jobs Google News Discovery",
@@ -8706,15 +8730,123 @@
       "change_type": "unchanged"
     },
     {
-      "id": "d9701c46bd515b28c619",
+      "id": "7335c6018f3a7abccd78",
+      "source": "SMC Official Recruitment",
+      "title": "View More",
+      "url": "https://www.suratmunicipal.gov.in/Contents/Jobs/Opening/1658557.pdf",
+      "priority": "critical",
+      "source_type": "government",
+      "checked_at": "2026-12-01T23:39:32.824862+00:00",
+      "first_seen_at": "2026-12-01T23:42:27.454101+00:00",
+      "last_changed_at": "2026-12-01T23:42:27.454101+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "17d842d98b5049ed0f79",
+      "source": "SMC Official Recruitment",
+      "title": "View More",
+      "url": "https://www.suratmunicipal.gov.in/Contents/Jobs/Opening/1064762.pdf",
+      "priority": "critical",
+      "source_type": "government",
+      "checked_at": "2026-12-01T23:39:32.824862+00:00",
+      "first_seen_at": "2026-12-01T23:42:27.454101+00:00",
+      "last_changed_at": "2026-12-01T23:42:27.454101+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "ef764fad69692360d6ee",
+      "source": "SMC Official Recruitment",
+      "title": "View More",
+      "url": "https://www.suratmunicipal.gov.in/Contents/Jobs/Opening/1136446.pdf",
+      "priority": "critical",
+      "source_type": "government",
+      "checked_at": "2026-12-01T23:39:32.824862+00:00",
+      "first_seen_at": "2026-12-01T23:42:27.454101+00:00",
+      "last_changed_at": "2026-12-01T23:42:27.454101+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "0f2905a29f1cb718c552",
+      "source": "SMC Official Recruitment",
+      "title": "Recruitment",
+      "url": "https://www.suratmunicipal.gov.in/Information/RecruitmentDashboard",
+      "priority": "critical",
+      "source_type": "government",
+      "checked_at": "2026-12-01T23:39:32.824862+00:00",
+      "first_seen_at": "2026-12-01T23:42:27.454101+00:00",
+      "last_changed_at": "2026-12-01T23:42:27.454101+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "9fb4659c700c8f4513a0",
+      "source": "SMC Official Recruitment",
+      "title": "Engineers (237 KB)",
+      "url": "https://www.suratmunicipal.gov.in/Content/Documents/rtiact/Disclosure/Town%20Development/TDO/Engineers.pdf",
+      "priority": "critical",
+      "source_type": "government",
+      "checked_at": "2026-12-01T23:39:32.824862+00:00",
+      "first_seen_at": "2026-12-01T23:42:27.454101+00:00",
+      "last_changed_at": "2026-12-01T23:42:27.454101+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "aa8325d68462f20f300d",
+      "source": "SMC Official Recruitment",
+      "title": "Check RTI Application Status",
+      "url": "https://www.suratmunicipal.gov.in/Information/RTIAppStatus",
+      "priority": "critical",
+      "source_type": "government",
+      "checked_at": "2026-12-01T23:39:32.824862+00:00",
+      "first_seen_at": "2026-12-01T23:42:27.454101+00:00",
+      "last_changed_at": "2026-12-01T23:42:27.454101+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "43ccf0fbc2f6ba8ca403",
+      "source": "SMC Official Recruitment",
+      "title": "Back to Dashboard",
+      "url": "https://www.suratmunicipal.gov.in/Information/RecruitmentDashboard",
+      "priority": "critical",
+      "source_type": "government",
+      "checked_at": "2026-12-01T23:39:32.824862+00:00",
+      "first_seen_at": "2026-12-01T23:42:27.454101+00:00",
+      "last_changed_at": "2026-12-01T23:42:27.454101+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "ab66cb5cb57dd895c795",
+      "source": "SMC Official Recruitment",
+      "title": "Apply Now",
+      "url": "https://www.suratmunicipal.gov.in/Information/Recruitment",
+      "priority": "critical",
+      "source_type": "government",
+      "checked_at": "2026-12-01T23:39:32.824862+00:00",
+      "first_seen_at": "2026-12-01T23:42:27.454101+00:00",
+      "last_changed_at": "2026-12-01T23:42:27.454101+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "d12a170f258a2b11c5fe",
+      "source": "SMC Official Recruitment",
+      "title": "Apply Now",
+      "url": "https://www.suratmunicipal.gov.in/recruitment/",
+      "priority": "critical",
+      "source_type": "government",
+      "checked_at": "2026-12-01T23:39:32.824862+00:00",
+      "first_seen_at": "2026-12-01T23:42:27.454101+00:00",
+      "last_changed_at": "2026-12-01T23:42:27.454101+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "379515513f45e71f29c2",
       "source": "SMC Jobs Google News Discovery 2",
-      "title": "SMC Biomedical Engineer Recruitment 2026 - Apply Online - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSVhnVGgtMF92cF80NkdYV1VwQ0NZdGlVSjdDMXhCNldOZUVoaWhnZTFnN2hscGdMR3RHMVRJbGRMbzNlTWF4Mmh3QWJ4LXNpUmM0Z3ZxbER0VTZ4dG11QURwa1E0dENnazRBczBRLUdUZWZUdmphUVg0eTRDdXZJVDJ6elhnd0ljR0JIdHpLWG1nbnhlT0taT1VqVjRVWDN1?oc=5",
+      "title": "SMC Recruitment 2026 – Apply Online for 18 Chief Fire Officer, Instrumentation Technician Posts - FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMldQUy1lbzVqUWRyMWhnXzZRU3g2cjhuU2NaUEhnamdjS1diRlNKQnhrRzVLZlBON1B3YVFYOENMUUM5WEd6VlhrSXo3T3lnbDF4ZGlzTmNGSkJmeWFvRFdqak1KeFFIV0NLb0xUOE5peWx1WjR0bGVHWnV1Z3FWRG1ES3E5OVEtLUNmMC05ZkpmWFloQVVmd1NETWRGSG9GZWo5VVJ0N3k1NjM5NjZZUDFKdVZyX25tdTFCdWdHUnlIRG5RVkZ6Y0EwLVJDUG5GSURnYg?oc=5",
       "priority": "critical",
       "source_type": "discovery",
-      "checked_at": "2026-11-30T14:34:08.275743+00:00",
-      "first_seen_at": "2026-11-30T14:35:23.468023+00:00",
-      "last_changed_at": "2026-11-30T14:35:23.468023+00:00",
+      "checked_at": "2026-12-01T23:40:46.241339+00:00",
+      "first_seen_at": "2026-12-01T23:42:27.454101+00:00",
+      "last_changed_at": "2026-12-01T23:42:27.454101+00:00",
       "change_type": "new"
     },
     {
@@ -8742,18 +8874,6 @@
       "change_type": "new"
     },
     {
-      "id": "3157a2599f23b980b53d",
-      "source": "SMC Jobs Google News Discovery 2",
-      "title": "Surat Municipal Corporation GIS Technician Recruitment 2026 – Walk in - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVy1TS1Q1V0RELUlBX3JGdEoyZ0I4bDBDSDlaWlV0cko2ZTMxSzZiSVRWUW1WeTQteTBvMUE5Z1BPLTNfODZxVE5sRlpuVkxaS1B1aHZnSFg2S29kMy01RVhUOEZ1SHllOWtoUHdhX2tLQV91dDJyU1NJR3RZSE1URWRhTTZqcjlqRG1meXhLRFBYN21xclpYX29haXJicWVha2U5dzhsR21LY1VycDdSUnhOMFFlQWNoYnh3SnF5MUpKTGlS?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-11-27T11:28:02.041838+00:00",
-      "first_seen_at": "2026-11-27T11:29:42.719799+00:00",
-      "last_changed_at": "2026-11-27T11:29:42.719799+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "b489a1567f7c273103d2",
       "source": "SMC Jobs Google News Discovery 2",
       "title": "SMC Recruitment 2026 – Apply Online for 70 Deputy Town Planner, Assistant Town Planner Posts - FreeJobAlert.Com",
@@ -8761,18 +8881,6 @@
       "priority": "critical",
       "source_type": "discovery",
       "checked_at": "2026-11-27T02:46:47.006548+00:00",
-      "first_seen_at": "2026-11-27T02:48:11.279949+00:00",
-      "last_changed_at": "2026-11-27T02:48:11.279949+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "f23bf0866018c62f5bbd",
-      "source": "SMC Google News Discovery",
-      "title": "Surat Municipal Corporation GIS Technician Recruitment 2026 – Walk in - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVy1TS1Q1V0RELUlBX3JGdEoyZ0I4bDBDSDlaWlV0cko2ZTMxSzZiSVRWUW1WeTQteTBvMUE5Z1BPLTNfODZxVE5sRlpuVkxaS1B1aHZnSFg2S29kMy01RVhUOEZ1SHllOWtoUHdhX2tLQV91dDJyU1NJR3RZSE1URWRhTTZqcjlqRG1meXhLRFBYN21xclpYX29haXJicWVha2U5dzhsR21LY1VycDdSUnhOMFFlQWNoYnh3SnF5MUpKTGlS?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-11-27T02:44:53.690795+00:00",
       "first_seen_at": "2026-11-27T02:48:11.279949+00:00",
       "last_changed_at": "2026-11-27T02:48:11.279949+00:00",
       "change_type": "new"
@@ -8823,30 +8931,6 @@
       "checked_at": "2026-11-20T17:13:22.428812+00:00",
       "first_seen_at": "2026-11-20T17:16:16.120160+00:00",
       "last_changed_at": "2026-11-20T17:16:16.120160+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "277dceb4c7e7f5b73b74",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Recruitment 2026 Notification Out - Apply Online for 80 Electrical Wireman, Assistant Architect and More Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOamdpVXBOamNuRjZxdXRGSE94dlphZGltUjhyb21vWmQ1bVFhRXFTWEtqdUNILXZ0UWxTMUtaQjN1Q2hSZmI2empwcDV6MkNncmU2RWZCQVhzbDdMeHVkYjNpVndRMFNTRDZCaUttV3B5ekwyR1NnSjJCVUE0X1ZJc1BvekxrWUdnVVVkTzBnZ21lcHRILThFMkN1VmFXbWMwSmpPdVVBem1KNEh5MWVuWDdkQm9pVVNHcEdGWEFqMlA0V3d3eG5tUUR2WF9ORGktSTZCS1Uza1g?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-11-19T19:00:20.444906+00:00",
-      "first_seen_at": "2026-11-19T19:03:15.157233+00:00",
-      "last_changed_at": "2026-11-19T19:03:15.157233+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "e02db65691df24e41cfb",
-      "source": "SMC Jobs Google News Discovery 2",
-      "title": "SMC Recruitment 2026 Notification Out - Apply Online for 80 Electrical Wireman, Assistant Architect and More Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOamdpVXBOamNuRjZxdXRGSE94dlphZGltUjhyb21vWmQ1bVFhRXFTWEtqdUNILXZ0UWxTMUtaQjN1Q2hSZmI2empwcDV6MkNncmU2RWZCQVhzbDdMeHVkYjNpVndRMFNTRDZCaUttV3B5ekwyR1NnSjJCVUE0X1ZJc1BvekxrWUdnVVVkTzBnZ21lcHRILThFMkN1VmFXbWMwSmpPdVVBem1KNEh5MWVuWDdkQm9pVVNHcEdGWEFqMlA0V3d3eG5tUUR2WF9ORGktSTZCS1Uza1g?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-11-19T10:08:52.298379+00:00",
-      "first_seen_at": "2026-11-19T10:10:30.598919+00:00",
-      "last_changed_at": "2026-11-19T10:10:30.598919+00:00",
       "change_type": "new"
     },
     {
@@ -9246,5 +9330,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-01T04:58:19.906348+00:00"
+  "updated_at": "2026-12-01T23:42:27.454101+00:00"
 }
