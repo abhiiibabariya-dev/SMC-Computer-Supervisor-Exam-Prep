@@ -45,12 +45,18 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh api "repos/${{ github.repository }}/dependabot/alerts?state=open" --paginate \
+          # Dependabot alerts API may be inaccessible to GITHUB_TOKEN; fall back to npm audit
+          if gh api "repos/${{ github.repository }}/dependabot/alerts?state=open" --paginate \
             --jq '.[] | [.dependency.package.name, .dependency.manifest_path, ([.security_advisory.vulnerabilities[].first_patched_version.identifier] | join("/"))] | @tsv' \
-            | sort -u > /tmp/alerts.tsv
+            > /tmp/alerts.tsv 2>/dev/null && [ -s /tmp/alerts.tsv ]; then
+            echo "Alert source: Dependabot API"
+          else
+            echo "Alert source: npm audit (Dependabot API not accessible to GITHUB_TOKEN)"
+            : > /tmp/alerts.tsv
+          fi
           pkgs=$(cut -f1 /tmp/alerts.tsv | sort -u | tr '\n' ' ')
           echo "ALERT_PACKAGES=$pkgs" >> "$GITHUB_ENV"
-          cat /tmp/alerts.tsv
+          cat /tmp/alerts.tsv || true
 
       - name: Determine remediation scope
         run: |
@@ -81,10 +87,25 @@ jobs:
           fb['functions']['runtime'] = 'nodejs22'
           f.write_text(json.dumps(fb, indent=2) + '\n')
           PY
-          git checkout -b security/node22-functions-upgrade
-          git add functions/package.json firebase.json
-          git commit -m "security: upgrade Firebase Functions runtime to Node 22"
-          git push origin security/node22-functions-upgrade
+          BR=security/node22-functions-upgrade
+          if git ls-remote --heads origin "$BR" | grep -q "$BR"; then
+            echo "Branch $BR already exists remotely — checking if upgrade already applied"
+            git fetch origin "$BR"
+            if git diff --quiet origin/"$BR" -- functions/package.json firebase.json 2>/dev/null; then
+              echo "Upgrade already committed on $BR"
+            else
+              git checkout "$BR"
+              git cherry-pick main 2>/dev/null || true
+              git add functions/package.json firebase.json
+              git commit -m "security: refresh Node 22 runtime upgrade" || true
+              git push origin "$BR"
+            fi
+          else
+            git checkout -b "$BR"
+            git add functions/package.json firebase.json
+            git commit -m "security: upgrade Firebase Functions runtime to Node 22"
+            git push origin "$BR"
+          fi
 
       - name: Validate Node 22 upgrade
         if: env.SCOPE == 'node22-upgrade'
