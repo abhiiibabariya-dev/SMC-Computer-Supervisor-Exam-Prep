@@ -1,6 +1,8 @@
 name: Daily Auto Content (Jobs + MCQs + GK)
 
 on:
+  push:
+    branches: [feature/futuristic-upgrade]
   schedule:
     - cron: '15 2 * * *'  # 07:45 IST daily
   workflow_dispatch:
