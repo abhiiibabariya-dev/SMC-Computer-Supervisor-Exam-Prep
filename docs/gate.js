@@ -9,7 +9,7 @@
 if(window.__SMC_UNIFIED_AUTH__)return;window.__SMC_UNIFIED_AUTH__=true;
 var script=document.currentScript,rootUrl='';try{if(script&&script.src)rootUrl=new URL('.',script.src).href}catch(e){}if(!rootUrl)rootUrl=new URL('./',location.href).href;
 var file=(location.pathname.split('/').pop()||'index.html').toLowerCase();
-var PUBLIC_PAGES={'login.html':true,'index.html':true,'404.html':true,'privacy-policy.html':true,'terms-conditions.html':true};
+var PUBLIC_PAGES={'login.html':true,'index.html':true,'404.html':true,'privacy-policy.html':true,'terms-conditions.html':true,'live-jobs.html':true,'govt-jobs.html':true,'answer-key.html':true,'future-hub.html':true,'offline.html':true};
 if(PUBLIC_PAGES[file])return;
 var RETURN_KEY='smc_auth_return',PROFILE_KEY='smc_account',SESSION_KEY='smc_session_active',DEVICE_KEY='smc_device_id',LAST_ACTIVITY_KEY='smc_last_activity',auth=null,processing=false,deviceId=null,sessionCheckInterval=null,inactivityTimeout=null,INACTIVITY_LIMIT=30*60*1000; // 30 minutes
 function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return({'&':'&','<':'<','>':'>','"':'"',"'":"'"})[c]})}
