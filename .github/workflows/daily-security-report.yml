@@ -1,0 +1,181 @@
+name: Daily Security Report
+
+on:
+  schedule:
+    - cron: '30 2 * * *'  # 08:00 IST daily
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-security-report
+  cancel-in-progress: false
+
+env:
+  TO_EMAIL: 'abhiiibabariya@gmail.com'
+
+jobs:
+  scan-and-report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Audit root dependencies
+        run: |
+          npm install --package-lock-only --no-audit --ignore-scripts
+          npm audit --json > root-audit.json || true
+          total=$(python3 -c "import json;d=json.load(open('root-audit.json'));v=d.get('metadata',{}).get('vulnerabilities',{});print(v)")
+          echo "ROOT_VULNS=$total" >> "$GITHUB_ENV"
+          npm audit || true
+
+      - name: Audit functions dependencies
+        working-directory: functions
+        run: |
+          npm install --package-lock-only --no-audit --ignore-scripts
+          npm audit --json > ../functions-audit.json || true
+          total=$(python3 -c "import json;d=json.load(open('../functions-audit.json'));v=d.get('metadata',{}).get('vulnerabilities',{});print(v)")
+          echo "FUNCTIONS_VULNS=$total" >> "$GITHUB_ENV"
+          npm audit || true
+
+      - name: List dependency trees
+        run: |
+          npm ls > root-ls.txt 2>&1 || true
+          (cd functions && npm ls > ../functions-ls.txt 2>&1) || true
+
+      - name: Fetch Dependabot alerts
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api repos/${{ github.repository }}/dependabot/alerts --paginate \
+            --jq '.[] | select(.state=="open") | [.dependency.package.name, .dependency.manifest_path, .security_advisory.severity, .security_advisory.ghsa_id, ([.security_advisory.vulnerabilities[].first_patched_version.identifier] | join("/"))] | @tsv' \
+            > dependabot-open.tsv || true
+          open_count=$(wc -l < dependabot-open.tsv)
+          echo "DEPENDABOT_OPEN=$open_count" >> "$GITHUB_ENV"
+
+      - name: Fetch CodeQL findings
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api repos/${{ github.repository }}/code-scanning/alerts --paginate \
+            --jq '[.[] | select(.state=="open")] | length' > codeql-open.txt || true
+          echo "CODEQL_OPEN=$(cat codeql-open.txt || echo 0)" >> "$GITHUB_ENV"
+
+      - name: Fetch secret scanning status
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api repos/${{ github.repository }}/secret-scanning/alerts --paginate \
+            --jq '[.[] | select(.state=="open")] | length' > secrets-open.txt || true
+          echo "SECRETS_OPEN=$(cat secrets-open.txt || echo 0)" >> "$GITHUB_ENV"
+
+      - name: List open security PRs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh pr list --repo "${{ github.repository }}" --state open --search "security in:title" \
+            --json number,title,url --jq '.[] | [.number,.title,.url] | @tsv' > security-prs.tsv || true
+
+      - name: Generate report files
+        run: |
+          python3 - <<'PY'
+          import json, os, datetime
+          from pathlib import Path
+
+          now = datetime.datetime.now(datetime.timezone.utc)
+          root = json.loads(Path('root-audit.json').read_text() or '{}')
+          funcs = json.loads(Path('functions-audit.json').read_text() or '{}')
+
+          def counts(a):
+              return a.get('metadata', {}).get('vulnerabilities', {})
+
+          rc, fc = counts(root), counts(funcs)
+          db_lines = Path('dependabot-open.tsv').read_text().strip().splitlines() if Path('dependabot-open.tsv').exists() else []
+          pr_lines = Path('security-prs.tsv').read_text().strip().splitlines() if Path('security-prs.tsv').exists() else []
+
+          severity_rows = ''
+          for name, manifest, sev, ghsa, patched in [l.split('\t') for l in db_lines if l.count('\t') == 4]:
+              sev_color = {'critical':'#dc2626','high':'#ea580c','medium':'#ca8a04','low':'#65a30d'}.get(sev,'#64748b')
+              severity_rows += f'<tr><td>{name}</td><td>{manifest}</td><td><span style="color:{sev_color};font-weight:600">{sev}</span></td><td>{ghsa}</td><td>{patched}</td></tr>\n'
+
+          pr_rows = ''.join(f'<tr><td>#{n}</td><td>{t}</td><td><a href="{u}">{u}</a></td></tr>' for n,t,u in [l.split('\t') for l in pr_lines if l.count('\t') == 2])
+
+          overall = 'SECURE' if (rc.get('total',0)+fc.get('total',0))==0 and int(os.environ.get('CODEQL_OPEN','0') or 0)==0 else 'ATTENTION REQUIRED'
+
+          html = f'''<html><body style="font-family:Arial,sans-serif;max-width:800px;margin:0 auto;padding:20px;background:#0b0f1a;color:#cbd5e1">
+          <div style="background:#4f46e5;padding:20px;border-radius:8px 8px 0 0;text-align:center"><h1 style="color:#fff;margin:0">Daily Security Report</h1>
+          <p style="color:#e0e7ff;margin:5px 0 0">SMC Computer Supervisor Exam Prep</p></div>
+          <div style="background:#131a2a;padding:24px;border:1px solid #1e293b;border-top:none">
+          <h2 style="color:#e0e7ff">Scan: {now.strftime('%Y-%m-%d %H:%M UTC')}</h2>
+          <p style="font-size:18px"><b>Status:</b> <span style="color:{'#22c55e' if overall=='SECURE' else '#f59e0b'}">{overall}</span></p>
+          <h3 style="color:#86efac">Dependency Vulnerabilities</h3>
+          <table style="width:100%;border-collapse:collapse"><tr style="background:#1e293b"><th style="padding:8px">Scope</th><th>Critical</th><th>High</th><th>Moderate</th><th>Low</th><th>Total</th></tr>
+          <tr><td style="padding:8px">Root</td><td>{rc.get('critical',0)}</td><td>{rc.get('high',0)}</td><td>{rc.get('moderate',0)}</td><td>{rc.get('low',0)}</td><td>{rc.get('total',0)}</td></tr>
+          <tr><td style="padding:8px">Functions</td><td>{fc.get('critical',0)}</td><td>{fc.get('high',0)}</td><td>{fc.get('moderate',0)}</td><td>{fc.get('low',0)}</td><td>{fc.get('total',0)}</td></tr></table>
+          <h3 style="color:#86efac">Open Dependabot Alerts ({len(db_lines)})</h3>
+          <table style="width:100%;border-collapse:collapse"><tr style="background:#1e293b"><th style="padding:8px">Package</th><th>Manifest</th><th>Severity</th><th>GHSA</th><th>Patched</th></tr>{severity_rows}</table>
+          <h3 style="color:#86efac">SAST / Secrets</h3>
+          <p>CodeQL open findings: {os.environ.get('CODEQL_OPEN','0')} | Secret scanning open alerts: {os.environ.get('SECRETS_OPEN','0')}</p>
+          <h3 style="color:#86efac">Open Security PRs</h3>
+          <table style="width:100%;border-collapse:collapse">{pr_rows or '<tr><td style="padding:8px">None</td></tr>'}</table>
+          <p style="margin-top:24px;font-size:12px;color:#64748b;text-align:center">Automated report from GitHub Actions.</p>
+          </div></body></html>'''
+
+          Path('security-report.html').write_text(html)
+          Path('security-report.md').write_text(f'''# Daily Security Report - {now.strftime('%Y-%m-%d')}
+          Status: {overall}
+          Root vulns: {rc} | Functions vulns: {fc}
+          Dependabot open: {len(db_lines)} | CodeQL: {os.environ.get('CODEQL_OPEN',0)} | Secrets: {os.environ.get('SECRETS_OPEN',0)}
+          ''')
+          print('Report generated:', overall)
+          PY
+
+      - name: Upload report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-security-report-${{ github.run_id }}
+          path: |
+            security-report.html
+            security-report.md
+            dependabot-open.tsv
+            root-ls.txt
+            functions-ls.txt
+          retention-days: 90
+
+      - name: Send email report
+        if: ${{ secrets.MAIL_USERNAME != '' && secrets.MAIL_APP_PASSWORD != '' }}
+        run: |
+          python3 - <<'PY'
+          import os, smtplib, ssl
+          from email.message import EmailMessage
+          from pathlib import Path
+
+          user = os.environ['MAIL_USERNAME']
+          pwd = os.environ['MAIL_APP_PASSWORD']
+          msg = EmailMessage()
+          msg['Subject'] = 'Daily Security Report - SMC Computer Supervisor Exam Prep'
+          msg['From'] = user
+          msg['To'] = os.environ['TO_EMAIL']
+          msg.set_content(Path('security-report.md').read_text())
+          msg.add_alternative(Path('security-report.html').read_text(), subtype='html')
+
+          with smtplib.SMTP_SSL('smtp.gmail.com', 465, context=ssl.create_default_context()) as s:
+              s.login(user, pwd)
+              s.send_message(msg)
+          print('Email sent to', os.environ['TO_EMAIL'])
+          PY
+        env:
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_APP_PASSWORD: ${{ secrets.MAIL_APP_PASSWORD }}
+
+      - name: Email not configured notice
+        if: ${{ secrets.MAIL_USERNAME == '' || secrets.MAIL_APP_PASSWORD == '' }}
+        run: |
+          echo "::warning::Email delivery pending: set MAIL_USERNAME and MAIL_APP_PASSWORD repository secrets (Gmail app password). Reports are stored as workflow artifacts until configured."
