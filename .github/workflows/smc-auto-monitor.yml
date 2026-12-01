@@ -98,6 +98,13 @@ jobs:
           done
           exit 1
 
+      - name: Publish jobs feed for GitHub Pages
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p docs
+          cp -f gujarat-jobs.json docs/gujarat-jobs.json
+
       - name: Safety-check job snapshot
         shell: bash
         run: |
