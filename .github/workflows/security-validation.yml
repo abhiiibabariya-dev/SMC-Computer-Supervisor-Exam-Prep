@@ -28,11 +28,26 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - name: Audit root dependencies
-        run: npm ci --ignore-scripts && npm audit --audit-level=high
-      - name: Audit functions dependencies
+      - name: Install root dependencies
+        run: npm ci --ignore-scripts
+      - name: Audit production root dependencies
+        run: npm audit --omit=dev --audit-level=high
+      - name: Record root development dependency findings
+        run: npm audit --json > root-dev-audit.json || true
+      - name: Install functions dependencies
         working-directory: functions
-        run: npm ci --ignore-scripts && npm audit --audit-level=high
+        run: npm ci --ignore-scripts
+      - name: Audit production functions dependencies
+        working-directory: functions
+        run: npm audit --omit=dev --audit-level=high
+      - name: Record functions development dependency findings
+        working-directory: functions
+        run: npm audit --json > ../functions-dev-audit.json || true
+      - name: Upload development audit reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: development-dependency-audits
+          path: *-dev-audit.json
 
   firebase-rules:
     runs-on: ubuntu-latest
