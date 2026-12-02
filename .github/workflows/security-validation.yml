@@ -1,0 +1,69 @@
+name: Security Validation
+
+on:
+  pull_request:
+    branches: [master]
+  push:
+    branches: [security/smc-complete-remediation]
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+  pull-requests: read
+
+concurrency:
+  group: security-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  dependency-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install root dependencies
+        run: npm ci --ignore-scripts
+      - name: Audit production root dependencies
+        run: npm audit --omit=dev --audit-level=high
+      - name: Record root development dependency findings
+        run: npm audit --json > root-dev-audit.json || true
+      - name: Install functions dependencies
+        working-directory: functions
+        run: npm ci --ignore-scripts
+      - name: Audit production functions dependencies
+        working-directory: functions
+        run: npm audit --omit=dev --audit-level=high
+      - name: Record functions development dependency findings
+        working-directory: functions
+        run: npm audit --json > ../functions-dev-audit.json || true
+      - name: Upload development audit reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: development-dependency-audits
+          path: *-dev-audit.json
+
+  firebase-rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enforce fail-closed Firebase invariants
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          rules = json.loads(Path('firebase-rules.json').read_text())['rules']
+          assert rules.get('.read') is False, 'root read must remain denied'
+          assert rules.get('.write') is False, 'root write must remain denied'
+          for path in ('audit', 'auth_audit', 'security', 'visits', 'clicks'):
+              node = rules.get(path, {})
+              assert node.get('.read') == 'auth !== null && auth.token.admin === true', f'{path} read must be admin-only'
+          print('Firebase fail-closed invariants passed')
+          PY

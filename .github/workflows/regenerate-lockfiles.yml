@@ -1,0 +1,46 @@
+name: Regenerate Security Lockfiles
+
+on:
+  push:
+    branches: [security/smc-complete-remediation]
+    paths:
+      - package.json
+      - functions/package.json
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: regenerate-lockfiles
+  cancel-in-progress: true
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Update compatible Firebase runtime dependencies
+        run: |
+          npm install --save firebase-admin@latest --ignore-scripts
+          npm --prefix functions install --save firebase-admin@latest firebase-functions@latest --ignore-scripts
+      - name: Regenerate lockfiles without lifecycle scripts
+        run: |
+          npm install --package-lock-only --ignore-scripts
+          npm --prefix functions install --package-lock-only --ignore-scripts
+      - name: Commit regenerated lockfiles
+        run: |
+          git config user.name security-remediation-bot
+          git config user.email actions@github.com
+          git add package.json package-lock.json functions/package.json functions/package-lock.json
+          git diff --cached --quiet || git commit -m 'security: regenerate patched dependency lockfiles'
+          git push
+      - name: Verify production dependency audits
+        run: |
+          npm audit --omit=dev --audit-level=high
+          npm --prefix functions audit --omit=dev --audit-level=high

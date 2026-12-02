@@ -56,7 +56,7 @@ jobs:
               assert 'premium' in rules['premium_content']['$resource']['.read']
               print('Firebase rules: PASS')
           except AssertionError as e:
-              print(f'Firebase rules validation warning: {e}')
+              raise SystemExit(f'Firebase rules validation failed: {e}')
           except Exception as e:
               print(f'Firebase rules validation error: {e}')
               raise
