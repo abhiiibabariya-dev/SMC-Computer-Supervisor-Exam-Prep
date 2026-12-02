@@ -40,7 +40,8 @@ jobs:
                 echo "Successfully fetched $f"
                 if [ ! -s "${f}.json" ] || [ "$(cat "${f}.json")" = "null" ]; then
                   echo "Warning: $f data is empty or null, creating empty JSON"
-                  echo '{}' > "${f}.json"
+                  echo 'DATA_UNAVAILABLE' >&2
+              exit 1
                 fi
                 success=true
               else
@@ -51,7 +52,8 @@ jobs:
             done
             if [ "$success" = false ]; then
               echo "Warning: All retries failed for $f, creating empty JSON"
-              echo '{}' > "${f}.json"
+              echo 'DATA_UNAVAILABLE' >&2
+              exit 1
             fi
           done
           echo "Finished fetching Firebase data"
