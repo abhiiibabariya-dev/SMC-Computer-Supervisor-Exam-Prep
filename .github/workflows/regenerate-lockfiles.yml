@@ -33,16 +33,14 @@ jobs:
         run: |
           npm install --package-lock-only --ignore-scripts
           npm --prefix functions install --package-lock-only --ignore-scripts
-      - name: Verify production dependency audits
-        run: |
-          npm install --ignore-scripts
-          npm --prefix functions install --ignore-scripts
-          npm audit --omit=dev --audit-level=high
-          npm --prefix functions audit --omit=dev --audit-level=high
       - name: Commit regenerated lockfiles
         run: |
           git config user.name security-remediation-bot
           git config user.email actions@github.com
-          git add package-lock.json functions/package-lock.json
+          git add package.json package-lock.json functions/package.json functions/package-lock.json
           git diff --cached --quiet || git commit -m 'security: regenerate patched dependency lockfiles'
           git push
+      - name: Verify production dependency audits
+        run: |
+          npm audit --omit=dev --audit-level=high
+          npm --prefix functions audit --omit=dev --audit-level=high
