@@ -195,7 +195,7 @@ jobs:
           test -f functions/index.js && node --check functions/index.js && echo "functions syntax OK"
 
       - name: Commit and open remediation PR
-        if: env.SCOPE == 'deps-only'
+        if: false && env.SCOPE == 'deps-only'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -236,7 +236,7 @@ jobs:
           fi
 
       - name: Open Node 22 upgrade PR
-        if: env.SCOPE == 'node22-upgrade'
+        if: false && env.SCOPE == 'node22-upgrade'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
