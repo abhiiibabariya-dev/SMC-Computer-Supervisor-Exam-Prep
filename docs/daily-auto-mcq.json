@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "gk": [
     "Sabarmati Ashram was established by Gandhi in 1917.",
-    "Gujarat has the longest coastline in India (~1,600 km)."
+    "Statue of Unity is the world’s tallest statue at 182 m, in Gujarat."
   ],
   "mcqs": [
     {
@@ -16,14 +16,14 @@
       "topic": "Gujarat GK"
     },
     {
-      "q": "Sabarmati Ashram was set up in which year?",
+      "q": "Narmada river flows into which sea?",
       "o": [
-        "1915",
-        "1917",
-        "1920"
+        "Bay of Bengal",
+        "Arabian Sea",
+        "Red Sea"
       ],
       "a": 1,
-      "topic": "Modern History"
+      "topic": "Geography"
     },
     {
       "q": "Surat is known as the city of?",
