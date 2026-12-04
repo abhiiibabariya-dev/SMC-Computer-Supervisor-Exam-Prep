@@ -1,20 +1,10 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "gk": [
-    "Sabarmati Ashram was established by Gandhi in 1917.",
+    "Lothal in Gujarat was a Harappan port city.",
     "Statue of Unity is the world’s tallest statue at 182 m, in Gujarat."
   ],
   "mcqs": [
-    {
-      "q": "Gir National Park is famous for?",
-      "o": [
-        "Tigers",
-        "Asiatic Lions",
-        "Elephants"
-      ],
-      "a": 1,
-      "topic": "Gujarat GK"
-    },
     {
       "q": "Narmada river flows into which sea?",
       "o": [
@@ -26,13 +16,23 @@
       "topic": "Geography"
     },
     {
-      "q": "Surat is known as the city of?",
+      "q": "Which is the tallest statue in the world?",
       "o": [
-        "Diamonds",
-        "Silk only",
-        "Steel"
+        "Spring Temple Buddha",
+        "Statue of Unity",
+        "Laykyun Sekkya"
       ],
-      "a": 0,
+      "a": 1,
+      "topic": "Gujarat GK"
+    },
+    {
+      "q": "Gir National Park is famous for?",
+      "o": [
+        "Tigers",
+        "Asiatic Lions",
+        "Elephants"
+      ],
+      "a": 1,
       "topic": "Gujarat GK"
     }
   ]
