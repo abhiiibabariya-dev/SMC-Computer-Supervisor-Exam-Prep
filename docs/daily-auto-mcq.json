@@ -1,19 +1,29 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "gk": [
-    "Lothal in Gujarat was a Harappan port city.",
-    "Statue of Unity is the world’s tallest statue at 182 m, in Gujarat."
+    "Statue of Unity is the world’s tallest statue at 182 m, in Gujarat.",
+    "Gujarat’s Sardar Sarovar Dam is on the Narmada river."
   ],
   "mcqs": [
     {
-      "q": "Narmada river flows into which sea?",
+      "q": "Lothal is associated with which civilization?",
       "o": [
-        "Bay of Bengal",
-        "Arabian Sea",
-        "Red Sea"
+        "Harappan",
+        "Mauryan",
+        "Gupta"
       ],
-      "a": 1,
-      "topic": "Geography"
+      "a": 0,
+      "topic": "History"
+    },
+    {
+      "q": "Surat is known as the city of?",
+      "o": [
+        "Diamonds",
+        "Silk only",
+        "Steel"
+      ],
+      "a": 0,
+      "topic": "Gujarat GK"
     },
     {
       "q": "Which is the tallest statue in the world?",
@@ -21,16 +31,6 @@
         "Spring Temple Buddha",
         "Statue of Unity",
         "Laykyun Sekkya"
-      ],
-      "a": 1,
-      "topic": "Gujarat GK"
-    },
-    {
-      "q": "Gir National Park is famous for?",
-      "o": [
-        "Tigers",
-        "Asiatic Lions",
-        "Elephants"
       ],
       "a": 1,
       "topic": "Gujarat GK"
