@@ -37,7 +37,7 @@
       "$id": {
         ".read": "auth !== null && (auth.token.admin === true || data.child('uid').val() === auth.uid)",
         ".write": "auth !== null && auth.token.admin === true",
-        ".validate": "newData.hasChildren(['orderId','uid','plan','amount','txnId','normalizedTxnId','status','createdAt']) && newData.child('status').val() in ['pending','approved','rejected','failed','refunded'] && (newData.child('status').val() === 'pending' ? newData.child('uid').val() === auth.uid && !data.exists() : auth.token.admin === true)"
+        ".validate": "newData.hasChildren(['orderId','uid','plan','amount','txnId','normalizedTxnId','status','createdAt']) && (newData.child('status').val() === 'pending' || newData.child('status').val() === 'approved' || newData.child('status').val() === 'rejected' || newData.child('status').val() === 'failed' || newData.child('status').val() === 'refunded') && (newData.child('status').val() === 'pending' ? newData.child('uid').val() === auth.uid && !data.exists() : auth.token.admin === true)"
       }
     },
     "products": {
