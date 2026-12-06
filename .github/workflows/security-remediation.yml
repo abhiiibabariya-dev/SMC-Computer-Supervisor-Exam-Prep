@@ -126,9 +126,7 @@ jobs:
           from pathlib import Path
 
           # Remove outdated overrides that pin vulnerable versions, keep the rest current
-          targets = ['qs','stream-json','undici','nodemailer','follow-redirects','body-parser',
-                     'proxy-addr','compression','@hono/node-server','@modelcontextprotocol/sdk',
-                     'node-forge','minimatch']
+          targets = []
           for pfile in ['package.json','functions/package.json']:
               p = Path(pfile)
               pkg = json.loads(p.read_text())
