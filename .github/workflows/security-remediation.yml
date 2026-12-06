@@ -143,10 +143,9 @@ jobs:
           PY
           # Nodemailer: user minimum 8.0.4; alerts ask 10.0.13 — install latest 8.x-compatible-with-22
           (cd functions && npm install --ignore-scripts --no-audit)
-          # Let npm resolve patched transitive versions now that overrides are lifted
-          npm install --ignore-scripts --no-audit
-          (cd functions && npm install --ignore-scripts --no-audit)
-          # Targeted transitive bumps for the audited advisories
+          # Resolve patched transitive versions through the supported Firebase CLI release.
+          npm install --save-dev firebase-tools@latest --ignore-scripts --no-audit
+          (cd functions && npm install --save-dev firebase-tools@latest --ignore-scripts --no-audit)
           npm install --ignore-scripts --no-audit
           (cd functions && npm install --ignore-scripts --no-audit)
 
