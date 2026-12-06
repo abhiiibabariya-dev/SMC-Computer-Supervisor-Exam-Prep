@@ -142,13 +142,13 @@ jobs:
           print('Overrides cleaned')
           PY
           # Nodemailer: user minimum 8.0.4; alerts ask 10.0.13 — install latest 8.x-compatible-with-22
-          (cd functions && npm install --package-lock-only --ignore-scripts --no-audit)
+          (cd functions && npm install --ignore-scripts --no-audit)
           # Let npm resolve patched transitive versions now that overrides are lifted
-          npm install --package-lock-only --ignore-scripts --no-audit
-          (cd functions && npm install --package-lock-only --ignore-scripts --no-audit)
+          npm install --ignore-scripts --no-audit
+          (cd functions && npm install --ignore-scripts --no-audit)
           # Targeted transitive bumps for the audited advisories
-          npm install --package-lock-only --ignore-scripts --no-audit
-          (cd functions && npm install --package-lock-only --ignore-scripts --no-audit)
+          npm install --ignore-scripts --no-audit
+          (cd functions && npm install --ignore-scripts --no-audit)
 
       - name: Verify patch results
         if: env.SCOPE == 'deps-only'
