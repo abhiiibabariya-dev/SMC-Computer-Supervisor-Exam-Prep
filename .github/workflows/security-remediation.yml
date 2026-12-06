@@ -200,6 +200,10 @@ jobs:
           BRANCH="${GITHUB_REF_NAME}"
           git checkout "$BRANCH"
           git add package.json package-lock.json functions/package.json functions/package-lock.json
+          if git diff --cached --quiet; then
+            echo "No dependency manifest changes to commit."
+            exit 0
+          fi
           git commit -m "security: remediate Dependabot dependency vulnerabilities"
           git push origin "$BRANCH"
           if gh pr list --head "$BRANCH" --repo "${{ github.repository }}" --json number | grep -q number; then
