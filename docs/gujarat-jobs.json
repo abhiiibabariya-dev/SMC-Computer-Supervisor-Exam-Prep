@@ -1,10 +1,22 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 789,
-  "new_items": 3,
+  "total": 790,
+  "new_items": 1,
   "updated_items": 0,
   "items": [
+    {
+      "id": "df8ff5db31fd90571f42",
+      "source": "Gujarat Jobs Google News Discovery",
+      "title": "GSSSB Assistant Technical, Class III Recruitment 2026 – Apply Online for 14 Posts - FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV3g2YXA3clpYRURyVlByMDE1NUxJdDdqR2VubFFUSHYzeWw1cXJaNnFyX0JncUNpdnhJX1RDVUpGX2w5bzVJU2Zidk5HNjhiSkJJQmU4M3ZJZndJZlU0aTgyd3NVc1lfeXRFeElLZzdiSFhRdzRPcGp1TFMtVFNDU2VuaWkzd2ViNnNCTTRENEdKT0V3V0dTUXRzMU1pV0E?oc=5",
+      "priority": "high",
+      "source_type": "discovery",
+      "checked_at": "2026-12-06T00:29:51.837716+00:00",
+      "first_seen_at": "2026-12-06T00:31:33.339617+00:00",
+      "last_changed_at": "2026-12-06T00:31:33.339617+00:00",
+      "change_type": "new"
+    },
     {
       "id": "265f2b91d97c40eb795f",
       "source": "Gujarat Jobs Google News Discovery",
@@ -9474,5 +9486,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-05T18:30:41.269505+00:00"
+  "updated_at": "2026-12-06T00:31:33.339617+00:00"
 }
