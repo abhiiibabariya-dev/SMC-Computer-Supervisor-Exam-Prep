@@ -36,7 +36,8 @@
       ".read": "auth !== null && auth.token.admin === true",
       "$id": {
         ".read": "auth !== null && (auth.token.admin === true || data.child('uid').val() === auth.uid)",
-        ".write": "auth !== null && (auth.token.admin === true || (!data.exists() && newData.child('uid').val() === auth.uid && newData.child('status').val() === 'pending'))"
+        ".write": "auth !== null && auth.token.admin === true",
+        ".validate": "newData.hasChildren(['orderId','uid','plan','amount','txnId','normalizedTxnId','status','createdAt']) && newData.child('status').val() in ['pending','approved','rejected','failed','refunded'] && (newData.child('status').val() === 'pending' ? newData.child('uid').val() === auth.uid && !data.exists() : auth.token.admin === true)"
       }
     },
     "premium_content": {
@@ -48,14 +49,14 @@
     "audit": {
       ".read": "auth !== null && auth.token.admin === true",
       "$id": {
-        ".write": "auth !== null && !data.exists() && newData.child('uid').val() === auth.uid",
+        ".write": false,
         ".validate": "newData.hasChildren(['uid','ev','t'])"
       }
     },
     "auth_audit": {
       ".read": "auth !== null && auth.token.admin === true",
       "$id": {
-        ".write": "auth !== null && !data.exists() && newData.child('uid').val() === auth.uid",
+        ".write": "auth !== null && !data.exists() && newData.child('uid').val() === auth.uid && newData.child('event').isString() && newData.child('event').val().length <= 80",
         ".validate": "newData.hasChildren(['uid','event','t'])"
       }
     },
