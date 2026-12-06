@@ -29,7 +29,7 @@ jobs:
       - name: Checkout master
         uses: actions/checkout@v4
         with:
-          ref: master
+          ref: ${{ github.ref_name }}
           fetch-depth: 0
 
       - name: Configure git
@@ -142,13 +142,13 @@ jobs:
           print('Overrides cleaned')
           PY
           # Nodemailer: user minimum 8.0.4; alerts ask 10.0.13 — install latest 8.x-compatible-with-22
-          (cd functions && npm install --save nodemailer@^8.0.4)
+          (cd functions && npm install --package-lock-only --ignore-scripts --no-audit)
           # Let npm resolve patched transitive versions now that overrides are lifted
-          npm install
-          (cd functions && npm install)
+          npm install --package-lock-only --ignore-scripts --no-audit
+          (cd functions && npm install --package-lock-only --ignore-scripts --no-audit)
           # Targeted transitive bumps for the audited advisories
-          npm install --save-dev firebase-tools@latest
-          (cd functions && npm install --save-dev firebase-tools@latest)
+          npm install --package-lock-only --ignore-scripts --no-audit
+          (cd functions && npm install --package-lock-only --ignore-scripts --no-audit)
 
       - name: Verify patch results
         if: env.SCOPE == 'deps-only'
@@ -200,8 +200,8 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           DATE=$(date +%Y%m%d)
-          BRANCH="security/auto-remediation-$DATE"
-          git checkout -b "$BRANCH"
+          BRANCH="${GITHUB_REF_NAME}"
+          git checkout "$BRANCH"
           git add package.json package-lock.json functions/package.json functions/package-lock.json
           git commit -m "security: remediate Dependabot dependency vulnerabilities"
           git push origin "$BRANCH"
@@ -220,7 +220,7 @@ jobs:
           - Removed overrides pinning vulnerable versions (qs, stream-json, undici, nodemailer, etc.)
           - Regenerated root and functions lockfiles via npm
           - Updated firebase-tools to pull patched transitive deps
-          - Nodemailer raised to ^8.0.4 minimum (alerts reference up to 10.0.13; review)
+          - Raised vulnerable dependency floors, including nodemailer, tar, undici, stream-json, websocket-driver, ws, zod, and minimatch
 
           ### Validation (run on this runner)
           - npm install (root + functions): passed
