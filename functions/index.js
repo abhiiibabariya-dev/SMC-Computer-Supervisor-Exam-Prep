@@ -154,6 +154,29 @@ exports.verifyPayment = functions.https.onCall(async (data, context) => {
   return { success: true, status: payment.status, message: 'Payment remains pending administrator verification' };
 });
 
+exports.createProduct = functions.https.onCall(async (data, context) => {
+  if (!context.auth || context.auth.token.admin !== true) throw new functions.https.HttpsError('permission-denied', 'Admin access required');
+  const { productId, name, description, price, category, contentRef, published } = data || {};
+  if (!/^[a-z0-9_-]{3,80}$/.test(String(productId || '')) || !String(name || '').trim() || !Number.isInteger(Number(price)) || Number(price) < 0) throw new functions.https.HttpsError('invalid-argument', 'Invalid product');
+  const now = new Date().toISOString();
+  await db.ref(`products/${productId}`).set({ productId, name: String(name).trim().slice(0, 160), description: String(description || '').slice(0, 2000), price: Number(price), category: String(category || 'digital').slice(0, 80), contentRef: String(contentRef || '').slice(0, 200), published: published === true, createdAt: now, updatedAt: now });
+  await db.ref('audit').push({ uid: context.auth.uid, ev: 'product_updated', t: now, d: { productId, price: Number(price), published: published === true } });
+  return { success: true, productId };
+});
+
+exports.createProductPurchase = functions.https.onCall(async (data, context) => {
+  if (!context.auth) throw new functions.https.HttpsError('unauthenticated', 'User must be authenticated');
+  const productId = String(data?.productId || '');
+  const productSnap = await db.ref(`products/${productId}`).once('value');
+  const product = productSnap.val();
+  if (!product || product.published !== true) throw new functions.https.HttpsError('not-found', 'Product unavailable');
+  const purchaseId = `PUR-${Date.now().toString(36).toUpperCase()}-${Math.random().toString(36).slice(2,8).toUpperCase()}`;
+  const now = new Date().toISOString();
+  await db.ref(`purchases/${purchaseId}`).set({ purchaseId, uid: context.auth.uid, productId, amount: Number(product.price), status: 'pending', createdAt: now });
+  await db.ref('audit').push({ uid: context.auth.uid, ev: 'product_purchase_created', t: now, d: { purchaseId, productId, amount: Number(product.price), status: 'pending' } });
+  return { success: true, purchaseId, status: 'pending', amount: Number(product.price) };
+});
+
 // Cloud Function: Get user's subscription status (for client-side checks)
 exports.getSubscriptionStatus = functions.https.onCall(async (data, context) => {
   if (!context.auth) {
@@ -476,11 +499,18 @@ exports.checkSession = functions.https.onCall(async (data, context) => {
     if (!session.active) {
       return { valid: false, reason: 'session_revoked', revokedAt: session.revokedAt, revokedBy: session.revokedBy };
     }
-
-    // Update last seen
-    await sessionRef.update({ lastSeen: new Date().toISOString() });
-
-    return { valid: true, session };
+    const lastSeenMs = Date.parse(session.lastSeen || session.createdAt || '');
+    const nowMs = Date.now();
+    if (!Number.isFinite(lastSeenMs) || nowMs - lastSeenMs >= 10 * 60 * 1000) {
+      const expiredAt = new Date(nowMs).toISOString();
+      await auth.revokeRefreshTokens(uid);
+      await sessionRef.update({ active: false, revokedAt: expiredAt, revokedBy: 'inactivity_timeout' });
+      await db.ref('audit').push({ uid, ev: 'session_expired', t: expiredAt, d: { deviceId, reason: 'inactivity_timeout' } });
+      return { valid: false, reason: 'inactivity_timeout', expiredAt };
+    }
+    const now = new Date(nowMs).toISOString();
+    await sessionRef.update({ lastSeen: now });
+    return { valid: true, session: { ...session, lastSeen: now } };
 
   } catch (error) {
     console.error('Check session error:', error);
