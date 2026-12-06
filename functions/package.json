@@ -38,6 +38,7 @@
     "tar": "~8.0.2",
     "websocket-driver": "~0.8.1",
     "zod": "~4.6.6",
-    "minimatch": "~11.0.8"
+    "minimatch": "~11.0.8",
+    "ws": "~8.23.1"
   }
 }
