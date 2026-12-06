@@ -1,16 +1,10 @@
 const functions = require('firebase-functions');
 const admin = require('firebase-admin');
-const axios = require('axios');
 const nodemailer = require('nodemailer');
 
 admin.initializeApp();
 const db = admin.database();
 const auth = admin.auth();
-
-// Configuration - these should be set via Firebase Functions config
-const UPI_MERCHANT_ID = functions.config().upi?.merchant_id || process.env.UPI_MERCHANT_ID;
-const UPI_API_KEY = functions.config().upi?.api_key || process.env.UPI_API_KEY;
-const UPI_CALLBACK_URL = functions.config().upi?.callback_url || process.env.UPI_CALLBACK_URL;
 
 // Email configuration (set via Firebase Functions config or environment variables)
 const EMAIL_HOST = functions.config().email?.host || process.env.EMAIL_HOST || 'smtp.gmail.com';
@@ -19,45 +13,6 @@ const EMAIL_SECURE = (functions.config().email?.secure || process.env.EMAIL_SECU
 const EMAIL_USER = functions.config().email?.user || process.env.EMAIL_USER;
 const EMAIL_PASS = functions.config().email?.pass || process.env.EMAIL_PASS;
 const ADMIN_EMAIL = functions.config().email?.admin || process.env.ADMIN_EMAIL || 'abhibabariya@gmail.com';
-
-// Verify UPI payment with bank/payment gateway
-async function verifyUPIPayment(txnId, amount, merchantId, apiKey) {
-  try {
-    // Example: Verify with a UPI payment gateway API
-    // This is a template - actual implementation depends on your payment provider
-    const response = await axios.post(
-      `https://api.razorpay.com/v1/payments/${txnId}`, // Example endpoint
-      {
-        transaction_id: txnId,
-        amount: amount,
-        merchant_id: merchantId
-      },
-      {
-        auth: {
-          username: apiKey,
-          password: '' // Many UPI APIs use API key as username
-        },
-        timeout: 10000
-      }
-    );
-
-    // Check if payment is successful
-    // Response structure varies by provider - adjust accordingly
-    return {
-      success: response.data.status === 'captured' || response.data.status === 'success',
-      status: response.data.status,
-      rawResponse: response.data
-    };
-  } catch (error) {
-    console.error('UPI verification failed:', error.message);
-    // Return failed verification but don't throw - we handle gracefully
-    return {
-      success: false,
-      status: 'verification_failed',
-      error: error.message
-    };
-  }
-}
 
 // Create nodemailer transporter for sending emails
 function createTransporter() {
@@ -167,151 +122,59 @@ async function sendLoginNotification(user, deviceInfo, ip) {
 }
 
 // Cloud Function: Verify payment and update user subscription
+exports.createPaymentRequest = functions.https.onCall(async (data, context) => {
+  if (!context.auth) throw new functions.https.HttpsError('unauthenticated', 'User must be authenticated');
+  const { orderId, txnId, name, phone, email, plan, amount } = data || {};
+  const prices = { premium99: 99, premium199: 199 };
+  if (!orderId || !/^[A-Z0-9-]{8,80}$/.test(String(orderId))) throw new functions.https.HttpsError('invalid-argument', 'Invalid order ID');
+  if (!prices[plan] || Number(amount) !== prices[plan]) throw new functions.https.HttpsError('invalid-argument', 'Invalid plan or amount');
+  const normalizedTxnId = String(txnId || '').trim().toUpperCase().replace(/\s+/g, '');
+  if (!/^[A-Z0-9-]{6,80}$/.test(normalizedTxnId)) throw new functions.https.HttpsError('invalid-argument', 'Invalid UPI transaction ID');
+  if (!String(name || '').trim() || !/^\d{10}$/.test(String(phone || ''))) throw new functions.https.HttpsError('invalid-argument', 'Valid name and phone are required');
+  const orderRef = db.ref(`payment_requests/${orderId}`);
+  const existing = await orderRef.once('value');
+  if (existing.exists()) throw new functions.https.HttpsError('already-exists', 'Order already exists');
+  const duplicate = await db.ref('payment_requests').orderByChild('normalizedTxnId').equalTo(normalizedTxnId).once('value');
+  if (duplicate.exists()) throw new functions.https.HttpsError('already-exists', 'This UPI transaction ID was already submitted');
+  const now = new Date().toISOString();
+  await orderRef.set({ orderId: String(orderId), uid: context.auth.uid, email: context.auth.token.email || String(email || '').trim(), name: String(name).trim().slice(0, 120), phone: String(phone), plan, planLabel: plan === 'premium199' ? 'Premium ₹199' : 'Premium ₹99', amount: prices[plan], txnId: String(txnId).trim(), normalizedTxnId, status: 'pending', createdAt: now, source: 'website' });
+  await db.ref('audit').push({ uid: context.auth.uid, ev: 'payment_submitted', t: now, d: { orderId: String(orderId), plan, amount: prices[plan], txnId: normalizedTxnId, status: 'pending' } });
+  return { success: true, orderId: String(orderId), status: 'pending' };
+});
+
 exports.verifyPayment = functions.https.onCall(async (data, context) => {
-  // Ensure user is authenticated
-  if (!context.auth) {
-    throw new functions.https.HttpsError('unauthenticated', 'User must be authenticated');
-  }
+  if (!context.auth) throw new functions.https.HttpsError('unauthenticated', 'User must be authenticated');
+  const orderId = String(data?.orderId || '');
+  const paymentSnap = await db.ref(`payment_requests/${orderId}`).once('value');
+  const payment = paymentSnap.val();
+  if (!payment) throw new functions.https.HttpsError('not-found', 'Payment request not found');
+  if (payment.uid !== context.auth.uid) throw new functions.https.HttpsError('permission-denied', 'Payment request does not belong to user');
+  if (payment.status === 'approved') return { success: true, status: 'approved', plan: payment.approvedPlan || payment.plan };
+  if (!['pending', 'rejected', 'failed'].includes(payment.status)) throw new functions.https.HttpsError('failed-precondition', 'Payment cannot be resubmitted in its current state');
+  return { success: true, status: payment.status, message: 'Payment remains pending administrator verification' };
+});
 
-  const { orderId, txnId, amount, plan } = data;
-  const uid = context.auth.uid;
+exports.createProduct = functions.https.onCall(async (data, context) => {
+  if (!context.auth || context.auth.token.admin !== true) throw new functions.https.HttpsError('permission-denied', 'Admin access required');
+  const { productId, name, description, price, category, contentRef, published } = data || {};
+  if (!/^[a-z0-9_-]{3,80}$/.test(String(productId || '')) || !String(name || '').trim() || !Number.isInteger(Number(price)) || Number(price) < 0) throw new functions.https.HttpsError('invalid-argument', 'Invalid product');
+  const now = new Date().toISOString();
+  await db.ref(`products/${productId}`).set({ productId, name: String(name).trim().slice(0, 160), description: String(description || '').slice(0, 2000), price: Number(price), category: String(category || 'digital').slice(0, 80), contentRef: String(contentRef || '').slice(0, 200), published: published === true, createdAt: now, updatedAt: now });
+  await db.ref('audit').push({ uid: context.auth.uid, ev: 'product_updated', t: now, d: { productId, price: Number(price), published: published === true } });
+  return { success: true, productId };
+});
 
-  // Validate required fields
-  if (!orderId || !txnId || !amount || !plan) {
-    throw new functions.https.HttpsError('invalid-argument', 'Missing required fields');
-  }
-
-  // Validate plan type
-  if (!['premium99', 'premium199'].includes(plan)) {
-    throw new functions.https.HttpsError('invalid-argument', 'Invalid plan type');
-  }
-
-  // Validate amount matches plan
-  const expectedAmount = plan === 'premium99' ? 99 : 199;
-  if (Number(amount) !== expectedAmount) {
-    throw new functions.https.HttpsError('invalid-argument', 'Amount does not match plan');
-  }
-
-  try {
-    // Get the payment request from database
-    const paymentRef = db.ref(`payment_requests/${orderId}`);
-    const paymentSnap = await paymentRef.once('value');
-    const paymentData = paymentSnap.val();
-
-    if (!paymentData) {
-      throw new functions.https.HttpsError('not-found', 'Payment request not found');
-    }
-
-    // Verify this payment belongs to the authenticated user
-    if (paymentData.uid !== uid) {
-      throw new functions.https.HttpsError('permission-denied', 'Payment request does not belong to user');
-    }
-
-    // Check if already processed
-    if (paymentData.status === 'approved') {
-      throw new functions.https.HttpsError('already-exists', 'Payment already processed');
-    }
-
-    // Verify UPI payment server-side
-    // NOTE: In production, implement actual UPI gateway verification here
-    // For now, we simulate verification - replace with real implementation
-    let verificationResult;
-
-    if (UPI_MERCHANT_ID && UPI_API_KEY) {
-      // Real verification with payment gateway
-      verificationResult = await verifyUPIPayment(txnId, amount, UPI_MERCHANT_ID, UPI_API_KEY);
-    } else {
-      // Fail closed: no UPI credentials configured, so we cannot verify.
-      console.error('UPI credentials not configured - rejecting payment verification');
-      await paymentRef.update({
-        status: 'failed',
-        verificationResult: { success: false, status: 'credentials_not_configured' },
-        verifiedAt: new Date().toISOString(),
-        verifiedBy: 'system'
-      });
-      throw new functions.https.HttpsError('failed-precondition', 'Payment verification is not configured on the server. Contact the administrator.');
-    }
-
-    if (!verificationResult.success) {
-      // Update payment request with failure
-      await paymentRef.update({
-        status: 'failed',
-        verificationResult: verificationResult,
-        verifiedAt: new Date().toISOString(),
-        verifiedBy: 'system'
-      });
-
-      throw new functions.https.HttpsError('failed-precondition', 'Payment verification failed');
-    }
-
-    // Payment verified successfully - update user subscription
-    const isPremium199 = plan === 'premium199';
-    const planLabel = isPremium199 ? 'Premium ₹199' : 'Premium ₹99';
-
-    const userUpdates = {
-      plan: plan,
-      planLabel: planLabel,
-      subscriptionStatus: 'active',
-      expiresAt: null, // Lifetime subscription
-      entitlements: {
-        mockTests: true,
-        fullAccess: isPremium199
-      },
-      updatedAt: new Date().toISOString()
-    };
-
-    // Update user record
-    await db.ref(`users/${uid}`).update(userUpdates);
-
-    // Set Custom Claims for premium access (server-side enforcement)
-    const customClaims = {
-      premium: true,
-      premiumPlan: plan,
-      fullAccess: isPremium199,
-      subscriptionStatus: 'active'
-    };
-    await auth.setCustomUserClaims(uid, customClaims);
-
-    // Update payment request
-    await paymentRef.update({
-      status: 'approved',
-      verifiedAt: new Date().toISOString(),
-      verifiedBy: uid,
-      verificationResult: verificationResult,
-      approvedPlan: plan
-    });
-
-    // Log audit trail
-    await db.ref('audit').push({
-      uid: uid,
-      ev: 'subscription_activated',
-      t: new Date().toISOString(),
-      d: {
-        plan: plan,
-        orderId: orderId,
-        txnId: txnId,
-        amount: amount,
-        verificationStatus: verificationResult.status
-      }
-    });
-
-    return {
-      success: true,
-      message: `${planLabel} activated successfully`,
-      plan: plan,
-      entitlements: userUpdates.entitlements
-    };
-
-  } catch (error) {
-    console.error('Payment verification error:', error);
-
-    // Re-throw HttpsError as-is
-    if (error instanceof functions.https.HttpsError) {
-      throw error;
-    }
-
-    throw new functions.https.HttpsError('internal', 'Payment verification failed: ' + error.message);
-  }
+exports.createProductPurchase = functions.https.onCall(async (data, context) => {
+  if (!context.auth) throw new functions.https.HttpsError('unauthenticated', 'User must be authenticated');
+  const productId = String(data?.productId || '');
+  const productSnap = await db.ref(`products/${productId}`).once('value');
+  const product = productSnap.val();
+  if (!product || product.published !== true) throw new functions.https.HttpsError('not-found', 'Product unavailable');
+  const purchaseId = `PUR-${Date.now().toString(36).toUpperCase()}-${Math.random().toString(36).slice(2,8).toUpperCase()}`;
+  const now = new Date().toISOString();
+  await db.ref(`purchases/${purchaseId}`).set({ purchaseId, uid: context.auth.uid, productId, amount: Number(product.price), status: 'pending', createdAt: now });
+  await db.ref('audit').push({ uid: context.auth.uid, ev: 'product_purchase_created', t: now, d: { purchaseId, productId, amount: Number(product.price), status: 'pending' } });
+  return { success: true, purchaseId, status: 'pending', amount: Number(product.price) };
 });
 
 // Cloud Function: Get user's subscription status (for client-side checks)
@@ -345,103 +208,36 @@ exports.getSubscriptionStatus = functions.https.onCall(async (data, context) => 
 
 // Cloud Function: Admin - bulk approve payments (for admin console)
 exports.adminApprovePayment = functions.https.onCall(async (data, context) => {
-  // Check admin Custom Claim
-  if (!context.auth || !context.auth.token.admin) {
-    throw new functions.https.HttpsError('permission-denied', 'Admin access required');
+  if (!context.auth || context.auth.token.admin !== true) throw new functions.https.HttpsError('permission-denied', 'Admin access required');
+  const orderId = String(data?.orderId || '');
+  if (!orderId) throw new functions.https.HttpsError('invalid-argument', 'orderId is required');
+  const paymentRef = db.ref(`payment_requests/${orderId}`);
+  const paymentSnap = await paymentRef.once('value');
+  const payment = paymentSnap.val();
+  if (!payment) throw new functions.https.HttpsError('not-found', 'Payment request not found');
+  if (!['pending'].includes(payment.status)) {
+    if (payment.status === 'approved') return { success: true, status: 'approved', idempotent: true };
+    throw new functions.https.HttpsError('failed-precondition', 'Only pending payments can be approved');
   }
-
-  const { orderId, plan } = data;
-
-  if (!orderId || !plan) {
-    throw new functions.https.HttpsError('invalid-argument', 'Missing required fields');
-  }
-
-  if (!['premium99', 'premium199'].includes(plan)) {
-    throw new functions.https.HttpsError('invalid-argument', 'Invalid plan type');
-  }
-
-  try {
-    const paymentRef = db.ref(`payment_requests/${orderId}`);
-    const paymentSnap = await paymentRef.once('value');
-    const paymentData = paymentSnap.val();
-
-    if (!paymentData) {
-      throw new functions.https.HttpsError('not-found', 'Payment request not found');
-    }
-
-    if (paymentData.status === 'approved') {
-      throw new functions.https.HttpsError('already-exists', 'Payment already approved');
-    }
-
-        const uid = paymentData ? paymentData.uid : context.auth.uid; // Support both functions
-
-    // Fetch existing user data to avoid downgrades
-    const userSnap = await db.ref(`users/${uid}`).once('value');
-    const userData = userSnap.val() || {};
-    
-    // Check if they already have an existing fullAccess or premium199 plan
-    const alreadyHasFullAccess = (userData.entitlements && userData.entitlements.fullAccess) || (userData.plan === 'premium199');
-    const isPremium199 = plan === 'premium199' || alreadyHasFullAccess;
-    const finalPlan = isPremium199 ? 'premium199' : plan;
-    const planLabel = isPremium199 ? 'Premium ₹199' : (plan === 'premium99' ? 'Premium ₹99' : 'Free');
-
-    // Update user
-    await db.ref(`users/${uid}`).update({
-      plan: finalPlan,
-      planLabel: planLabel,
-      subscriptionStatus: 'active',
-      expiresAt: null, // Lifetime subscription
-      entitlements: {
-        mockTests: true,
-        fullAccess: isPremium199
-      },
-      updatedAt: new Date().toISOString()
-    });
-
-    // Get current custom claims
-    const userRecord = await auth.getUser(uid);
-    const existingClaims = userRecord.customClaims || {};
-
-    // Set Custom Claims for premium access (server-side enforcement), merged with existing
-    const customClaims = {
-      ...existingClaims,
-      premium: true,
-      premiumPlan: finalPlan,
-      fullAccess: isPremium199,
-      subscriptionStatus: 'active'
-    };
-    await auth.setCustomUserClaims(uid, customClaims);
-
-    // Update payment request
-    await paymentRef.update({
-      status: 'approved',
-      reviewedAt: new Date().toISOString(),
-      reviewedBy: context.auth.uid,
-      approvedPlan: plan
-    });
-
-    // Audit log
-    await db.ref('audit').push({
-      uid: context.auth.uid,
-      ev: 'admin_subscription_approved',
-      t: new Date().toISOString(),
-      d: {
-        targetUid: uid,
-        plan: plan,
-        orderId: orderId
-      }
-    });
-
-    return {
-      success: true,
-      message: `${planLabel} activated for user`
-    };
-
-  } catch (error) {
-    console.error('Admin approve error:', error);
-    if (error instanceof functions.https.HttpsError) throw error;
-    throw new functions.https.HttpsError('internal', 'Approval failed: ' + error.message);
-  }
+  const prices = { premium99: 99, premium199: 199 };
+  if (!prices[payment.plan] || Number(payment.amount) !== prices[payment.plan]) throw new functions.https.HttpsError('failed-precondition', 'Stored payment data is invalid');
+  const duplicate = await db.ref('payment_requests').orderByChild('normalizedTxnId').equalTo(payment.normalizedTxnId || String(payment.txnId).trim().toUpperCase()).once('value');
+  const duplicateOrders = Object.keys(duplicate.val() || {}).filter(id => id !== orderId && duplicate.val()[id]?.status === 'approved');
+  if (duplicateOrders.length) throw new functions.https.HttpsError('already-exists', 'This UPI transaction is already approved on another order');
+  const uid = payment.uid;
+  const userRef = db.ref(`users/${uid}`);
+  const userSnap = await userRef.once('value');
+  const user = userSnap.val() || {};
+  const fullAccess = payment.plan === 'premium199' || user.plan === 'premium199' || user.entitlements?.fullAccess === true;
+  const finalPlan = fullAccess ? 'premium199' : 'premium99';
+  const now = new Date().toISOString();
+  await userRef.update({ plan: finalPlan, planLabel: fullAccess ? 'Premium ₹199' : 'Premium ₹99', subscriptionStatus: 'active', expiresAt: null, entitlements: { mockTests: true, fullAccess }, lastPaymentOrder: orderId, updatedAt: now });
+  const record = await paymentRef.transaction(current => current && current.status === 'pending' ? { ...current, status: 'approved', approvedPlan: finalPlan, reviewedAt: now, reviewedBy: context.auth.uid, receiptId: `SMC-${orderId}`, fulfillmentAt: now } : current);
+  if (!record.committed || !record.snapshot.val() || record.snapshot.val().status !== 'approved') throw new functions.https.HttpsError('aborted', 'Payment was changed by another approval');
+  const userRecord = await auth.getUser(uid);
+  await auth.setCustomUserClaims(uid, { ...(userRecord.customClaims || {}), premium: true, premiumPlan: finalPlan, fullAccess, subscriptionStatus: 'active' });
+  await db.ref('audit').push({ uid: context.auth.uid, ev: 'admin_payment_approved', t: now, d: { targetUid: uid, orderId, plan: finalPlan, amount: payment.amount, txnId: payment.normalizedTxnId || payment.txnId, receiptId: `SMC-${orderId}` } });
+  return { success: true, status: 'approved', plan: finalPlan, receiptId: `SMC-${orderId}` };
 });
 
 // Cloud Function: Admin - Set Custom Claims for admin/premium (for admin console)
@@ -703,11 +499,18 @@ exports.checkSession = functions.https.onCall(async (data, context) => {
     if (!session.active) {
       return { valid: false, reason: 'session_revoked', revokedAt: session.revokedAt, revokedBy: session.revokedBy };
     }
-
-    // Update last seen
-    await sessionRef.update({ lastSeen: new Date().toISOString() });
-
-    return { valid: true, session };
+    const lastSeenMs = Date.parse(session.lastSeen || session.createdAt || '');
+    const nowMs = Date.now();
+    if (!Number.isFinite(lastSeenMs) || nowMs - lastSeenMs >= 10 * 60 * 1000) {
+      const expiredAt = new Date(nowMs).toISOString();
+      await auth.revokeRefreshTokens(uid);
+      await sessionRef.update({ active: false, revokedAt: expiredAt, revokedBy: 'inactivity_timeout' });
+      await db.ref('audit').push({ uid, ev: 'session_expired', t: expiredAt, d: { deviceId, reason: 'inactivity_timeout' } });
+      return { valid: false, reason: 'inactivity_timeout', expiredAt };
+    }
+    const now = new Date(nowMs).toISOString();
+    await sessionRef.update({ lastSeen: now });
+    return { valid: true, session: { ...session, lastSeen: now } };
 
   } catch (error) {
     console.error('Check session error:', error);

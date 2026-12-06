@@ -2,7 +2,7 @@ name: Daily Security & Activity Report v2
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '7 * * * *'
   workflow_dispatch: {}
 
 permissions:
@@ -120,6 +120,35 @@ jobs:
           echo "has_activity=$HAS" >> "$GITHUB_OUTPUT"
           echo "is_digest=$DIGEST" >> "$GITHUB_OUTPUT"
           echo "subject=🛡 SMC Activity — ${DATE_IST} IST — ${V} visits, ${A} audit events, ${W} alerts" >> "$GITHUB_OUTPUT"
+      - name: Generate validated PDF
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          def esc(v): return v.replace('\\','\\\\').replace('(','\\(').replace(')','\\)')
+          text=Path('report.html').read_text(encoding='utf-8',errors='ignore')
+          plain=__import__('re').sub('<[^>]+>',' ',text)
+          lines=[plain[i:i+100] for i in range(0,len(plain),100)][:180]
+          pages=[lines[i:i+48] for i in range(0,len(lines),48)] or [['No report data']]
+          objs=[b'<< /Type /Catalog /Pages 2 0 R >>']
+          kids=[]
+          for i,page in enumerate(pages):
+              page_id=3+i*2; content_id=4+i*2; kids.append(f'{page_id} 0 R'.encode())
+              stream='BT\n/F1 9 Tf\n40 800 Td\n'+''.join(f'({esc(line.strip())}) Tj\n0 -15 Td\n' for line in page)+'ET'
+              body=stream.encode('latin-1','replace')
+              objs += [f'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 {3+len(pages)*2} 0 R >> >> /Contents {content_id} 0 R >>'.encode(), b'<< /Length '+str(len(body)).encode()+b' >>\nstream\n'+body+b'\nendstream']
+          objs.insert(1,b'<< /Type /Pages /Kids ['+b' '.join(kids)+b'] /Count '+str(len(pages)).encode()+b' >>')
+          objs.append(b'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>')
+          out=bytearray(b'%PDF-1.4\n'); offsets=[0]
+          for n,obj in enumerate(objs,1): offsets.append(len(out)); out+=f'{n} 0 obj\n'.encode()+obj+b'\nendobj\n'
+          xref=len(out); out+=f'xref\n0 {len(objs)+1}\n0000000000 65535 f \n'.encode()+b''.join(f'{o:010d} 00000 n \n'.encode() for o in offsets[1:]); out+=f'trailer\n<< /Size {len(objs)+1} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n'.encode(); Path('security-activity-report.pdf').write_bytes(out)
+          assert out.startswith(b'%PDF-') and out.rstrip().endswith(b'%%EOF')
+          PY
+      - name: Upload hourly report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: hourly-security-activity-${{ github.run_id }}
+          path: security-activity-report.pdf
+          retention-days: 90
       - name: Send email
         if: >-
           steps.report.outputs.has_activity == 'true' || steps.report.outputs.is_digest == 'true' || github.event_name == 'workflow_dispatch'
@@ -134,4 +163,5 @@ jobs:
           to: ${{ env.TO_EMAIL }}
           from: SMC Exam Prep Bot <${{ secrets.MAIL_USERNAME }}>
           html_body: file://report.html
+          attachments: security-activity-report.pdf
         timeout-minutes: 2

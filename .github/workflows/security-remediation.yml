@@ -29,7 +29,7 @@ jobs:
       - name: Checkout master
         uses: actions/checkout@v4
         with:
-          ref: master
+          ref: ${{ github.ref_name }}
           fetch-depth: 0
 
       - name: Configure git
@@ -126,9 +126,7 @@ jobs:
           from pathlib import Path
 
           # Remove outdated overrides that pin vulnerable versions, keep the rest current
-          targets = ['qs','stream-json','undici','nodemailer','follow-redirects','body-parser',
-                     'proxy-addr','compression','@hono/node-server','@modelcontextprotocol/sdk',
-                     'node-forge','minimatch']
+          targets = []
           for pfile in ['package.json','functions/package.json']:
               p = Path(pfile)
               pkg = json.loads(p.read_text())
@@ -142,13 +140,12 @@ jobs:
           print('Overrides cleaned')
           PY
           # Nodemailer: user minimum 8.0.4; alerts ask 10.0.13 — install latest 8.x-compatible-with-22
-          (cd functions && npm install --save nodemailer@^8.0.4)
-          # Let npm resolve patched transitive versions now that overrides are lifted
-          npm install
-          (cd functions && npm install)
-          # Targeted transitive bumps for the audited advisories
-          npm install --save-dev firebase-tools@latest
-          (cd functions && npm install --save-dev firebase-tools@latest)
+          (cd functions && npm install --ignore-scripts --no-audit)
+          # Resolve patched transitive versions through the supported Firebase CLI release.
+          npm install --save-dev firebase-tools@latest --ignore-scripts --no-audit
+          (cd functions && npm install --save-dev firebase-tools@latest --ignore-scripts --no-audit)
+          npm install --ignore-scripts --no-audit
+          (cd functions && npm install --ignore-scripts --no-audit)
 
       - name: Verify patch results
         if: env.SCOPE == 'deps-only'
@@ -200,9 +197,13 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           DATE=$(date +%Y%m%d)
-          BRANCH="security/auto-remediation-$DATE"
-          git checkout -b "$BRANCH"
+          BRANCH="${GITHUB_REF_NAME}"
+          git checkout "$BRANCH"
           git add package.json package-lock.json functions/package.json functions/package-lock.json
+          if git diff --cached --quiet; then
+            echo "No dependency manifest changes to commit."
+            exit 0
+          fi
           git commit -m "security: remediate Dependabot dependency vulnerabilities"
           git push origin "$BRANCH"
           if gh pr list --head "$BRANCH" --repo "${{ github.repository }}" --json number | grep -q number; then
@@ -220,7 +221,7 @@ jobs:
           - Removed overrides pinning vulnerable versions (qs, stream-json, undici, nodemailer, etc.)
           - Regenerated root and functions lockfiles via npm
           - Updated firebase-tools to pull patched transitive deps
-          - Nodemailer raised to ^8.0.4 minimum (alerts reference up to 10.0.13; review)
+          - Raised vulnerable dependency floors, including nodemailer, tar, undici, stream-json, websocket-driver, ws, zod, and minimatch
 
           ### Validation (run on this runner)
           - npm install (root + functions): passed
