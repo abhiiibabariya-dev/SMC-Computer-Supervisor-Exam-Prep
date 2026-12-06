@@ -1,19 +1,29 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "gk": [
-    "Statue of Unity is the world’s tallest statue at 182 m, in Gujarat.",
-    "Gujarat’s Sardar Sarovar Dam is on the Narmada river."
+    "Gujarat has the longest coastline in India (~1,600 km).",
+    "Bhavsinhji Gohil founded Bhavnagar in 1723."
   ],
   "mcqs": [
     {
-      "q": "Lothal is associated with which civilization?",
+      "q": "Narmada river flows into which sea?",
       "o": [
-        "Harappan",
-        "Mauryan",
-        "Gupta"
+        "Bay of Bengal",
+        "Arabian Sea",
+        "Red Sea"
       ],
-      "a": 0,
-      "topic": "History"
+      "a": 1,
+      "topic": "Geography"
+    },
+    {
+      "q": "Sabarmati Ashram was set up in which year?",
+      "o": [
+        "1915",
+        "1917",
+        "1920"
+      ],
+      "a": 1,
+      "topic": "Modern History"
     },
     {
       "q": "Surat is known as the city of?",
@@ -23,16 +33,6 @@
         "Steel"
       ],
       "a": 0,
-      "topic": "Gujarat GK"
-    },
-    {
-      "q": "Which is the tallest statue in the world?",
-      "o": [
-        "Spring Temple Buddha",
-        "Statue of Unity",
-        "Laykyun Sekkya"
-      ],
-      "a": 1,
       "topic": "Gujarat GK"
     }
   ]
