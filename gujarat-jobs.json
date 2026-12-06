@@ -1,8 +1,8 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 789,
-  "new_items": 4,
+  "total": 788,
+  "new_items": 0,
   "updated_items": 0,
   "items": [
     {
@@ -8874,18 +8874,6 @@
       "change_type": "new"
     },
     {
-      "id": "6b88cbca1da3ef0e7c3d",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Staff Nurse Eligibility Criteria 2026: Check Age Limit and Educational Qualificatio - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTkYzMk02dHRUTDA1ME5YdFp2N3VSTFdJZS1JZnNRYzNsT2pPV0lPT1E4MXVmTnhTZVVkcEJuazJnOU9IM2dwallmaWNyM044Z3NaYzhkeTJvalZkY0YtYkRpTjJmOWhvNXdpQmUzeGZ1d1B2MEo3RzVVQlp3MEFwODlfNGNQQVhIN1E?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-04T19:10:29.172870+00:00",
-      "first_seen_at": "2026-12-04T19:13:24.313785+00:00",
-      "last_changed_at": "2026-12-04T19:13:24.313785+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "b54dc0900cb977945dcd",
       "source": "SMC Google News Discovery",
       "title": "SMC Sports Coach Recruitment 2026 - Apply Online - FreeJobAlert.Com",
@@ -9474,5 +9462,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-06T17:00:05.140529+00:00"
+  "updated_at": "2026-12-06T23:13:49.543713+00:00"
 }
