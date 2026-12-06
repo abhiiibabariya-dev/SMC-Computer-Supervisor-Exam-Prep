@@ -40,6 +40,17 @@
         ".validate": "newData.hasChildren(['orderId','uid','plan','amount','txnId','normalizedTxnId','status','createdAt']) && newData.child('status').val() in ['pending','approved','rejected','failed','refunded'] && (newData.child('status').val() === 'pending' ? newData.child('uid').val() === auth.uid && !data.exists() : auth.token.admin === true)"
       }
     },
+    "products": {
+      ".read": "auth !== null && (auth.token.admin === true || data.child('published').val() === true)",
+      "$productId": { ".write": "auth !== null && auth.token.admin === true" }
+    },
+    "purchases": {
+      ".read": "auth !== null && auth.token.admin === true",
+      "$purchaseId": {
+        ".read": "auth !== null && (auth.token.admin === true || data.child('uid').val() === auth.uid)",
+        ".write": false
+      }
+    },
     "premium_content": {
       "$resource": {
         ".read": "auth !== null && (auth.token.admin === true || auth.token.premium === true)",
