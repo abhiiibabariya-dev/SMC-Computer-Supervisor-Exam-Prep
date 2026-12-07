@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "gk": [
-    "Gujarat has the longest coastline in India (~1,600 km).",
+    "Sabarmati Ashram was established by Gandhi in 1917.",
     "Bhavsinhji Gohil founded Bhavnagar in 1723."
   ],
   "mcqs": [
     {
-      "q": "Narmada river flows into which sea?",
+      "q": "Which is the tallest statue in the world?",
       "o": [
-        "Bay of Bengal",
-        "Arabian Sea",
-        "Red Sea"
+        "Spring Temple Buddha",
+        "Statue of Unity",
+        "Laykyun Sekkya"
       ],
       "a": 1,
-      "topic": "Geography"
+      "topic": "Gujarat GK"
     },
     {
-      "q": "Sabarmati Ashram was set up in which year?",
+      "q": "Gir National Park is famous for?",
       "o": [
-        "1915",
-        "1917",
-        "1920"
+        "Tigers",
+        "Asiatic Lions",
+        "Elephants"
       ],
       "a": 1,
-      "topic": "Modern History"
+      "topic": "Gujarat GK"
     },
     {
       "q": "Surat is known as the city of?",
