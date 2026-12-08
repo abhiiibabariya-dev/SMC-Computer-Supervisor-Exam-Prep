@@ -2,21 +2,9 @@
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
   "total": 783,
-  "new_items": 8,
+  "new_items": 2,
   "updated_items": 0,
   "items": [
-    {
-      "id": "8b432b8dee824c54c75c",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB Supervisor Instructor Recruitment 2026 Notification Out - Apply Online for 439 Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeE1KRjI1MVZQMzJmS09uYlVGZWVoZ0dmcHBsQjQ4MHh5UmVPVmFROHRnT3pqRzMwUHVXRnN6U081ZUFsTHdzNFRCYnBZLTFpczlvT194X0xwdmVJWV9mRG42YV9sbE11SHhFSno5REFOLW1xMFQ5N1BJbWhUeTBZTFpvcjE3clVMRXhBYVNKN3paMmQy?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-06T16:58:24.485265+00:00",
-      "first_seen_at": "2026-12-06T17:00:05.140529+00:00",
-      "last_changed_at": "2026-12-06T17:00:05.140529+00:00",
-      "change_type": "new"
-    },
     {
       "id": "265f2b91d97c40eb795f",
       "source": "Gujarat Jobs Google News Discovery",
@@ -8778,6 +8766,30 @@
       "change_type": "unchanged"
     },
     {
+      "id": "8444639496c9082c40bc",
+      "source": "SMC Google News Discovery",
+      "title": "Surat Municipal Corporation Election Result 2026: Congress opens account after 5 years, AAP faces setback - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSEtTbkZEYWgxTEN6bGJCczZvVzhhcXo2T2dXdHFLcXh6dlo0emx3SERVN1hWY281OFpCWFotNUJ4M3dCbmNIUFJ3Y1lBVllEQXpHRUhpbFhWYWZVQXRVYVViaW90Q1Y0c1htUFE2cnhFRm1mUV9ucDNuRnJWUzhsZDBPazdRc1dmNjA5MGVrSFNyUXJ6dEpnZC1nMUx4QzVIekFkYTh3VzZqTG14enhDXzVEcVhGellrMkVJTmw1dkpLSWV4RkZTdjFUVkl6Ums3MTQ1ZGNsUdIB3gFBVV95cUxNOF9Za0lnTFZIU3prS0hpX1hMSnJYNUx4TzBkYlRKQjBQSjFSd1FVSUl4dU9SU05lZUd3U1FCSHhvUU1fSzVXWjBBZy1HZjVLdTFYZHhXLUE4STF1WGtrLWd1OVBUU2xPRWZpTE03YWh3bDJaa3REYzQ4al9XTEZPcS15NjVSMG1NWDAyLUhPTkVDQXQtY1p4U1oxR2t6eVFfRDZaNmlUYXlDaUZ1SVFqUHpGZm5KNjY1UkJmWkx0Z0tfUUN2VU4xSFhINnBJRElzWmVEdVlXLUJ1TUJkbWc?oc=5",
+      "priority": "critical",
+      "source_type": "discovery",
+      "checked_at": "2026-12-08T15:50:54.114714+00:00",
+      "first_seen_at": "2026-12-08T15:53:48.486415+00:00",
+      "last_changed_at": "2026-12-08T15:53:48.486415+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "863d1cb66639b16487da",
+      "source": "SMC Google News Discovery",
+      "title": "SMC Recruitment 2026: Walk-in for 8 Vacancies - FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2hqUDQ2Q1czRVQ1WFpmRnBqQ0N3bV92ZkFOdk1xNk00Q2trcUpROVhVdjBnU2FFVnlxenBNUExIa19nV1hrMnJUWTNIamhJZ20yQVBsckstR0ZEQVNLdGx6RUJ5ajdxeEZfeVVZeUlvWUQycHJYSS1fd1FxNDZfZkxWcEh4RThETjdzcFE5Q0lHWUROVWJV?oc=5",
+      "priority": "critical",
+      "source_type": "discovery",
+      "checked_at": "2026-12-08T15:50:54.114714+00:00",
+      "first_seen_at": "2026-12-08T15:53:48.486415+00:00",
+      "last_changed_at": "2026-12-08T15:53:48.486415+00:00",
+      "change_type": "new"
+    },
+    {
       "id": "ef764fad69692360d6ee",
       "source": "SMC Official Recruitment",
       "title": "View More",
@@ -8914,18 +8926,6 @@
       "source": "SMC Google News Discovery",
       "title": "SMC Sports Coach Recruitment 2026 - Apply Online - FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOemxMMWd5U0cydmhkd1hZTy1qMkwwbWVpZmg2UU1CbUU3cWpnVlpIcmpjY3YtTjktcExwYTNtMTNnY1JHOHBPcjZlWmFpeGYwbmVSRWRtUEQ3RC1pdm9wRUoyNzY2Z2dsQjNkNjFhcmd3cG9JQ2ZLOU8xcDdmam9PMXJ0d2ZQUkZjUjE5VzBDNFpjeng0ZkRZ?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-04T19:10:29.172870+00:00",
-      "first_seen_at": "2026-12-04T19:13:24.313785+00:00",
-      "last_changed_at": "2026-12-04T19:13:24.313785+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "d252d808fe084550584e",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Planning Assistant Recruitment 2026 - Apply Online for 88 Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMUJnMi11MVc3a0FjQmd1OW9Ham9NMHEtbHFGSm9QS05Vb01PWTZvOXBraVBCWE14bDdkVHQ2ZE1wTVZEUWhxOFBrX19pZGtfT1pBaDYzVjhsdWpLczZiaDhZLWxhd1paRVJaR1dONmVsejFOcGFLVjBHd1F6dW1kUmRRbVR2ZHdGd2tlazVldGJtS1dNdEVoOEhSN3RBT05tX08xdEVSUWxDMW14WXhrbQ?oc=5",
       "priority": "critical",
       "source_type": "discovery",
       "checked_at": "2026-12-04T19:10:29.172870+00:00",
@@ -9402,5 +9402,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-08T04:37:54.253543+00:00"
+  "updated_at": "2026-12-08T15:53:48.486415+00:00"
 }
