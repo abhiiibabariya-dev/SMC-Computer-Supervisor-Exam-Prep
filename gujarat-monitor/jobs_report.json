@@ -1,9 +1,9 @@
 {
   "sources_scanned": 28,
-  "links_found_this_scan": 777,
-  "new_items": 0,
+  "links_found_this_scan": 783,
+  "new_items": 8,
   "updated_items": 0,
-  "total_items": 777,
+  "total_items": 783,
   "errors": [
     {
       "source": "Ahmedabad Municipal Corporation",
@@ -105,7 +105,7 @@
     "SMC Official Recruitment",
     "SMC Official Website"
   ],
-  "smc_items": 45,
+  "smc_items": 52,
   "mode": "live_snapshot",
-  "updated_at": "2026-12-07T15:39:11.165731+00:00"
+  "updated_at": "2026-12-08T04:37:54.253543+00:00"
 }
