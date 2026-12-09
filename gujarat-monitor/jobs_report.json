@@ -1,9 +1,9 @@
 {
   "sources_scanned": 28,
-  "links_found_this_scan": 781,
-  "new_items": 2,
+  "links_found_this_scan": 782,
+  "new_items": 8,
   "updated_items": 0,
-  "total_items": 781,
+  "total_items": 782,
   "errors": [
     {
       "source": "Ahmedabad Municipal Corporation",
@@ -76,9 +76,14 @@
       "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
+      "source": "Gyan Sahayak Gujarat",
+      "url": "https://gyansahayak.ssgujarat.org",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "source": "KCG Gujarat Recruitment",
       "url": "https://kcg.gujarat.gov.in/recruitments",
-      "error": "The read operation timed out"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "OJAS Gujarat",
@@ -97,7 +102,6 @@
     "Gujarat Biotechnology Research Centre",
     "Gujarat High Court Recruitment",
     "Gujarat Jobs Google News Discovery",
-    "Gyan Sahayak Gujarat",
     "Jamnagar Municipal Corporation",
     "Rajkot Municipal Corporation",
     "SMC Google News Discovery",
@@ -105,7 +109,7 @@
     "SMC Official Recruitment",
     "SMC Official Website"
   ],
-  "smc_items": 49,
+  "smc_items": 47,
   "mode": "live_snapshot",
-  "updated_at": "2026-12-09T01:31:33.638571+00:00"
+  "updated_at": "2026-12-09T13:33:10.421474+00:00"
 }
