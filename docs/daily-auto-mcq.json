@@ -1,29 +1,19 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "gk": [
-    "Sabarmati Ashram was established by Gandhi in 1917.",
-    "Gujarat’s Sardar Sarovar Dam is on the Narmada river."
+    "Surat is called the Diamond City of India.",
+    "Bhavsinhji Gohil founded Bhavnagar in 1723."
   ],
   "mcqs": [
     {
-      "q": "Which is the tallest statue in the world?",
+      "q": "Sabarmati Ashram was set up in which year?",
       "o": [
-        "Spring Temple Buddha",
-        "Statue of Unity",
-        "Laykyun Sekkya"
+        "1915",
+        "1917",
+        "1920"
       ],
       "a": 1,
-      "topic": "Gujarat GK"
-    },
-    {
-      "q": "Surat is known as the city of?",
-      "o": [
-        "Diamonds",
-        "Silk only",
-        "Steel"
-      ],
-      "a": 0,
-      "topic": "Gujarat GK"
+      "topic": "Modern History"
     },
     {
       "q": "Narmada river flows into which sea?",
@@ -34,6 +24,16 @@
       ],
       "a": 1,
       "topic": "Geography"
+    },
+    {
+      "q": "Lothal is associated with which civilization?",
+      "o": [
+        "Harappan",
+        "Mauryan",
+        "Gupta"
+      ],
+      "a": 0,
+      "topic": "History"
     }
   ]
 }
