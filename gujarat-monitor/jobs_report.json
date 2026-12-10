@@ -1,9 +1,9 @@
 {
   "sources_scanned": 28,
-  "links_found_this_scan": 788,
-  "new_items": 8,
+  "links_found_this_scan": 785,
+  "new_items": 3,
   "updated_items": 0,
-  "total_items": 788,
+  "total_items": 785,
   "errors": [
     {
       "source": "Ahmedabad Municipal Corporation",
@@ -58,7 +58,7 @@
     {
       "source": "Gujarat Informatics Limited",
       "url": "https://gil.gujarat.gov.in/News.aspx?flag=0",
-      "error": "HTTP Error 502: Bad Gateway"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Gujarat Police",
@@ -74,11 +74,6 @@
       "source": "Gujarat Social Justice & Empowerment",
       "url": "https://sje.gujarat.gov.in",
       "error": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    {
-      "source": "Gyan Sahayak Gujarat",
-      "url": "https://gyansahayak.ssgujarat.org",
-      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "KCG Gujarat Recruitment",
@@ -102,6 +97,7 @@
     "Gujarat Biotechnology Research Centre",
     "Gujarat High Court Recruitment",
     "Gujarat Jobs Google News Discovery",
+    "Gyan Sahayak Gujarat",
     "Jamnagar Municipal Corporation",
     "Rajkot Municipal Corporation",
     "SMC Google News Discovery",
@@ -109,7 +105,7 @@
     "SMC Official Recruitment",
     "SMC Official Website"
   ],
-  "smc_items": 52,
+  "smc_items": 53,
   "mode": "live_snapshot",
-  "updated_at": "2026-12-10T04:30:22.898566+00:00"
+  "updated_at": "2026-12-10T20:05:41.725904+00:00"
 }
