@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "firebase-tools": "^15.38.1"
+    "firebase-tools": "^15.39.0"
   },
   "dependencies": {
     "firebase-admin": "^14.3.0"
