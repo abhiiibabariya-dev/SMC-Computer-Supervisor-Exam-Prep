@@ -1,8 +1,8 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 785,
-  "new_items": 3,
+  "total": 783,
+  "new_items": 2,
   "updated_items": 0,
   "items": [
     {
@@ -10,18 +10,6 @@
       "source": "Gujarat Jobs Google News Discovery",
       "title": "GSSSB Pharmacist/Compounder Recruitment 2026 - Apply Online for 184 Posts - FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT2xoWWNnU3BUeUJtWXlpS3hESlZWZ2gxVVQ4aHNjWWVQYlQtMXhETFVKY055aW5LUGNqbVFLQWMtczdWeVBYcXhZaGdkeGQtdExhQ28wRWRjNHMyb0hxTUZ4d3ZnMG40dzFGMjFNNHlYT0xtcmVRUU1fVmJKSWxDaTRMMWswQlk1cUFKSWpGRG03ZndUNHU4czc0MXItamI4UEg4bS01ZVNuSVEwald0N2dXdHQtc0Jv?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-10T04:28:52.738534+00:00",
-      "first_seen_at": "2026-12-10T04:30:22.898566+00:00",
-      "last_changed_at": "2026-12-10T04:30:22.898566+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "9fbb47e70411b83b661f",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB CCE 2.0 Recruitment 2026 – Apply Online for 1,237 Class-3 Group-A and Group-B Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUDRualVMUERiMUlWRHoxZHg1eUpDaXRaeFFpcGJUempXYWR4N1RoVmVqR2xjc3dMRTZfdnZHQm9leDhFbFVITFdqODlKTWFBT3VBNzBEc0xnZUcwWnBqRHBRbkE0akhVNkFSdXNrY21QdnV6aUctSHF0TEZMR3Y4dUlB?oc=5",
       "priority": "high",
       "source_type": "discovery",
       "checked_at": "2026-12-10T04:28:52.738534+00:00",
@@ -73,18 +61,6 @@
       "priority": "high",
       "source_type": "municipal",
       "checked_at": "2026-12-05T01:52:54.677489+00:00",
-      "first_seen_at": "2026-12-05T01:54:35.137175+00:00",
-      "last_changed_at": "2026-12-05T01:54:35.137175+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "9fc21674fea595fdace2",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB Sanitary Inspector Recruitment 2026 Notification Out for 22 Posts, Apply Online - Adda247",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTNBZnlhbGhyTjM5WGR3UHBhMXdfbTVTdllieWNSb0lCaWZPSDhRb1JwOFlzbnBNc21ZaXF6NEV1dWJSOUFCMG1fSUFBUlhJVW9zUlN0NlZNSjQ0NUQyTFFjZzdvYWU1U2kzdkU4S2I3Vjhlc1dFTF84UWdCeVMtcncxZGlyRHM?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-05T01:52:55.001610+00:00",
       "first_seen_at": "2026-12-05T01:54:35.137175+00:00",
       "last_changed_at": "2026-12-05T01:54:35.137175+00:00",
       "change_type": "new"
@@ -8790,6 +8766,30 @@
       "change_type": "unchanged"
     },
     {
+      "id": "a7e297f7a15e0c93f15e",
+      "source": "SMC Google News Discovery",
+      "title": "SMC Senior Residents Recruitment 2026 - Walkin for 30 Posts - FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOenJYcW9FVERhV2szRGUyUUJObEdGMmRDdzdJd1FuLXczY3RCN281bDVLMEt4ZmtLMkxmdGthWm5ERXRwNlRGNVRPaGd0Qzd5aGdJOUh3X1NIM3RiXzY5WWxnNzBTaU5uMHRPNjRnV2ROeHJwQWlUWVVXM3JrWmFiMDFKRXZIV3BvTzVMRW5fcXZRVFpheWJxbHNfMERCZE81QlVJRmx3?oc=5",
+      "priority": "critical",
+      "source_type": "discovery",
+      "checked_at": "2026-12-11T10:05:59.306918+00:00",
+      "first_seen_at": "2026-12-11T10:08:55.249615+00:00",
+      "last_changed_at": "2026-12-11T10:08:55.249615+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "863d1cb66639b16487da",
+      "source": "SMC Google News Discovery",
+      "title": "SMC Recruitment 2026: Walk-in for 8 Vacancies - FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2hqUDQ2Q1czRVQ1WFpmRnBqQ0N3bV92ZkFOdk1xNk00Q2trcUpROVhVdjBnU2FFVnlxenBNUExIa19nV1hrMnJUWTNIamhJZ20yQVBsckstR0ZEQVNLdGx6RUJ5ajdxeEZfeVVZeUlvWUQycHJYSS1fd1FxNDZfZkxWcEh4RThETjdzcFE5Q0lHWUROVWJV?oc=5",
+      "priority": "critical",
+      "source_type": "discovery",
+      "checked_at": "2026-12-11T10:05:59.306918+00:00",
+      "first_seen_at": "2026-12-11T10:08:55.249615+00:00",
+      "last_changed_at": "2026-12-11T10:08:55.249615+00:00",
+      "change_type": "new"
+    },
+    {
       "id": "bdf34296e275ca241cc8",
       "source": "SMC Jobs Google News Discovery 2",
       "title": "SMC Senior Residents Recruitment 2026 - Walkin for 30 Posts - FreeJobAlert.Com",
@@ -8806,18 +8806,6 @@
       "source": "SMC Google News Discovery",
       "title": "SMC Staff Nurse Eligibility Criteria 2026: Check Age Limit and Educational Qualificatio - FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTkYzMk02dHRUTDA1ME5YdFp2N3VSTFdJZS1JZnNRYzNsT2pPV0lPT1E4MXVmTnhTZVVkcEJuazJnOU9IM2dwallmaWNyM044Z3NaYzhkeTJvalZkY0YtYkRpTjJmOWhvNXdpQmUzeGZ1d1B2MEo3RzVVQlp3MEFwODlfNGNQQVhIN1E?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-10T20:02:47.453428+00:00",
-      "first_seen_at": "2026-12-10T20:05:41.725904+00:00",
-      "last_changed_at": "2026-12-10T20:05:41.725904+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "b49b08794f2e103ada04",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Recruitment 2026 – Apply Online for 70 Deputy Town Planner, Assistant Town Planner Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNODJoaEE1V2hxd295eUJ6OXVlVFNuTG1XakFSMXVQazV1M0lvQ0tuRC0tUnhnZkRGM3dYZ2U3bHVrR0VzcEZzaWFsUmVqZGpYNU5NZGJCUUhMMGh0SDd0VklxdU5CNFBTQXRyVENGeUU1S3p5b3QxY1lOVUNxeGl3cnpmcTAwT1ZlN2RVZzRrbDZsbGJCNUZMd09td1l1d29weFhqNjRsWnlLMmpENlgwd2lUSllWN2M5S0d2UVhTa3NReUN4NHcwWFRSbkpna3dJ?oc=5",
       "priority": "critical",
       "source_type": "discovery",
       "checked_at": "2026-12-10T20:02:47.453428+00:00",
@@ -8931,18 +8919,6 @@
       "checked_at": "2026-12-08T15:50:54.114714+00:00",
       "first_seen_at": "2026-12-08T15:53:48.486415+00:00",
       "last_changed_at": "2026-12-08T15:53:48.486415+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "7631b9f972d7019fe42c",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Recruitment 2026 – Walk in for 05 IEC Expert, Civil Engineer and Other Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZU51OW5RSWN1eHRWcGFLcmZIaTVVME8zdENFUmlUQ0tqa1NmZ0cyMHlBc1V0dlZkREtiSzlaZE9MNlMzUk1FUWM1MmxzQXdNZUJCVGVuUV9iakVIcjlwQTVPSUJDZ1ZfektHQWRCbnZ4VFRRQ1Z5ZlpZNG1aZ2JsYXgwZW43SGYyQTVtVjdrVnlaZ09UVzQxeEhWVjFKYnE4dy1fMHNjOTVQdVkwRUJyQm1ZMHJMNElVcXFjTEFGOWY?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-06T16:57:10.757465+00:00",
-      "first_seen_at": "2026-12-06T17:00:05.140529+00:00",
-      "last_changed_at": "2026-12-06T17:00:05.140529+00:00",
       "change_type": "new"
     },
     {
@@ -9426,5 +9402,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-10T20:05:41.725904+00:00"
+  "updated_at": "2026-12-11T10:08:55.249615+00:00"
 }
