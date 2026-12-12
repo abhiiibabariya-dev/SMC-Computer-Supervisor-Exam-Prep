@@ -1,8 +1,8 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 783,
-  "new_items": 2,
+  "total": 782,
+  "new_items": 0,
   "updated_items": 0,
   "items": [
     {
@@ -15,18 +15,6 @@
       "checked_at": "2026-12-10T04:28:52.738534+00:00",
       "first_seen_at": "2026-12-10T04:30:22.898566+00:00",
       "last_changed_at": "2026-12-10T04:30:22.898566+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "75511a182295c3893827",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB CCE 2.0 Exam Date 2026 Out, Exam Starts on 16 Dec for 1237 Various Posts - Career Power",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SRGxZUWxyNlRsNkc3VU5vT3NfNnRNalVJQ2NxWl9mU1pXVGdnNzhMVzRIMUozazRhN1IyTDZhc0xUWS1JOVpnQnJLNi1zcEpKSHNEMklnQ3dWT0lSMUtwZE40aFg?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-09T13:31:33.007018+00:00",
-      "first_seen_at": "2026-12-09T13:33:10.421474+00:00",
-      "last_changed_at": "2026-12-09T13:33:10.421474+00:00",
       "change_type": "new"
     },
     {
@@ -9402,5 +9390,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-11T10:08:55.249615+00:00"
+  "updated_at": "2026-12-12T03:16:46.157310+00:00"
 }
