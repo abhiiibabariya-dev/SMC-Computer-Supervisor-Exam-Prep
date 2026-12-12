@@ -1,20 +1,10 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "gk": [
-    "Lothal in Gujarat was a Harappan port city.",
-    "Gujarat has the longest coastline in India (~1,600 km)."
+    "Surat is called the Diamond City of India.",
+    "Sabarmati Ashram was established by Gandhi in 1917."
   ],
   "mcqs": [
-    {
-      "q": "Which is the tallest statue in the world?",
-      "o": [
-        "Spring Temple Buddha",
-        "Statue of Unity",
-        "Laykyun Sekkya"
-      ],
-      "a": 1,
-      "topic": "Gujarat GK"
-    },
     {
       "q": "Narmada river flows into which sea?",
       "o": [
@@ -26,13 +16,23 @@
       "topic": "Geography"
     },
     {
-      "q": "Surat is known as the city of?",
+      "q": "Which is the tallest statue in the world?",
       "o": [
-        "Diamonds",
-        "Silk only",
-        "Steel"
+        "Spring Temple Buddha",
+        "Statue of Unity",
+        "Laykyun Sekkya"
       ],
-      "a": 0,
+      "a": 1,
+      "topic": "Gujarat GK"
+    },
+    {
+      "q": "Gir National Park is famous for?",
+      "o": [
+        "Tigers",
+        "Asiatic Lions",
+        "Elephants"
+      ],
+      "a": 1,
       "topic": "Gujarat GK"
     }
   ]
