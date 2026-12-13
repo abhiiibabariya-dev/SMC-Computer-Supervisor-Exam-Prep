@@ -31,7 +31,7 @@
     {
       "source": "Gandhinagar Municipal Corporation",
       "url": "https://gandhinagarmunicipal.com/recruitment/",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "Gujarat Education Department",
@@ -57,6 +57,11 @@
       "source": "Gujarat Informatics Limited",
       "url": "https://gil.gujarat.gov.in/News.aspx?flag=0",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Gujarat Jobs Google News Discovery",
+      "url": "https://news.google.com/rss/search?q=Gujarat+government+recruitment+jobs+OJAS+GPSC+GSSSB&hl=en-IN&gl=IN&ceid=IN:en",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Gujarat Police",
@@ -89,6 +94,16 @@
       "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
+      "source": "SMC Google News Discovery",
+      "url": "https://news.google.com/rss/search?q=Surat+Municipal+Corporation+recruitment+OR+SMC+Surat+jobs&hl=en-IN&gl=IN&ceid=IN:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "SMC Jobs Google News Discovery 2",
+      "url": "https://news.google.com/rss/search?q=%22Surat+Municipal+Corporation%22+job+recruitment+vacancy&hl=en-IN&gl=IN&ceid=IN:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
       "source": "Vadodara Municipal Corporation",
       "url": "https://vmc.gov.in",
       "error": "<urlopen error timed out>"
@@ -96,5 +111,5 @@
   ],
   "empty_sources": [],
   "mode": "live_snapshot",
-  "last_run": "2026-12-12T18:25:38.474696+00:00"
+  "last_run": "2026-12-13T07:44:16.712984+00:00"
 }
