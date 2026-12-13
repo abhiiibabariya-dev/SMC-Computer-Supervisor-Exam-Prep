@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "gk": [
     "Surat is called the Diamond City of India.",
     "Sabarmati Ashram was established by Gandhi in 1917."
@@ -16,24 +16,24 @@
       "topic": "Geography"
     },
     {
-      "q": "Which is the tallest statue in the world?",
+      "q": "Surat is known as the city of?",
       "o": [
-        "Spring Temple Buddha",
-        "Statue of Unity",
-        "Laykyun Sekkya"
+        "Diamonds",
+        "Silk only",
+        "Steel"
       ],
-      "a": 1,
+      "a": 0,
       "topic": "Gujarat GK"
     },
     {
-      "q": "Gir National Park is famous for?",
+      "q": "Lothal is associated with which civilization?",
       "o": [
-        "Tigers",
-        "Asiatic Lions",
-        "Elephants"
+        "Harappan",
+        "Mauryan",
+        "Gupta"
       ],
-      "a": 1,
-      "topic": "Gujarat GK"
+      "a": 0,
+      "topic": "History"
     }
   ]
 }
