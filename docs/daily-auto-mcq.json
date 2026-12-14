@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "gk": [
-    "Surat is called the Diamond City of India.",
+    "Gujarat has the longest coastline in India (~1,600 km).",
     "Sabarmati Ashram was established by Gandhi in 1917."
   ],
   "mcqs": [
@@ -16,6 +16,16 @@
       "topic": "Geography"
     },
     {
+      "q": "Which is the tallest statue in the world?",
+      "o": [
+        "Spring Temple Buddha",
+        "Statue of Unity",
+        "Laykyun Sekkya"
+      ],
+      "a": 1,
+      "topic": "Gujarat GK"
+    },
+    {
       "q": "Surat is known as the city of?",
       "o": [
         "Diamonds",
@@ -24,16 +34,6 @@
       ],
       "a": 0,
       "topic": "Gujarat GK"
-    },
-    {
-      "q": "Lothal is associated with which civilization?",
-      "o": [
-        "Harappan",
-        "Mauryan",
-        "Gupta"
-      ],
-      "a": 0,
-      "topic": "History"
     }
   ]
 }
