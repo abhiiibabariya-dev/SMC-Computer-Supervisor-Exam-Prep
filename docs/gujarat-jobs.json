@@ -1,10 +1,46 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 775,
-  "new_items": 0,
+  "total": 777,
+  "new_items": 5,
   "updated_items": 0,
   "items": [
+    {
+      "id": "5746dc1bfdb010a2e2c6",
+      "source": "Gujarat Jobs Google News Discovery",
+      "title": "GSSSB Staff Nurse Recruitment 2026 Notification Out - Apply Online for 131 Posts - FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbTQ4dlF0SFNWNktRbnhUX3B0SXAyMlNkaTZWSDRBZzU3N1RxU2cwVHJodTlXQndlb05ldUZldDhfVGlVV2V0QUUxeWZVdG40eVBVM3JwYzJJZ0NqS0p4OFI3ck45X1JOelo4ODVTNWg5X2JZckNaeU80eW82LWZNTElrbWFFdWlVTDZOeF9wMzg2OG1CSXBDM3Z5TC1qMFFfQ1RHZEo4MmRwUGs?oc=5",
+      "priority": "high",
+      "source_type": "discovery",
+      "checked_at": "2026-12-15T08:01:35.833150+00:00",
+      "first_seen_at": "2026-12-15T08:03:14.305692+00:00",
+      "last_changed_at": "2026-12-15T08:03:14.305692+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "28e7cb646282b518a247",
+      "source": "Gujarat Jobs Google News Discovery",
+      "title": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts - Adda247",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EaGgzcmFFeldVRFlKaHE0emhVNzBMNXFRVjVOZ0Y5UHhlWDdxaGo1UVQ2emE1TFFnWHdRTXhGSEh1eDczdWhFblUwTXR4YlFHOHVRUVhlNlQ0WldHS3Y2OTZHT2ZzQzZIN1JjVzdldU04cDR2cmFfeGVrMUE?oc=5",
+      "priority": "high",
+      "source_type": "discovery",
+      "checked_at": "2026-12-15T08:01:35.833150+00:00",
+      "first_seen_at": "2026-12-15T08:03:14.305692+00:00",
+      "last_changed_at": "2026-12-15T08:03:14.305692+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "75511a182295c3893827",
+      "source": "Gujarat Jobs Google News Discovery",
+      "title": "GSSSB CCE 2.0 Exam Date 2026 Out, Exam Starts on 16 Dec for 1237 Various Posts - Career Power",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SRGxZUWxyNlRsNkc3VU5vT3NfNnRNalVJQ2NxWl9mU1pXVGdnNzhMVzRIMUozazRhN1IyTDZhc0xUWS1JOVpnQnJLNi1zcEpKSHNEMklnQ3dWT0lSMUtwZE40aFg?oc=5",
+      "priority": "high",
+      "source_type": "discovery",
+      "checked_at": "2026-12-15T08:01:35.833150+00:00",
+      "first_seen_at": "2026-12-15T08:03:14.305692+00:00",
+      "last_changed_at": "2026-12-15T08:03:14.305692+00:00",
+      "change_type": "new"
+    },
     {
       "id": "f369eaa446a29f8dac19",
       "source": "Gujarat High Court Recruitment",
@@ -8718,6 +8754,30 @@
       "change_type": "unchanged"
     },
     {
+      "id": "30f55301655b8f17046f",
+      "source": "SMC Official Website",
+      "title": "Recruitments",
+      "url": "https://www.suratmunicipal.gov.in/Information/RecruitmentDashboard",
+      "priority": "critical",
+      "source_type": "government",
+      "checked_at": "2026-12-15T08:00:19.952312+00:00",
+      "first_seen_at": "2026-12-15T08:03:14.305692+00:00",
+      "last_changed_at": "2026-12-15T08:03:14.305692+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "c1c80c413c2c7689122a",
+      "source": "SMC Official Recruitment",
+      "title": "Recruitments",
+      "url": "https://www.suratmunicipal.gov.in/Information/RecruitmentDashboard",
+      "priority": "critical",
+      "source_type": "government",
+      "checked_at": "2026-12-15T08:00:23.739640+00:00",
+      "first_seen_at": "2026-12-15T08:03:14.305692+00:00",
+      "last_changed_at": "2026-12-15T08:03:14.305692+00:00",
+      "change_type": "new"
+    },
+    {
       "id": "36eb6bc2de05da7fc0e8",
       "source": "SMC Google News Discovery",
       "title": "Probe against 3 dismissed SMC staff for hiding qualification to secure job - The Indian Express",
@@ -8727,30 +8787,6 @@
       "checked_at": "2026-12-13T23:11:28.869030+00:00",
       "first_seen_at": "2026-12-13T23:14:23.250476+00:00",
       "last_changed_at": "2026-12-13T23:14:23.250476+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "6b88cbca1da3ef0e7c3d",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Staff Nurse Eligibility Criteria 2026: Check Age Limit and Educational Qualificatio - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTkYzMk02dHRUTDA1ME5YdFp2N3VSTFdJZS1JZnNRYzNsT2pPV0lPT1E4MXVmTnhTZVVkcEJuazJnOU9IM2dwallmaWNyM044Z3NaYzhkeTJvalZkY0YtYkRpTjJmOWhvNXdpQmUzeGZ1d1B2MEo3RzVVQlp3MEFwODlfNGNQQVhIN1E?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-10T20:02:47.453428+00:00",
-      "first_seen_at": "2026-12-10T20:05:41.725904+00:00",
-      "last_changed_at": "2026-12-10T20:05:41.725904+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "ef764fad69692360d6ee",
-      "source": "SMC Official Recruitment",
-      "title": "View More",
-      "url": "https://www.suratmunicipal.gov.in/Contents/Jobs/Opening/1136446.pdf",
-      "priority": "critical",
-      "source_type": "government",
-      "checked_at": "2026-12-10T04:27:30.113859+00:00",
-      "first_seen_at": "2026-12-10T04:30:22.898566+00:00",
-      "last_changed_at": "2026-12-10T04:30:22.898566+00:00",
       "change_type": "new"
     },
     {
@@ -8794,18 +8830,6 @@
       "source": "SMC Official Recruitment",
       "title": "Back to Dashboard",
       "url": "https://www.suratmunicipal.gov.in/Information/RecruitmentDashboard",
-      "priority": "critical",
-      "source_type": "government",
-      "checked_at": "2026-12-10T04:27:30.113859+00:00",
-      "first_seen_at": "2026-12-10T04:30:22.898566+00:00",
-      "last_changed_at": "2026-12-10T04:30:22.898566+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "d12a170f258a2b11c5fe",
-      "source": "SMC Official Recruitment",
-      "title": "Apply Now",
-      "url": "https://www.suratmunicipal.gov.in/recruitment/",
       "priority": "critical",
       "source_type": "government",
       "checked_at": "2026-12-10T04:27:30.113859+00:00",
@@ -9306,5 +9330,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-14T10:51:02.732348+00:00"
+  "updated_at": "2026-12-15T08:03:14.305692+00:00"
 }
