@@ -1,29 +1,19 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "gk": [
-    "Gujarat’s Sardar Sarovar Dam is on the Narmada river.",
-    "Statue of Unity is the world’s tallest statue at 182 m, in Gujarat."
+    "Gujarat has the longest coastline in India (~1,600 km).",
+    "Gir National Park is the only natural habitat of Asiatic lions."
   ],
   "mcqs": [
     {
-      "q": "Lothal is associated with which civilization?",
+      "q": "Gir National Park is famous for?",
       "o": [
-        "Harappan",
-        "Mauryan",
-        "Gupta"
-      ],
-      "a": 0,
-      "topic": "History"
-    },
-    {
-      "q": "Narmada river flows into which sea?",
-      "o": [
-        "Bay of Bengal",
-        "Arabian Sea",
-        "Red Sea"
+        "Tigers",
+        "Asiatic Lions",
+        "Elephants"
       ],
       "a": 1,
-      "topic": "Geography"
+      "topic": "Gujarat GK"
     },
     {
       "q": "Surat is known as the city of?",
@@ -34,6 +24,16 @@
       ],
       "a": 0,
       "topic": "Gujarat GK"
+    },
+    {
+      "q": "Lothal is associated with which civilization?",
+      "o": [
+        "Harappan",
+        "Mauryan",
+        "Gupta"
+      ],
+      "a": 0,
+      "topic": "History"
     }
   ]
 }
