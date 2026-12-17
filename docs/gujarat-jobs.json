@@ -1,10 +1,70 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 787,
-  "new_items": 2,
+  "total": 791,
+  "new_items": 6,
   "updated_items": 0,
   "items": [
+    {
+      "id": "202c75e62f8a11b0ae82",
+      "source": "Rajkot Municipal Corporation",
+      "title": "Apprentice Order",
+      "url": "https://www.rmc.gov.in/rmcwebsite/docs/HomePage/Apprentice_order.pdf",
+      "priority": "high",
+      "source_type": "municipal",
+      "checked_at": "2026-12-17T08:56:23.240581+00:00",
+      "first_seen_at": "2026-12-17T08:58:01.554210+00:00",
+      "last_changed_at": "2026-12-17T08:58:01.554210+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "acd60f1b1a264a676197",
+      "source": "Rajkot Municipal Corporation",
+      "title": "Apprentice Instruction",
+      "url": "https://www.rmc.gov.in/rmcwebsite/docs/HomePage/Apprentice_Instruction.pdf",
+      "priority": "high",
+      "source_type": "municipal",
+      "checked_at": "2026-12-17T08:56:23.240581+00:00",
+      "first_seen_at": "2026-12-17T08:58:01.554210+00:00",
+      "last_changed_at": "2026-12-17T08:58:01.554210+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "46cbf7b3008d964a7346",
+      "source": "Gujarat Jobs Google News Discovery",
+      "title": "GSSSB Technical Assistant Recruitment 2026 – Apply Online for 25 Posts - FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2l5dlFSUllsLXRaNmNkcEowa3VKV0xneW5LWk1Yb0ZEdXhKN255bl9JeXpZRDR1ajk2cHVGMTJINm41R1NBT3Y5Wk1FbnEzVUVFb25MTUZfd2dpZ2pFQjR3V0gtT2VLVEk2VllJUGZjQVZrMkZ0eHlqU1dNQ1FuQnNtbTNlRWs1SzYxRWQxYW1ualFINVVEUnFhaWs?oc=5",
+      "priority": "high",
+      "source_type": "discovery",
+      "checked_at": "2026-12-17T08:56:23.511587+00:00",
+      "first_seen_at": "2026-12-17T08:58:01.554210+00:00",
+      "last_changed_at": "2026-12-17T08:58:01.554210+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "265f2b91d97c40eb795f",
+      "source": "Gujarat Jobs Google News Discovery",
+      "title": "GSSSB Surveyor Recruitment 2026 Notification Out – Apply Online for 78 Posts - FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPREhOZmk2eVBwVENvZjk3SWJoNzJuUk51S2hTd1VFM1RUd2pJUk5qdk53MTg1NGxob1NocnZlb083ZGdHRGFkVndvVlRyVERnVzhwak5yMURhMnJqdW93QVk5VUd2R3Z2SmEzX0hpY3FOWlRuZkFBWnFlbzR5OVdXdXZXOA?oc=5",
+      "priority": "high",
+      "source_type": "discovery",
+      "checked_at": "2026-12-17T08:56:23.511587+00:00",
+      "first_seen_at": "2026-12-17T08:58:01.554210+00:00",
+      "last_changed_at": "2026-12-17T08:58:01.554210+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "d37ad02093f51a8b2303",
+      "source": "Gujarat Biotechnology Research Centre",
+      "title": "Special Recruitment Drive | Typist cum Clerk",
+      "url": "https://www.gbrc.gujarat.gov.in/WebCMS/Start/AnnouncementInDetails/?Param2=2182",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2026-12-17T08:56:16.199789+00:00",
+      "first_seen_at": "2026-12-17T08:58:01.554210+00:00",
+      "last_changed_at": "2026-12-17T08:58:01.554210+00:00",
+      "change_type": "new"
+    },
     {
       "id": "a61c66a5a3ac0ccf0f3c",
       "source": "Gujarat Jobs Google News Discovery",
@@ -27,30 +87,6 @@
       "checked_at": "2026-12-17T02:45:29.069752+00:00",
       "first_seen_at": "2026-12-17T02:46:57.783703+00:00",
       "last_changed_at": "2026-12-17T02:46:57.783703+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "c90b5288e18ff5c12ce4",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB Technical Assistant (Class-3) Recruitment 2026: 25 Posts, Apply Online - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2l5dlFSUllsLXRaNmNkcEowa3VKV0xneW5LWk1Yb0ZEdXhKN255bl9JeXpZRDR1ajk2cHVGMTJINm41R1NBT3Y5Wk1FbnEzVUVFb25MTUZfd2dpZ2pFQjR3V0gtT2VLVEk2VllJUGZjQVZrMkZ0eHlqU1dNQ1FuQnNtbTNlRWs1SzYxRWQxYW1ualFINVVEUnFhaWs?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-16T22:35:05.716401+00:00",
-      "first_seen_at": "2026-12-16T22:36:43.478491+00:00",
-      "last_changed_at": "2026-12-16T22:36:43.478491+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "74d363a7e7cfd86052c4",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB Recruitment 2026: Apply for Female Health Worker (Class-3) Post – Special Drive for Divyang Candidates - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYXhqR3Q1LWFzTEhoLXFDbGFBR2FHa3pTc2pQV1NOb3V5S1VjQXg3czFxWU1PYWZNXzJMci1lT3lFMGdZT0dqNWRRSTd5aGtQcXgxNVFka3Q1R1I2bm5Lc1dhVkhtR1BCVm1mNkdXY0w3X1RFMUt0RVRxdFo3SlV5aE10OUxXYUkzTUh6OHBiMGM4cjRxVlBPb2VpMW4ybXdvd01Ob0xMLXRMenJ2YW9NVkdwRThUUQ?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-16T14:56:16.518885+00:00",
-      "first_seen_at": "2026-12-16T14:57:54.178457+00:00",
-      "last_changed_at": "2026-12-16T14:57:54.178457+00:00",
       "change_type": "new"
     },
     {
@@ -8838,6 +8874,18 @@
       "change_type": "unchanged"
     },
     {
+      "id": "4858818aba2c18cb72be",
+      "source": "SMC Jobs Google News Discovery 2",
+      "title": "SMC Honorary Super Speciality Consultant Recruitment 2026 – Apply Offline for 25 Posts - FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcHdxMEFpOGFmaG5PRFVxOUtHVmd0QnNjczkwTVR4Q3ZpNWZTZ1lJU3RmNXJJQjh4SlFjU1Q5Q2htWDRSc0tIcG9HVW4zNTJ1NzJTcWMtRzJVUTNmcDJMS01seC1TTkpTRE5HZGZXNTBIc2VlYUNiajVreC1Ba3BQa2w0Y1o5QUlSaU9URzZzZzVYbk5SME9lZjRyY3ZQMWhibFFMOU9EcmN6ZkVlLV9XWmVRQlNfLW8tek9qRkR0UnhCb0poRWZJSW5n?oc=5",
+      "priority": "critical",
+      "source_type": "discovery",
+      "checked_at": "2026-12-17T08:56:23.765944+00:00",
+      "first_seen_at": "2026-12-17T08:58:01.554210+00:00",
+      "last_changed_at": "2026-12-17T08:58:01.554210+00:00",
+      "change_type": "new"
+    },
+    {
       "id": "c1c80c413c2c7689122a",
       "source": "SMC Official Recruitment",
       "title": "Recruitments",
@@ -9450,5 +9498,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-17T02:46:57.783703+00:00"
+  "updated_at": "2026-12-17T08:58:01.554210+00:00"
 }
