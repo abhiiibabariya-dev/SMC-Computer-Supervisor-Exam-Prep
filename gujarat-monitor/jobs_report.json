@@ -1,9 +1,9 @@
 {
   "sources_scanned": 28,
-  "links_found_this_scan": 788,
-  "new_items": 2,
+  "links_found_this_scan": 787,
+  "new_items": 1,
   "updated_items": 0,
-  "total_items": 788,
+  "total_items": 787,
   "errors": [
     {
       "source": "Ahmedabad Municipal Corporation",
@@ -111,5 +111,5 @@
   ],
   "smc_items": 51,
   "mode": "live_snapshot",
-  "updated_at": "2026-12-17T15:45:49.808717+00:00"
+  "updated_at": "2026-12-17T20:02:53.219766+00:00"
 }
