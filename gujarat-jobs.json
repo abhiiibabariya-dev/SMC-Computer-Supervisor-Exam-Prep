@@ -6,18 +6,6 @@
   "updated_items": 0,
   "items": [
     {
-      "id": "be7a60d5804539a40168",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB Food Safety Officer Syllabus 2026 -Check Exam Pattern & Subject-Wise PDF - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUENuMVMxVlBTcDJBODJ1anpkdWEyMUlzazlFME45a1JTSW9rLWVqU3dJdHJ1OUxxWkJVZm95RmU3eU9fbGEwdzBKWm02MDZsYUhOWTY5WFZ6aUdNTWREaWFlM05nWVVHRGlLbXZYYjB0TkZqd25vb2lzb2ZfajF2Rk9mMWlQMmxaVVFaX1hHRW9WQ2piSnhGcTd1M0lmQQ?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-17T20:01:26.919759+00:00",
-      "first_seen_at": "2026-12-17T20:02:53.219766+00:00",
-      "last_changed_at": "2026-12-17T20:02:53.219766+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "643d98aa8e51508ea752",
       "source": "Gujarat Jobs Google News Discovery",
       "title": "GSSSB CCE Group A Mains Result 2026 Out - Check Provisional List PDF - FreeJobAlert.Com",
@@ -8838,6 +8826,18 @@
       "change_type": "unchanged"
     },
     {
+      "id": "0c64d0b43f70703327f7",
+      "source": "SMC Google News Discovery",
+      "title": "SMC Honorary Coach Recruitment 2026 – Apply Online 8 Posts - FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaC13VG95ZUJ4UlBPQWJLOHhYd0FEejZqcGR3Sno3VGJBb3NyTWxVLUZCSGh5QTBYcEI3Snhfb2lsblBQd3RoMzlpSWRsV0tOYXN3QzhaR1FldG00RDUtTWx6ZmJJRmtIRXFZejduTVgyLWRrUFNaWXhuXzl6aTBkM25CWEtPVVpoZFVnNWhyNlgzWVRxVGlRdk9jSm4yYy02UXhocA?oc=5",
+      "priority": "critical",
+      "source_type": "discovery",
+      "checked_at": "2026-12-17T23:29:08.618036+00:00",
+      "first_seen_at": "2026-12-17T23:32:03.207842+00:00",
+      "last_changed_at": "2026-12-17T23:32:03.207842+00:00",
+      "change_type": "new"
+    },
+    {
       "id": "8444639496c9082c40bc",
       "source": "SMC Google News Discovery",
       "title": "Surat Municipal Corporation Election Result 2026: Congress opens account after 5 years, AAP faces setback - The Indian Express",
@@ -9450,5 +9450,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-17T20:02:53.219766+00:00"
+  "updated_at": "2026-12-17T23:32:03.207842+00:00"
 }
