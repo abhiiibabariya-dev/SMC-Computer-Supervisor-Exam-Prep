@@ -348,18 +348,6 @@
     "change_type": "new"
   },
   {
-    "id": "5746dc1bfdb010a2e2c6",
-    "source": "Gujarat Jobs Google News Discovery",
-    "title": "GSSSB Staff Nurse Recruitment 2026 Notification Out - Apply Online for 131 Posts - FreeJobAlert.Com",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbTQ4dlF0SFNWNktRbnhUX3B0SXAyMlNkaTZWSDRBZzU3N1RxU2cwVHJodTlXQndlb05ldUZldDhfVGlVV2V0QUUxeWZVdG40eVBVM3JwYzJJZ0NqS0p4OFI3ck45X1JOelo4ODVTNWg5X2JZckNaeU80eW82LWZNTElrbWFFdWlVTDZOeF9wMzg2OG1CSXBDM3Z5TC1qMFFfQ1RHZEo4MmRwUGs?oc=5",
-    "priority": "high",
-    "source_type": "discovery",
-    "checked_at": "2026-12-15T08:01:35.833150+00:00",
-    "first_seen_at": "2026-12-15T08:03:14.305692+00:00",
-    "last_changed_at": "2026-12-15T08:03:14.305692+00:00",
-    "change_type": "new"
-  },
-  {
     "id": "28e7cb646282b518a247",
     "source": "Gujarat Jobs Google News Discovery",
     "title": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts - Adda247",
@@ -9058,6 +9046,30 @@
     "first_seen_at": "2026-08-18T15:37:57.055545+00:00",
     "last_changed_at": "2026-08-19T18:45:21.268903+00:00",
     "change_type": "unchanged"
+  },
+  {
+    "id": "4fad085206b137cff13b",
+    "source": "SMC Jobs Google News Discovery 2",
+    "title": "Surat Municipal Corporation Senior Residents Recruitment 2026 – Walk in for 29 Posts - FreeJobAlert.Com",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTlZuaDNVdlNnSWUtRmtLaEg5OTNCbWhaeUpLNHFZSTBKMjM3RU8zUnp0Mi1DeGttaUUwZEJWOTM0X25PWWdqNzZmeEF6QXNBTS1jNEd1RFF1cHlYc3BveUdfMHNaeDF2c25pa2ZhYjJQU0hQLVNKMDhvcHJ3UGdzb3hkRW1XdHhrdVFITWtBQlFrMVd1azdOeHVXVGNNcFBtVEpWTDNoOTFCMHBhWXZyN0FtT3pWX1dRRkZ2ZGNqWFM3UlRyRXdR?oc=5",
+    "priority": "critical",
+    "source_type": "discovery",
+    "checked_at": "2026-12-18T23:32:03.042151+00:00",
+    "first_seen_at": "2026-12-18T23:33:41.275203+00:00",
+    "last_changed_at": "2026-12-18T23:33:41.275203+00:00",
+    "change_type": "new"
+  },
+  {
+    "id": "55d43b08c40ab5abbfd3",
+    "source": "SMC Google News Discovery",
+    "title": "Surat Municipal Corporation Senior Residents Recruitment 2026 – Walk in for 29 Posts - FreeJobAlert.Com",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTlZuaDNVdlNnSWUtRmtLaEg5OTNCbWhaeUpLNHFZSTBKMjM3RU8zUnp0Mi1DeGttaUUwZEJWOTM0X25PWWdqNzZmeEF6QXNBTS1jNEd1RFF1cHlYc3BveUdfMHNaeDF2c25pa2ZhYjJQU0hQLVNKMDhvcHJ3UGdzb3hkRW1XdHhrdVFITWtBQlFrMVd1azdOeHVXVGNNcFBtVEpWTDNoOTFCMHBhWXZyN0FtT3pWX1dRRkZ2ZGNqWFM3UlRyRXdR?oc=5",
+    "priority": "critical",
+    "source_type": "discovery",
+    "checked_at": "2026-12-18T23:30:34.351824+00:00",
+    "first_seen_at": "2026-12-18T23:33:41.275203+00:00",
+    "last_changed_at": "2026-12-18T23:33:41.275203+00:00",
+    "change_type": "new"
   },
   {
     "id": "21acc615d015a946957e",

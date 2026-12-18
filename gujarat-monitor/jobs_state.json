@@ -1,6 +1,6 @@
 {
-  "total_items": 806,
-  "new_items": 1,
+  "total_items": 807,
+  "new_items": 2,
   "updated_items": 0,
   "errors": [
     {
@@ -31,7 +31,12 @@
     {
       "source": "Gandhinagar Municipal Corporation",
       "url": "https://gandhinagarmunicipal.com/recruitment/",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "source": "Gujarat Biotechnology Research Centre",
+      "url": "https://www.gbrc.gujarat.gov.in/WebCMS/Start/Announcement",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.gbrc.gujarat.gov.in'. (_ssl.c:1011)>"
     },
     {
       "source": "Gujarat Education Department",
@@ -96,5 +101,5 @@
   ],
   "empty_sources": [],
   "mode": "live_snapshot",
-  "last_run": "2026-12-18T20:01:34.879263+00:00"
+  "last_run": "2026-12-18T23:33:41.275203+00:00"
 }
