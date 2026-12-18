@@ -1,10 +1,22 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 807,
-  "new_items": 0,
+  "total": 806,
+  "new_items": 1,
   "updated_items": 0,
   "items": [
+    {
+      "id": "b4929822045f04d9fd27",
+      "source": "Gujarat Jobs Google News Discovery",
+      "title": "GSSSB Junior Industry Inspector Recruitment 2026 Out, Last Date To Apply Online for 60 Posts - Adda247",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQmwwRW41YnUyRzdKcjR0aGlLQzU1bnVDOXdsOC1qaHRQSmJPbUthM3VRWnBvSFNmQ1ZZNFRoMHEzdVl3SEZ1TzQtREFrMnZ3alBhRXdqNVhQOWU5NWt2NlhOcWN4djQwZ1pPenF1UExEbkE0amticWZocVdHNldzTld0Umg4cHFGalo4VVFn?oc=5",
+      "priority": "high",
+      "source_type": "discovery",
+      "checked_at": "2026-12-18T19:59:56.460983+00:00",
+      "first_seen_at": "2026-12-18T20:01:34.879263+00:00",
+      "last_changed_at": "2026-12-18T20:01:34.879263+00:00",
+      "change_type": "new"
+    },
     {
       "id": "8bceb9d7614a98748854",
       "source": "Gujarat High Court Recruitment",
@@ -294,18 +306,6 @@
       "change_type": "new"
     },
     {
-      "id": "643d98aa8e51508ea752",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB CCE Group A Mains Result 2026 Out - Check Provisional List PDF - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOam1FSEwwdVl4RnpqMlhuVm5fZ01MblRWWXdQTFVmaFR5Yllid0drZzlwclFvWV9jemdSeWhnUEFnaTBvNm5LRFhLLWVGWkVtZFBmaDF2UlFRSkdnRDNCMWF2VWdLYnBXcld2bnoyVjJNeW5EYm1qQW5fY2pSOXRRS09waUhTZmdR?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-17T15:44:10.094427+00:00",
-      "first_seen_at": "2026-12-17T15:45:49.808717+00:00",
-      "last_changed_at": "2026-12-17T15:45:49.808717+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "202c75e62f8a11b0ae82",
       "source": "Rajkot Municipal Corporation",
       "title": "Apprentice Order",
@@ -351,18 +351,6 @@
       "checked_at": "2026-12-17T08:56:16.199789+00:00",
       "first_seen_at": "2026-12-17T08:58:01.554210+00:00",
       "last_changed_at": "2026-12-17T08:58:01.554210+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "9fbb47e70411b83b661f",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB CCE 2.0 Recruitment 2026 – Apply Online for 1,237 Class-3 Group-A and Group-B Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUDRualVMUERiMUlWRHoxZHg1eUpDaXRaeFFpcGJUempXYWR4N1RoVmVqR2xjc3dMRTZfdnZHQm9leDhFbFVITFdqODlKTWFBT3VBNzBEc0xnZUcwWnBqRHBRbkE0akhVNkFSdXNrY21QdnV6aUctSHF0TEZMR3Y4dUlB?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-16T03:39:02.285355+00:00",
-      "first_seen_at": "2026-12-16T03:40:41.422198+00:00",
-      "last_changed_at": "2026-12-16T03:40:41.422198+00:00",
       "change_type": "new"
     },
     {
@@ -9690,5 +9678,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-18T15:28:06.973075+00:00"
+  "updated_at": "2026-12-18T20:01:34.879263+00:00"
 }
