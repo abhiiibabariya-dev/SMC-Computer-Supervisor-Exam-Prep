@@ -1,10 +1,20 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "gk": [
-    "Gujarat has the longest coastline in India (~1,600 km).",
-    "Surat is called the Diamond City of India."
+    "Bhavsinhji Gohil founded Bhavnagar in 1723.",
+    "Statue of Unity is the world’s tallest statue at 182 m, in Gujarat."
   ],
   "mcqs": [
+    {
+      "q": "Surat is known as the city of?",
+      "o": [
+        "Diamonds",
+        "Silk only",
+        "Steel"
+      ],
+      "a": 0,
+      "topic": "Gujarat GK"
+    },
     {
       "q": "Narmada river flows into which sea?",
       "o": [
@@ -16,24 +26,14 @@
       "topic": "Geography"
     },
     {
-      "q": "Lothal is associated with which civilization?",
+      "q": "Sabarmati Ashram was set up in which year?",
       "o": [
-        "Harappan",
-        "Mauryan",
-        "Gupta"
-      ],
-      "a": 0,
-      "topic": "History"
-    },
-    {
-      "q": "Which is the tallest statue in the world?",
-      "o": [
-        "Spring Temple Buddha",
-        "Statue of Unity",
-        "Laykyun Sekkya"
+        "1915",
+        "1917",
+        "1920"
       ],
       "a": 1,
-      "topic": "Gujarat GK"
+      "topic": "Modern History"
     }
   ]
 }
