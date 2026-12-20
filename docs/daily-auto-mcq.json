@@ -1,29 +1,19 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "gk": [
-    "Gujarat’s Sardar Sarovar Dam is on the Narmada river.",
-    "Bhavsinhji Gohil founded Bhavnagar in 1723."
+    "Gujarat has the longest coastline in India (~1,600 km).",
+    "Surat is called the Diamond City of India."
   ],
   "mcqs": [
     {
-      "q": "Surat is known as the city of?",
+      "q": "Which is the tallest statue in the world?",
       "o": [
-        "Diamonds",
-        "Silk only",
-        "Steel"
-      ],
-      "a": 0,
-      "topic": "Gujarat GK"
-    },
-    {
-      "q": "Sabarmati Ashram was set up in which year?",
-      "o": [
-        "1915",
-        "1917",
-        "1920"
+        "Spring Temple Buddha",
+        "Statue of Unity",
+        "Laykyun Sekkya"
       ],
       "a": 1,
-      "topic": "Modern History"
+      "topic": "Gujarat GK"
     },
     {
       "q": "Narmada river flows into which sea?",
@@ -34,6 +24,16 @@
       ],
       "a": 1,
       "topic": "Geography"
+    },
+    {
+      "q": "Lothal is associated with which civilization?",
+      "o": [
+        "Harappan",
+        "Mauryan",
+        "Gupta"
+      ],
+      "a": 0,
+      "topic": "History"
     }
   ]
 }
