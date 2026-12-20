@@ -1,8 +1,8 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 802,
-  "new_items": 0,
+  "total": 805,
+  "new_items": 5,
   "updated_items": 0,
   "items": [
     {
@@ -9042,15 +9042,63 @@
       "change_type": "unchanged"
     },
     {
-      "id": "2c207dcbc7dc6f3007d9",
-      "source": "SMC Jobs Google News Discovery 2",
-      "title": "SMC Recruitment 2026: Walk-in for 8 Vacancies - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2hqUDQ2Q1czRVQ1WFpmRnBqQ0N3bV92ZkFOdk1xNk00Q2trcUpROVhVdjBnU2FFVnlxenBNUExIa19nV1hrMnJUWTNIamhJZ20yQVBsckstR0ZEQVNLdGx6RUJ5ajdxeEZfeVVZeUlvWUQycHJYSS1fd1FxNDZfZkxWcEh4RThETjdzcFE5Q0lHWUROVWJV?oc=5",
+      "id": "c1c80c413c2c7689122a",
+      "source": "SMC Official Recruitment",
+      "title": "Recruitments",
+      "url": "https://www.suratmunicipal.gov.in/Information/RecruitmentDashboard",
       "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-19T18:43:33.303382+00:00",
-      "first_seen_at": "2026-12-19T18:45:08.944270+00:00",
-      "last_changed_at": "2026-12-19T18:45:08.944270+00:00",
+      "source_type": "government",
+      "checked_at": "2026-12-20T00:05:04.326571+00:00",
+      "first_seen_at": "2026-12-20T00:07:54.691799+00:00",
+      "last_changed_at": "2026-12-20T00:07:54.691799+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "0f2905a29f1cb718c552",
+      "source": "SMC Official Recruitment",
+      "title": "Recruitment",
+      "url": "https://www.suratmunicipal.gov.in/Information/RecruitmentDashboard",
+      "priority": "critical",
+      "source_type": "government",
+      "checked_at": "2026-12-20T00:05:04.326571+00:00",
+      "first_seen_at": "2026-12-20T00:07:54.691799+00:00",
+      "last_changed_at": "2026-12-20T00:07:54.691799+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "9fb4659c700c8f4513a0",
+      "source": "SMC Official Recruitment",
+      "title": "Engineers (237 KB)",
+      "url": "https://www.suratmunicipal.gov.in/Content/Documents/rtiact/Disclosure/Town%20Development/TDO/Engineers.pdf",
+      "priority": "critical",
+      "source_type": "government",
+      "checked_at": "2026-12-20T00:05:04.326571+00:00",
+      "first_seen_at": "2026-12-20T00:07:54.691799+00:00",
+      "last_changed_at": "2026-12-20T00:07:54.691799+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "aa8325d68462f20f300d",
+      "source": "SMC Official Recruitment",
+      "title": "Check RTI Application Status",
+      "url": "https://www.suratmunicipal.gov.in/Information/RTIAppStatus",
+      "priority": "critical",
+      "source_type": "government",
+      "checked_at": "2026-12-20T00:05:04.326571+00:00",
+      "first_seen_at": "2026-12-20T00:07:54.691799+00:00",
+      "last_changed_at": "2026-12-20T00:07:54.691799+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "43ccf0fbc2f6ba8ca403",
+      "source": "SMC Official Recruitment",
+      "title": "Back to Dashboard",
+      "url": "https://www.suratmunicipal.gov.in/Information/RecruitmentDashboard",
+      "priority": "critical",
+      "source_type": "government",
+      "checked_at": "2026-12-20T00:05:04.326571+00:00",
+      "first_seen_at": "2026-12-20T00:07:54.691799+00:00",
+      "last_changed_at": "2026-12-20T00:07:54.691799+00:00",
       "change_type": "new"
     },
     {
@@ -9063,18 +9111,6 @@
       "checked_at": "2026-12-19T18:42:15.560988+00:00",
       "first_seen_at": "2026-12-19T18:45:08.944270+00:00",
       "last_changed_at": "2026-12-19T18:45:08.944270+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "863d1cb66639b16487da",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Recruitment 2026: Walk-in for 8 Vacancies - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2hqUDQ2Q1czRVQ1WFpmRnBqQ0N3bV92ZkFOdk1xNk00Q2trcUpROVhVdjBnU2FFVnlxenBNUExIa19nV1hrMnJUWTNIamhJZ20yQVBsckstR0ZEQVNLdGx6RUJ5ajdxeEZfeVVZeUlvWUQycHJYSS1fd1FxNDZfZkxWcEh4RThETjdzcFE5Q0lHWUROVWJV?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-19T14:30:11.880930+00:00",
-      "first_seen_at": "2026-12-19T14:33:06.825094+00:00",
-      "last_changed_at": "2026-12-19T14:33:06.825094+00:00",
       "change_type": "new"
     },
     {
@@ -9630,5 +9666,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-19T21:46:14.946364+00:00"
+  "updated_at": "2026-12-20T00:07:54.691799+00:00"
 }
