@@ -1,8 +1,8 @@
-# Weekly Tech Refresh Report - 2026-12-14
+# Weekly Tech Refresh Report - 2026-12-21
 
 ## Summary
 - Node.js version on runner: 22
-- Firebase Admin current vs latest: 14.3.0 vs 14.6.0
+- Firebase Admin current vs latest: 14.3.0 vs 14.7.0
 - Root packages outdated: 1
 - Functions packages outdated: 4
 
