@@ -1,6 +1,6 @@
 {
-  "total_items": 813,
-  "new_items": 4,
+  "total_items": 814,
+  "new_items": 2,
   "updated_items": 0,
   "errors": [
     {
@@ -31,7 +31,7 @@
     {
       "source": "Gandhinagar Municipal Corporation",
       "url": "https://gandhinagarmunicipal.com/recruitment/",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "Gujarat Education Department",
@@ -96,5 +96,5 @@
   ],
   "empty_sources": [],
   "mode": "live_snapshot",
-  "last_run": "2026-12-21T17:18:13.414761+00:00"
+  "last_run": "2026-12-21T23:40:21.807693+00:00"
 }
