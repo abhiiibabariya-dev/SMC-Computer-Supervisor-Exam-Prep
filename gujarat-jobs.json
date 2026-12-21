@@ -1,10 +1,58 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 809,
-  "new_items": 0,
+  "total": 813,
+  "new_items": 4,
   "updated_items": 0,
   "items": [
+    {
+      "id": "9baf7c9b394edf73facc",
+      "source": "Gujarat High Court Recruitment",
+      "title": "Detailed Advertisement for the Posts of Translator on the Establishment of the High Court of Gujarat. [No.RC/1304/2026(TR)]",
+      "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_392.pdf",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2026-12-21T17:15:20.704455+00:00",
+      "first_seen_at": "2026-12-21T17:18:13.414761+00:00",
+      "last_changed_at": "2026-12-21T17:18:13.414761+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "6fc9e4314499aebce25e",
+      "source": "Gujarat High Court Recruitment",
+      "title": "Detailed Advertisement for the Posts of Gujarati Stenographer Grade-II on the Establishments of the District Judiciary, Industrial Courts and Labour Courts in the State of Gujarat. [No.RC/1434/2026 (GS2)]",
+      "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_496_1.pdf",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2026-12-21T17:15:20.704455+00:00",
+      "first_seen_at": "2026-12-21T17:18:13.414761+00:00",
+      "last_changed_at": "2026-12-21T17:18:13.414761+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "2d0be6c89f3e353b5207",
+      "source": "Gujarat High Court Recruitment",
+      "title": "Detailed Advertisement for the Posts of English Stenographer Grade-II on the Establishments of the District Judiciary, Industrial Courts and Labour Courts in the State of Gujarat. [No.RC/1434/2026 (ES2)]",
+      "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_145.pdf",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2026-12-21T17:15:20.704455+00:00",
+      "first_seen_at": "2026-12-21T17:18:13.414761+00:00",
+      "last_changed_at": "2026-12-21T17:18:13.414761+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "732009a19a5b3319934d",
+      "source": "Gujarat High Court Recruitment",
+      "title": "Detailed Advertisement for the Posts of English Stenographer Grade-II on the Establishment of the High Court of Gujarat. [No.RC/1304/2026(ES2)]",
+      "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_248.pdf",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2026-12-21T17:15:20.704455+00:00",
+      "first_seen_at": "2026-12-21T17:18:13.414761+00:00",
+      "last_changed_at": "2026-12-21T17:18:13.414761+00:00",
+      "change_type": "new"
+    },
     {
       "id": "8bceb9d7614a98748854",
       "source": "Gujarat High Court Recruitment",
@@ -9714,5 +9762,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-21T07:50:54.254209+00:00"
+  "updated_at": "2026-12-21T17:18:13.414761+00:00"
 }
