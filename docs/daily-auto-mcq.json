@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "gk": [
-    "Statue of Unity is the world’s tallest statue at 182 m, in Gujarat.",
-    "Gujarat’s Sardar Sarovar Dam is on the Narmada river."
+    "Lothal in Gujarat was a Harappan port city.",
+    "Gujarat has the longest coastline in India (~1,600 km)."
   ],
   "mcqs": [
     {
@@ -16,24 +16,24 @@
       "topic": "Gujarat GK"
     },
     {
-      "q": "Lothal is associated with which civilization?",
+      "q": "Surat is known as the city of?",
       "o": [
-        "Harappan",
-        "Mauryan",
-        "Gupta"
+        "Diamonds",
+        "Silk only",
+        "Steel"
       ],
       "a": 0,
-      "topic": "History"
+      "topic": "Gujarat GK"
     },
     {
-      "q": "Sabarmati Ashram was set up in which year?",
+      "q": "Gir National Park is famous for?",
       "o": [
-        "1915",
-        "1917",
-        "1920"
+        "Tigers",
+        "Asiatic Lions",
+        "Elephants"
       ],
       "a": 1,
-      "topic": "Modern History"
+      "topic": "Gujarat GK"
     }
   ]
 }
