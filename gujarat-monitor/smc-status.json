@@ -14,18 +14,22 @@
   "application_deadline": null,
   "errors": [
     {
+      "url": "https://www.suratmunicipal.gov.in/Information/RecruitmentNews",
+      "error": "The read operation timed out"
+    },
+    {
       "url": "https://www.suratmunicipal.gov.in/Information/RecruitmentResult",
       "error": "HTTP Error 404: Not Found"
     },
     {
       "url": "https://www.suratmunicipal.gov.in/Information/SelectionWaitingList",
-      "error": "HTTP Error 404: Not Found"
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ],
   "source_health": {
     "sources_checked": 5,
-    "sources_ok": 3,
-    "sources_failed": 2
+    "sources_ok": 2,
+    "sources_failed": 3
   },
-  "updated_at": "2026-12-22T04:11:29.161601+00:00"
+  "updated_at": "2026-12-22T11:46:00.307024+00:00"
 }
