@@ -1,10 +1,22 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 812,
-  "new_items": 0,
+  "total": 810,
+  "new_items": 1,
   "updated_items": 0,
   "items": [
+    {
+      "id": "e89005b439633b17d87a",
+      "source": "Gujarat Jobs Google News Discovery",
+      "title": "GSSSB Junior Geologist Recruitment 2026 Out, Last Date To Apply Online for 43 Posts - Adda247",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnNTMmZhMGpoRGd2T2dkN1laVzRzc3dNdDQ0bVFYZ05vc0tOMkZRVkNqako0cWEzZ21Da3JNTi1JaXFzWUlnY0NPQUZVSHhDaDdjajNlUmZXLUxCak5fY0lmVmw1NVp5NmI1WDNEZGxQcHpySHRwaHlIbFFwME1VaGpyb2drdHJx?oc=5",
+      "priority": "high",
+      "source_type": "discovery",
+      "checked_at": "2026-12-23T03:22:32.225336+00:00",
+      "first_seen_at": "2026-12-23T03:24:11.221591+00:00",
+      "last_changed_at": "2026-12-23T03:24:11.221591+00:00",
+      "change_type": "new"
+    },
     {
       "id": "c90b5288e18ff5c12ce4",
       "source": "Gujarat Jobs Google News Discovery",
@@ -9090,18 +9102,6 @@
       "change_type": "new"
     },
     {
-      "id": "568101538bb96ab3b424",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Exam Date 2027 Out - Download Environment Engineer and Assistant Town Planner Exam Schedule - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV2NWb0N4eGU3NFFlSElSX2IteThiTFNZQUJ2bWxWc2RmbFlQSjJ5dmdleXQxek9mamR3OHc3ZEJ1Q3VYT3hqOXA2UTVmSnhlaEVfSkRBQ1h1U0FQbzlpaDYza21fbk41bXo1UFlRVjZGRU9XSTcyTWIzTXRoakRRNU81d0gyZ3ZyeXNUSkxwclJmZlFhWkRGTlZ1SnJqY1RDenJ3T3NxRjB0dlhR?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-22T11:41:39.305900+00:00",
-      "first_seen_at": "2026-12-22T11:45:10.382769+00:00",
-      "last_changed_at": "2026-12-22T11:45:10.382769+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "8444639496c9082c40bc",
       "source": "SMC Google News Discovery",
       "title": "Surat Municipal Corporation Election Result 2026: Congress opens account after 5 years, AAP faces setback - The Indian Express",
@@ -9195,30 +9195,6 @@
       "checked_at": "2026-12-20T10:26:41.886299+00:00",
       "first_seen_at": "2026-12-20T10:29:36.348561+00:00",
       "last_changed_at": "2026-12-20T10:29:36.348561+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "2c207dcbc7dc6f3007d9",
-      "source": "SMC Jobs Google News Discovery 2",
-      "title": "SMC Recruitment 2026: Walk-in for 8 Vacancies - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2hqUDQ2Q1czRVQ1WFpmRnBqQ0N3bV92ZkFOdk1xNk00Q2trcUpROVhVdjBnU2FFVnlxenBNUExIa19nV1hrMnJUWTNIamhJZ20yQVBsckstR0ZEQVNLdGx6RUJ5ajdxeEZfeVVZeUlvWUQycHJYSS1fd1FxNDZfZkxWcEh4RThETjdzcFE5Q0lHWUROVWJV?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-20T04:46:24.098860+00:00",
-      "first_seen_at": "2026-12-20T04:48:01.661541+00:00",
-      "last_changed_at": "2026-12-20T04:48:01.661541+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "863d1cb66639b16487da",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Recruitment 2026: Walk-in for 8 Vacancies - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2hqUDQ2Q1czRVQ1WFpmRnBqQ0N3bV92ZkFOdk1xNk00Q2trcUpROVhVdjBnU2FFVnlxenBNUExIa19nV1hrMnJUWTNIamhJZ20yQVBsckstR0ZEQVNLdGx6RUJ5ajdxeEZfeVVZeUlvWUQycHJYSS1fd1FxNDZfZkxWcEh4RThETjdzcFE5Q0lHWUROVWJV?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-20T04:45:06.471008+00:00",
-      "first_seen_at": "2026-12-20T04:48:01.661541+00:00",
-      "last_changed_at": "2026-12-20T04:48:01.661541+00:00",
       "change_type": "new"
     },
     {
@@ -9750,5 +9726,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-22T18:21:42.760665+00:00"
+  "updated_at": "2026-12-23T03:24:11.221591+00:00"
 }
