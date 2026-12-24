@@ -1,10 +1,22 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 809,
-  "new_items": 4,
+  "total": 806,
+  "new_items": 3,
   "updated_items": 0,
   "items": [
+    {
+      "id": "28e7cb646282b518a247",
+      "source": "Gujarat Jobs Google News Discovery",
+      "title": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts - Adda247",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EaGgzcmFFeldVRFlKaHE0emhVNzBMNXFRVjVOZ0Y5UHhlWDdxaGo1UVQ2emE1TFFnWHdRTXhGSEh1eDczdWhFblUwTXR4YlFHOHVRUVhlNlQ0WldHS3Y2OTZHT2ZzQzZIN1JjVzdldU04cDR2cmFfeGVrMUE?oc=5",
+      "priority": "high",
+      "source_type": "discovery",
+      "checked_at": "2026-12-24T09:14:27.950277+00:00",
+      "first_seen_at": "2026-12-24T09:16:07.045739+00:00",
+      "last_changed_at": "2026-12-24T09:16:07.045739+00:00",
+      "change_type": "new"
+    },
     {
       "id": "c90b5288e18ff5c12ce4",
       "source": "Gujarat Jobs Google News Discovery",
@@ -9078,6 +9090,30 @@
       "change_type": "unchanged"
     },
     {
+      "id": "645a9c2b34b6299ddf32",
+      "source": "SMC Jobs Google News Discovery 2",
+      "title": "SMC Admit Card 2026 Out - Download Staff Nurse and Deputy Town Planner Call Letter - FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZm5rcm9QUk4tTzQxUmFDVVlINDR0dmpiR2xmT1BheHJGbWI3NFVPT2tDcXpieVdlUk5RLVdoZUN4Z00wUkN0VmthdXliUDNPV3JjSlRSaVhhOE5SalNWNk1jczZCZFlrejNOQkVIc0d5NEp6Yi1qOEVNNHJRbHRhOWdkRFQyWlpHZE9SbTljN05vSnFrVUZhaFYyOUp6WTZ2UGxJ?oc=5",
+      "priority": "critical",
+      "source_type": "discovery",
+      "checked_at": "2026-12-24T09:14:28.252758+00:00",
+      "first_seen_at": "2026-12-24T09:16:07.045739+00:00",
+      "last_changed_at": "2026-12-24T09:16:07.045739+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "e47f604f2da75e38e45c",
+      "source": "SMC Google News Discovery",
+      "title": "SMC Admit Card 2026 Out - Download Staff Nurse and Deputy Town Planner Call Letter - FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZm5rcm9QUk4tTzQxUmFDVVlINDR0dmpiR2xmT1BheHJGbWI3NFVPT2tDcXpieVdlUk5RLVdoZUN4Z00wUkN0VmthdXliUDNPV3JjSlRSaVhhOE5SalNWNk1jczZCZFlrejNOQkVIc0d5NEp6Yi1qOEVNNHJRbHRhOWdkRFQyWlpHZE9SbTljN05vSnFrVUZhaFYyOUp6WTZ2UGxJ?oc=5",
+      "priority": "critical",
+      "source_type": "discovery",
+      "checked_at": "2026-12-24T09:13:11.012469+00:00",
+      "first_seen_at": "2026-12-24T09:16:07.045739+00:00",
+      "last_changed_at": "2026-12-24T09:16:07.045739+00:00",
+      "change_type": "new"
+    },
+    {
       "id": "379515513f45e71f29c2",
       "source": "SMC Jobs Google News Discovery 2",
       "title": "SMC Recruitment 2026 – Apply Online for 18 Chief Fire Officer, Instrumentation Technician Posts - FreeJobAlert.Com",
@@ -9114,30 +9150,6 @@
       "change_type": "new"
     },
     {
-      "id": "d12a170f258a2b11c5fe",
-      "source": "SMC Official Recruitment",
-      "title": "Apply Now",
-      "url": "https://www.suratmunicipal.gov.in/recruitment/",
-      "priority": "critical",
-      "source_type": "government",
-      "checked_at": "2026-12-23T10:28:11.867371+00:00",
-      "first_seen_at": "2026-12-23T10:31:17.017601+00:00",
-      "last_changed_at": "2026-12-23T10:31:17.017601+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "d4f955f38f226ce7cffb",
-      "source": "SMC Official Recruitment",
-      "title": "View More",
-      "url": "https://www.suratmunicipal.gov.in/Contents/Jobs/Opening/1509559.pdf",
-      "priority": "critical",
-      "source_type": "government",
-      "checked_at": "2026-12-22T11:42:55.335758+00:00",
-      "first_seen_at": "2026-12-22T11:45:10.382769+00:00",
-      "last_changed_at": "2026-12-22T11:45:10.382769+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "8444639496c9082c40bc",
       "source": "SMC Google News Discovery",
       "title": "Surat Municipal Corporation Election Result 2026: Congress opens account after 5 years, AAP faces setback - The Indian Express",
@@ -9159,54 +9171,6 @@
       "checked_at": "2026-12-20T15:46:56.743538+00:00",
       "first_seen_at": "2026-12-20T15:49:51.864393+00:00",
       "last_changed_at": "2026-12-20T15:49:51.864393+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "0f2905a29f1cb718c552",
-      "source": "SMC Official Recruitment",
-      "title": "Recruitment",
-      "url": "https://www.suratmunicipal.gov.in/Information/RecruitmentDashboard",
-      "priority": "critical",
-      "source_type": "government",
-      "checked_at": "2026-12-20T10:26:43.257387+00:00",
-      "first_seen_at": "2026-12-20T10:29:36.348561+00:00",
-      "last_changed_at": "2026-12-20T10:29:36.348561+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "9fb4659c700c8f4513a0",
-      "source": "SMC Official Recruitment",
-      "title": "Engineers (237 KB)",
-      "url": "https://www.suratmunicipal.gov.in/Content/Documents/rtiact/Disclosure/Town%20Development/TDO/Engineers.pdf",
-      "priority": "critical",
-      "source_type": "government",
-      "checked_at": "2026-12-20T10:26:43.257387+00:00",
-      "first_seen_at": "2026-12-20T10:29:36.348561+00:00",
-      "last_changed_at": "2026-12-20T10:29:36.348561+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "aa8325d68462f20f300d",
-      "source": "SMC Official Recruitment",
-      "title": "Check RTI Application Status",
-      "url": "https://www.suratmunicipal.gov.in/Information/RTIAppStatus",
-      "priority": "critical",
-      "source_type": "government",
-      "checked_at": "2026-12-20T10:26:43.257387+00:00",
-      "first_seen_at": "2026-12-20T10:29:36.348561+00:00",
-      "last_changed_at": "2026-12-20T10:29:36.348561+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "43ccf0fbc2f6ba8ca403",
-      "source": "SMC Official Recruitment",
-      "title": "Back to Dashboard",
-      "url": "https://www.suratmunicipal.gov.in/Information/RecruitmentDashboard",
-      "priority": "critical",
-      "source_type": "government",
-      "checked_at": "2026-12-20T10:26:43.257387+00:00",
-      "first_seen_at": "2026-12-20T10:29:36.348561+00:00",
-      "last_changed_at": "2026-12-20T10:29:36.348561+00:00",
       "change_type": "new"
     },
     {
@@ -9714,5 +9678,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-24T02:28:41.824197+00:00"
+  "updated_at": "2026-12-24T09:16:07.045739+00:00"
 }
