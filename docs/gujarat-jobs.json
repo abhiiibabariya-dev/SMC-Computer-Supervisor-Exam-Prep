@@ -6,6 +6,18 @@
   "updated_items": 0,
   "items": [
     {
+      "id": "28e7cb646282b518a247",
+      "source": "Gujarat Jobs Google News Discovery",
+      "title": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts - Adda247",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EaGgzcmFFeldVRFlKaHE0emhVNzBMNXFRVjVOZ0Y5UHhlWDdxaGo1UVQ2emE1TFFnWHdRTXhGSEh1eDczdWhFblUwTXR4YlFHOHVRUVhlNlQ0WldHS3Y2OTZHT2ZzQzZIN1JjVzdldU04cDR2cmFfeGVrMUE?oc=5",
+      "priority": "high",
+      "source_type": "discovery",
+      "checked_at": "2026-12-25T01:41:16.499048+00:00",
+      "first_seen_at": "2026-12-25T01:42:46.515537+00:00",
+      "last_changed_at": "2026-12-25T01:42:46.515537+00:00",
+      "change_type": "new"
+    },
+    {
       "id": "9fbb47e70411b83b661f",
       "source": "Gujarat Jobs Google News Discovery",
       "title": "GSSSB CCE 2.0 Recruitment 2026 – Apply Online for 1,237 Class-3 Group-A and Group-B Posts - FreeJobAlert.Com",
@@ -9486,18 +9498,6 @@
       "change_type": "new"
     },
     {
-      "id": "dc03f9b3ea86a5e05545",
-      "source": "SMC Jobs Google News Discovery 2",
-      "title": "SMC Recruitment 2026 Notification Out for 1924 Vacancies, Check Eligibility & Last Date - Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSE1aSEtES3VDWFRCanNHWThyZ2lNaGZlZkZleDVmbndoQTFUZ0NFQ0RfUlBsTnNTUlVwVVhReEZZcHg2RTIzR0VLWHFlUW1GR25tbGN2UFYtVzloOG1QSHd6UUZBSXd5OHZCYWVLZGxSbDlWTDZiZUlhN3daVHdKV3ptaEZUdzhoajU0WGNFZWJXN3NSNXFETmJYRDVjNGNtM3BmV0ZYd0E4THZnMm93R0c4SFdSY2xSem5mUW8yUi1JYkpkZDlGelZfUnIxVkdEQy00?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-10-12T08:05:01.109097+00:00",
-      "first_seen_at": "2026-10-12T08:06:38.599168+00:00",
-      "last_changed_at": "2026-10-12T08:06:38.599168+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "52cb48ad541dd884e638",
       "source": "SMC Google News Discovery",
       "title": "SMC Recruitment 2026 Notification Out for 1924 Vacancies, Check Eligibility & Last Date - Jagran Josh",
@@ -9762,5 +9762,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-24T21:28:50.473310+00:00"
+  "updated_at": "2026-12-25T01:42:46.515537+00:00"
 }
