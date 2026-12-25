@@ -1,28 +1,18 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "gk": [
-    "Gujarat has the longest coastline in India (~1,600 km).",
-    "Gir National Park is the only natural habitat of Asiatic lions."
+    "Bhavsinhji Gohil founded Bhavnagar in 1723.",
+    "Gujarat’s Sardar Sarovar Dam is on the Narmada river."
   ],
   "mcqs": [
     {
-      "q": "Lothal is associated with which civilization?",
+      "q": "Which is the tallest statue in the world?",
       "o": [
-        "Harappan",
-        "Mauryan",
-        "Gupta"
+        "Spring Temple Buddha",
+        "Statue of Unity",
+        "Laykyun Sekkya"
       ],
-      "a": 0,
-      "topic": "History"
-    },
-    {
-      "q": "Surat is known as the city of?",
-      "o": [
-        "Diamonds",
-        "Silk only",
-        "Steel"
-      ],
-      "a": 0,
+      "a": 1,
       "topic": "Gujarat GK"
     },
     {
@@ -34,6 +24,16 @@
       ],
       "a": 1,
       "topic": "Geography"
+    },
+    {
+      "q": "Gir National Park is famous for?",
+      "o": [
+        "Tigers",
+        "Asiatic Lions",
+        "Elephants"
+      ],
+      "a": 1,
+      "topic": "Gujarat GK"
     }
   ]
 }
