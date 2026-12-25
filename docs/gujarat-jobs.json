@@ -2,7 +2,7 @@
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
   "total": 813,
-  "new_items": 1,
+  "new_items": 2,
   "updated_items": 0,
   "items": [
     {
@@ -9102,6 +9102,30 @@
       "change_type": "unchanged"
     },
     {
+      "id": "dc03f9b3ea86a5e05545",
+      "source": "SMC Jobs Google News Discovery 2",
+      "title": "SMC Recruitment 2026 Notification Out for 1924 Vacancies, Check Eligibility & Last Date - Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSE1aSEtES3VDWFRCanNHWThyZ2lNaGZlZkZleDVmbndoQTFUZ0NFQ0RfUlBsTnNTUlVwVVhReEZZcHg2RTIzR0VLWHFlUW1GR25tbGN2UFYtVzloOG1QSHd6UUZBSXd5OHZCYWVLZGxSbDlWTDZiZUlhN3daVHdKV3ptaEZUdzhoajU0WGNFZWJXN3NSNXFETmJYRDVjNGNtM3BmV0ZYd0E4THZnMm93R0c4SFdSY2xSem5mUW8yUi1JYkpkZDlGelZfUnIxVkdEQy00?oc=5",
+      "priority": "critical",
+      "source_type": "discovery",
+      "checked_at": "2026-12-25T08:10:07.685741+00:00",
+      "first_seen_at": "2026-12-25T08:11:45.587214+00:00",
+      "last_changed_at": "2026-12-25T08:11:45.587214+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "8444639496c9082c40bc",
+      "source": "SMC Google News Discovery",
+      "title": "Surat Municipal Corporation Election Result 2026: Congress opens account after 5 years, AAP faces setback - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSEtTbkZEYWgxTEN6bGJCczZvVzhhcXo2T2dXdHFLcXh6dlo0emx3SERVN1hWY281OFpCWFotNUJ4M3dCbmNIUFJ3Y1lBVllEQXpHRUhpbFhWYWZVQXRVYVViaW90Q1Y0c1htUFE2cnhFRm1mUV9ucDNuRnJWUzhsZDBPazdRc1dmNjA5MGVrSFNyUXJ6dEpnZC1nMUx4QzVIekFkYTh3VzZqTG14enhDXzVEcVhGellrMkVJTmw1dkpLSWV4RkZTdjFUVkl6Ums3MTQ1ZGNsUdIB3gFBVV95cUxNOF9Za0lnTFZIU3prS0hpX1hMSnJYNUx4TzBkYlRKQjBQSjFSd1FVSUl4dU9SU05lZUd3U1FCSHhvUU1fSzVXWjBBZy1HZjVLdTFYZHhXLUE4STF1WGtrLWd1OVBUU2xPRWZpTE03YWh3bDJaa3REYzQ4al9XTEZPcS15NjVSMG1NWDAyLUhPTkVDQXQtY1p4U1oxR2t6eVFfRDZaNmlUYXlDaUZ1SVFqUHpGZm5KNjY1UkJmWkx0Z0tfUUN2VU4xSFhINnBJRElzWmVEdVlXLUJ1TUJkbWc?oc=5",
+      "priority": "critical",
+      "source_type": "discovery",
+      "checked_at": "2026-12-25T08:08:50.979038+00:00",
+      "first_seen_at": "2026-12-25T08:11:45.587214+00:00",
+      "last_changed_at": "2026-12-25T08:11:45.587214+00:00",
+      "change_type": "new"
+    },
+    {
       "id": "d4f955f38f226ce7cffb",
       "source": "SMC Official Recruitment",
       "title": "View More",
@@ -9267,30 +9291,6 @@
       "checked_at": "2026-12-20T15:46:56.743538+00:00",
       "first_seen_at": "2026-12-20T15:49:51.864393+00:00",
       "last_changed_at": "2026-12-20T15:49:51.864393+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "4926113e5050171e49f4",
-      "source": "SMC Jobs Google News Discovery 2",
-      "title": "SMC Faculty Recruitment 2026 – Apply Online for 23 Associate Professor, Assistant Professor Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQjRjbGl1VEkyMmpnaDcxSGxPSVBJQ05fZHp2bklIb2VTWGtQeDBEQUducE5zMjZRRktXdEgtd2p4ckhwZ0xtcmJ1STNzWXZuYmlsQVEzTEQtUHZ6LTRteFg5VE1SOUFqaUpFVlZMMTJjVk9nNVRGc0I2XzhpbTIweG5mZ3hHVWVqV01FWmc0T0dhWjNKVTFGR1h1cDZ1aFdkdXJjNXVvbUxlZw?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-20T10:28:05.492877+00:00",
-      "first_seen_at": "2026-12-20T10:29:36.348561+00:00",
-      "last_changed_at": "2026-12-20T10:29:36.348561+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "cae1f3ba812f41a5fb0f",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Faculty Recruitment 2026 – Apply Online for 23 Associate Professor, Assistant Professor Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQjRjbGl1VEkyMmpnaDcxSGxPSVBJQ05fZHp2bklIb2VTWGtQeDBEQUducE5zMjZRRktXdEgtd2p4ckhwZ0xtcmJ1STNzWXZuYmlsQVEzTEQtUHZ6LTRteFg5VE1SOUFqaUpFVlZMMTJjVk9nNVRGc0I2XzhpbTIweG5mZ3hHVWVqV01FWmc0T0dhWjNKVTFGR1h1cDZ1aFdkdXJjNXVvbUxlZw?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-20T10:26:41.886299+00:00",
-      "first_seen_at": "2026-12-20T10:29:36.348561+00:00",
-      "last_changed_at": "2026-12-20T10:29:36.348561+00:00",
       "change_type": "new"
     },
     {
@@ -9762,5 +9762,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-25T01:42:46.515537+00:00"
+  "updated_at": "2026-12-25T08:11:45.587214+00:00"
 }
