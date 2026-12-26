@@ -1,9 +1,9 @@
 {
   "sources_scanned": 28,
-  "links_found_this_scan": 809,
-  "new_items": 1,
+  "links_found_this_scan": 818,
+  "new_items": 12,
   "updated_items": 0,
-  "total_items": 809,
+  "total_items": 818,
   "errors": [
     {
       "source": "Ahmedabad Municipal Corporation",
@@ -81,11 +81,6 @@
       "error": "HTTP Error 500: Internal Server Error"
     },
     {
-      "source": "Jamnagar Municipal Corporation",
-      "url": "https://mcjamnagar.com/information/recruitment.aspx",
-      "error": "<urlopen error timed out>"
-    },
-    {
       "source": "KCG Gujarat Recruitment",
       "url": "https://kcg.gujarat.gov.in/recruitments",
       "error": "The read operation timed out"
@@ -107,13 +102,14 @@
     "Gujarat Biotechnology Research Centre",
     "Gujarat High Court Recruitment",
     "Gujarat Jobs Google News Discovery",
+    "Jamnagar Municipal Corporation",
     "Rajkot Municipal Corporation",
     "SMC Google News Discovery",
     "SMC Jobs Google News Discovery 2",
     "SMC Official Recruitment",
     "SMC Official Website"
   ],
-  "smc_items": 51,
+  "smc_items": 61,
   "mode": "live_snapshot",
-  "updated_at": "2026-12-26T07:09:56.456806+00:00"
+  "updated_at": "2026-12-26T14:08:25.791335+00:00"
 }
