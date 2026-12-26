@@ -1,8 +1,8 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 818,
-  "new_items": 0,
+  "total": 817,
+  "new_items": 1,
   "updated_items": 0,
   "items": [
     {
@@ -9090,6 +9090,18 @@
       "change_type": "unchanged"
     },
     {
+      "id": "36eb6bc2de05da7fc0e8",
+      "source": "SMC Google News Discovery",
+      "title": "Probe against 3 dismissed SMC staff for hiding qualification to secure job - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMUIyUUF0bjVaT0dtcU9zbFc3YS1iZlQtbzJTRE1zdkN2S0hMeEo1V3oxbjNYU0dyT2xhdnluVXpXMjVMOU9UWXFIajN4SGJVeGFpY3F1NGV0a3U0bGw4Q29zWkhELTF0RHQ5eENxZjVNREZaQ2t0NmZSUUZ6SGZjODl2UWp1RDJIUWZxYXFWeWtDc19raHlMZ3dGcWwySmpaYll6dV93VUtwakxWZ1FzZFlaOE5sTGtPcFdseW1iMzdlcGNwelQ1OUVFYVBlREHSAdYBQVVfeXFMTzZjVGtqdVFwZUhKbWNmcmpHS0FZX2N0OTYxdmZpQXlSMklkajJxS1dvZjgzSEkyYm80a19OZGtuY05mdmN2WGNyd3FjV1Y1LTVBeWNUOGdaNmVzbFM5OUwxU0dzQmRIRzZ6ZVM4SkRPbFVvTHplQjI4SHBtbXgyN0hDeTRQTjlBT0tBeTBMNW82bEd6QzFaSFkwWHpqVlAweDJidHJ6elZGeUVTNzBLQVZMM1o0Xzg1QXVTQlRjUjVISWp3SXdwd1hHRmt3NmpsbW53djBUUQ?oc=5",
+      "priority": "critical",
+      "source_type": "discovery",
+      "checked_at": "2026-12-26T22:28:07.466011+00:00",
+      "first_seen_at": "2026-12-26T22:31:02.870434+00:00",
+      "last_changed_at": "2026-12-26T22:31:02.870434+00:00",
+      "change_type": "new"
+    },
+    {
       "id": "d4f955f38f226ce7cffb",
       "source": "SMC Official Recruitment",
       "title": "View More",
@@ -9303,30 +9315,6 @@
       "checked_at": "2026-12-24T16:33:37.874495+00:00",
       "first_seen_at": "2026-12-24T16:36:32.679875+00:00",
       "last_changed_at": "2026-12-24T16:36:32.679875+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "645a9c2b34b6299ddf32",
-      "source": "SMC Jobs Google News Discovery 2",
-      "title": "SMC Admit Card 2026 Out - Download Staff Nurse and Deputy Town Planner Call Letter - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZm5rcm9QUk4tTzQxUmFDVVlINDR0dmpiR2xmT1BheHJGbWI3NFVPT2tDcXpieVdlUk5RLVdoZUN4Z00wUkN0VmthdXliUDNPV3JjSlRSaVhhOE5SalNWNk1jczZCZFlrejNOQkVIc0d5NEp6Yi1qOEVNNHJRbHRhOWdkRFQyWlpHZE9SbTljN05vSnFrVUZhaFYyOUp6WTZ2UGxJ?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-24T09:14:28.252758+00:00",
-      "first_seen_at": "2026-12-24T09:16:07.045739+00:00",
-      "last_changed_at": "2026-12-24T09:16:07.045739+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "e47f604f2da75e38e45c",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Admit Card 2026 Out - Download Staff Nurse and Deputy Town Planner Call Letter - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZm5rcm9QUk4tTzQxUmFDVVlINDR0dmpiR2xmT1BheHJGbWI3NFVPT2tDcXpieVdlUk5RLVdoZUN4Z00wUkN0VmthdXliUDNPV3JjSlRSaVhhOE5SalNWNk1jczZCZFlrejNOQkVIc0d5NEp6Yi1qOEVNNHJRbHRhOWdkRFQyWlpHZE9SbTljN05vSnFrVUZhaFYyOUp6WTZ2UGxJ?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-24T09:13:11.012469+00:00",
-      "first_seen_at": "2026-12-24T09:16:07.045739+00:00",
-      "last_changed_at": "2026-12-24T09:16:07.045739+00:00",
       "change_type": "new"
     },
     {
@@ -9822,5 +9810,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-26T18:48:54.614524+00:00"
+  "updated_at": "2026-12-26T22:31:02.870434+00:00"
 }
