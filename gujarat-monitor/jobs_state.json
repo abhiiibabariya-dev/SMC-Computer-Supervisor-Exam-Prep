@@ -1,6 +1,6 @@
 {
-  "total_items": 814,
-  "new_items": 1,
+  "total_items": 815,
+  "new_items": 2,
   "updated_items": 0,
   "errors": [
     {
@@ -96,5 +96,5 @@
   ],
   "empty_sources": [],
   "mode": "live_snapshot",
-  "last_run": "2026-12-25T20:57:18.743918+00:00"
+  "last_run": "2026-12-26T01:03:57.784897+00:00"
 }
