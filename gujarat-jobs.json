@@ -1,32 +1,20 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 815,
-  "new_items": 0,
+  "total": 814,
+  "new_items": 1,
   "updated_items": 0,
   "items": [
     {
-      "id": "46cbf7b3008d964a7346",
+      "id": "c90b5288e18ff5c12ce4",
       "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB Technical Assistant Recruitment 2026 – Apply Online for 25 Posts - FreeJobAlert.Com",
+      "title": "GSSSB Technical Assistant (Class-3) Recruitment 2026: 25 Posts, Apply Online - FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2l5dlFSUllsLXRaNmNkcEowa3VKV0xneW5LWk1Yb0ZEdXhKN255bl9JeXpZRDR1ajk2cHVGMTJINm41R1NBT3Y5Wk1FbnEzVUVFb25MTUZfd2dpZ2pFQjR3V0gtT2VLVEk2VllJUGZjQVZrMkZ0eHlqU1dNQ1FuQnNtbTNlRWs1SzYxRWQxYW1ualFINVVEUnFhaWs?oc=5",
       "priority": "high",
       "source_type": "discovery",
-      "checked_at": "2026-12-26T14:06:46.147323+00:00",
-      "first_seen_at": "2026-12-26T14:08:25.791335+00:00",
-      "last_changed_at": "2026-12-26T14:08:25.791335+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "25b2542e8b618b281e83",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB Staff Nurse (Ayurveda) Recruitment 2026 Notification Out - Apply Online for 90 Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcTRDOXBOMl8tMG03LVpKakRvcGFjUzVmR0ZLSEF6ZEw5MGV6VTlFa3gyYzhvQXB2Q0wzMTRiTkdTYWhFVTVtaHpVd0FLdG5WcUIzOGpKck94SldyNjZOOUpQRkdpNnZEQzFrel9wUjA5TnhMZF9MNGM5d1oxSnZiRERTTTZKckhVTV9mVEhHaFFZX0VlUExsbTFQTnc3WTBGXzdGaDN2X3pIM0FVeFdpYllQOXJmd3UydERCWWRYSmg?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-26T01:02:27.450805+00:00",
-      "first_seen_at": "2026-12-26T01:03:57.784897+00:00",
-      "last_changed_at": "2026-12-26T01:03:57.784897+00:00",
+      "checked_at": "2026-12-27T14:52:25.793420+00:00",
+      "first_seen_at": "2026-12-27T14:54:06.087802+00:00",
+      "last_changed_at": "2026-12-27T14:54:06.087802+00:00",
       "change_type": "new"
     },
     {
@@ -9786,5 +9774,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-27T07:52:52.631799+00:00"
+  "updated_at": "2026-12-27T14:54:06.087802+00:00"
 }
