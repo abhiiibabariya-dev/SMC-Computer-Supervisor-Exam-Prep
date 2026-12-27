@@ -1,19 +1,29 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "gk": [
-    "Sabarmati Ashram was established by Gandhi in 1917.",
-    "Gujarat’s Sardar Sarovar Dam is on the Narmada river."
+    "Gujarat has the longest coastline in India (~1,600 km).",
+    "Statue of Unity is the world’s tallest statue at 182 m, in Gujarat."
   ],
   "mcqs": [
     {
-      "q": "Sabarmati Ashram was set up in which year?",
+      "q": "Surat is known as the city of?",
       "o": [
-        "1915",
-        "1917",
-        "1920"
+        "Diamonds",
+        "Silk only",
+        "Steel"
+      ],
+      "a": 0,
+      "topic": "Gujarat GK"
+    },
+    {
+      "q": "Narmada river flows into which sea?",
+      "o": [
+        "Bay of Bengal",
+        "Arabian Sea",
+        "Red Sea"
       ],
       "a": 1,
-      "topic": "Modern History"
+      "topic": "Geography"
     },
     {
       "q": "Which is the tallest statue in the world?",
@@ -24,16 +34,6 @@
       ],
       "a": 1,
       "topic": "Gujarat GK"
-    },
-    {
-      "q": "Lothal is associated with which civilization?",
-      "o": [
-        "Harappan",
-        "Mauryan",
-        "Gupta"
-      ],
-      "a": 0,
-      "topic": "History"
     }
   ]
 }
