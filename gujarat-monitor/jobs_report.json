@@ -1,7 +1,7 @@
 {
   "sources_scanned": 28,
   "links_found_this_scan": 809,
-  "new_items": 0,
+  "new_items": 2,
   "updated_items": 0,
   "total_items": 809,
   "errors": [
@@ -61,11 +61,6 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "Gujarat Jobs Google News Discovery",
-      "url": "https://news.google.com/rss/search?q=Gujarat+government+recruitment+jobs+OJAS+GPSC+GSSSB&hl=en-IN&gl=IN&ceid=IN:en",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
       "source": "Gujarat Police",
       "url": "https://police.gujarat.gov.in",
       "error": "<urlopen error [Errno 101] Network is unreachable>"
@@ -96,16 +91,6 @@
       "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
-      "source": "SMC Google News Discovery",
-      "url": "https://news.google.com/rss/search?q=Surat+Municipal+Corporation+recruitment+OR+SMC+Surat+jobs&hl=en-IN&gl=IN&ceid=IN:en",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "SMC Jobs Google News Discovery 2",
-      "url": "https://news.google.com/rss/search?q=%22Surat+Municipal+Corporation%22+job+recruitment+vacancy&hl=en-IN&gl=IN&ceid=IN:en",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
       "source": "Vadodara Municipal Corporation",
       "url": "https://vmc.gov.in",
       "error": "<urlopen error timed out>"
@@ -116,12 +101,15 @@
     "Bhavnagar Municipal Corporation",
     "Gujarat Biotechnology Research Centre",
     "Gujarat High Court Recruitment",
+    "Gujarat Jobs Google News Discovery",
     "Jamnagar Municipal Corporation",
     "Rajkot Municipal Corporation",
+    "SMC Google News Discovery",
+    "SMC Jobs Google News Discovery 2",
     "SMC Official Recruitment",
     "SMC Official Website"
   ],
   "smc_items": 54,
   "mode": "live_snapshot",
-  "updated_at": "2026-12-28T02:48:08.651467+00:00"
+  "updated_at": "2026-12-28T10:29:41.916493+00:00"
 }
