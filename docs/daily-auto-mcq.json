@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "gk": [
-    "Gujarat has the longest coastline in India (~1,600 km).",
-    "Statue of Unity is the world’s tallest statue at 182 m, in Gujarat."
+    "Bhavsinhji Gohil founded Bhavnagar in 1723.",
+    "Gir National Park is the only natural habitat of Asiatic lions."
   ],
   "mcqs": [
     {
@@ -16,14 +16,14 @@
       "topic": "Gujarat GK"
     },
     {
-      "q": "Narmada river flows into which sea?",
+      "q": "Sabarmati Ashram was set up in which year?",
       "o": [
-        "Bay of Bengal",
-        "Arabian Sea",
-        "Red Sea"
+        "1915",
+        "1917",
+        "1920"
       ],
       "a": 1,
-      "topic": "Geography"
+      "topic": "Modern History"
     },
     {
       "q": "Which is the tallest statue in the world?",
