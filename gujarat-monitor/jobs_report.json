@@ -1,9 +1,9 @@
 {
   "sources_scanned": 28,
-  "links_found_this_scan": 809,
-  "new_items": 2,
+  "links_found_this_scan": 814,
+  "new_items": 9,
   "updated_items": 0,
-  "total_items": 809,
+  "total_items": 814,
   "errors": [
     {
       "source": "Ahmedabad Municipal Corporation",
@@ -33,7 +33,7 @@
     {
       "source": "Gandhinagar Municipal Corporation",
       "url": "https://gandhinagarmunicipal.com/recruitment/",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Gujarat Education Department",
@@ -109,7 +109,7 @@
     "SMC Official Recruitment",
     "SMC Official Website"
   ],
-  "smc_items": 54,
+  "smc_items": 58,
   "mode": "live_snapshot",
-  "updated_at": "2026-12-28T10:29:41.916493+00:00"
+  "updated_at": "2026-12-28T21:05:50.537123+00:00"
 }
