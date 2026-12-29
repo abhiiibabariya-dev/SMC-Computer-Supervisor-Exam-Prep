@@ -1,10 +1,34 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 814,
-  "new_items": 1,
+  "total": 813,
+  "new_items": 2,
   "updated_items": 0,
   "items": [
+    {
+      "id": "28e7cb646282b518a247",
+      "source": "Gujarat Jobs Google News Discovery",
+      "title": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts - Adda247",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EaGgzcmFFeldVRFlKaHE0emhVNzBMNXFRVjVOZ0Y5UHhlWDdxaGo1UVQ2emE1TFFnWHdRTXhGSEh1eDczdWhFblUwTXR4YlFHOHVRUVhlNlQ0WldHS3Y2OTZHT2ZzQzZIN1JjVzdldU04cDR2cmFfeGVrMUE?oc=5",
+      "priority": "high",
+      "source_type": "discovery",
+      "checked_at": "2026-12-29T11:33:40.484837+00:00",
+      "first_seen_at": "2026-12-29T11:35:08.428012+00:00",
+      "last_changed_at": "2026-12-29T11:35:08.428012+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "e2dcd3c427ae74121f6c",
+      "source": "Gujarat Jobs Google News Discovery",
+      "title": "GSSSB FSO Recruitment 2026 Notification Out – Apply Online for 84 Food Safety Officer Posts - FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeHlWaTdkZDJrWDZpdFpiODRZUlBWbnRGSzg2NlRyTlBXTXphdUYzcnBrTHNQR0ExOUlFMFNlUzlGTXUxSXdQQ3p1WWcyUG5uX1FLWkZNRDZhaTRoel8wUk1SaGVlcGw0TVpHZ0I5N3pfREFNTGFiVFNoRmg3bDBLUnY0YUdlZ1F3Ykt0T1hhZHg4UQ?oc=5",
+      "priority": "high",
+      "source_type": "discovery",
+      "checked_at": "2026-12-29T11:33:40.484837+00:00",
+      "first_seen_at": "2026-12-29T11:35:08.428012+00:00",
+      "last_changed_at": "2026-12-29T11:35:08.428012+00:00",
+      "change_type": "new"
+    },
     {
       "id": "df8ff5db31fd90571f42",
       "source": "Gujarat Jobs Google News Discovery",
@@ -18,18 +42,6 @@
       "change_type": "new"
     },
     {
-      "id": "e89005b439633b17d87a",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB Junior Geologist Recruitment 2026 Out, Last Date To Apply Online for 43 Posts - Adda247",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnNTMmZhMGpoRGd2T2dkN1laVzRzc3dNdDQ0bVFYZ05vc0tOMkZRVkNqako0cWEzZ21Da3JNTi1JaXFzWUlnY0NPQUZVSHhDaDdjajNlUmZXLUxCak5fY0lmVmw1NVp5NmI1WDNEZGxQcHpySHRwaHlIbFFwME1VaGpyb2drdHJx?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-28T21:04:13.287240+00:00",
-      "first_seen_at": "2026-12-28T21:05:50.537123+00:00",
-      "last_changed_at": "2026-12-28T21:05:50.537123+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "960fdc2668b2e0ad0ec7",
       "source": "Gujarat High Court Recruitment",
       "title": "List of Candidates who have been called for Document Verification etc. for preparation of SELECT LIST / WAIT LIST for Recruitment to the post of WIREMAN on the establishment of the High Court of Gujarat.[No.RC/B/1304/2026 (WM) - 129/202627]",
@@ -39,18 +51,6 @@
       "checked_at": "2026-12-28T10:26:41.989464+00:00",
       "first_seen_at": "2026-12-28T10:29:41.916493+00:00",
       "last_changed_at": "2026-12-28T10:29:41.916493+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "c90b5288e18ff5c12ce4",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB Technical Assistant (Class-3) Recruitment 2026: 25 Posts, Apply Online - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY2l5dlFSUllsLXRaNmNkcEowa3VKV0xneW5LWk1Yb0ZEdXhKN255bl9JeXpZRDR1ajk2cHVGMTJINm41R1NBT3Y5Wk1FbnEzVUVFb25MTUZfd2dpZ2pFQjR3V0gtT2VLVEk2VllJUGZjQVZrMkZ0eHlqU1dNQ1FuQnNtbTNlRWs1SzYxRWQxYW1ualFINVVEUnFhaWs?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-27T14:52:25.793420+00:00",
-      "first_seen_at": "2026-12-27T14:54:06.087802+00:00",
-      "last_changed_at": "2026-12-27T14:54:06.087802+00:00",
       "change_type": "new"
     },
     {
@@ -471,18 +471,6 @@
       "checked_at": "2026-11-01T13:31:45.445972+00:00",
       "first_seen_at": "2026-11-01T13:33:27.336253+00:00",
       "last_changed_at": "2026-11-01T13:33:27.336253+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "36a2855e3a2345191ce9",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB Junior Industry Inspector Recruitment 2026 - Apply Online for 60 Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTjZBRnJucUxZc0dMS3A1U254MXZrZUFUTUo1V0c1dzhZQ3kyQVZablNmbTFKUGI4YlNHb3NtbWQ0V2MxZElrVXVReVpmZENweHd1OVhkUnF5QTlPM0UzSlBVbWJOWENCVnBtLW9jWFQwZHotVW5QTDFHLVhIQTY0MGdibjVYUEpySnMwM0JwLThsdGNQNlRMYzViQTl5aHhMRnpLMDN3dW9DdmRKZVh3TUNDY3N1aGUwcWxFUQ?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-11-01T06:15:12.305519+00:00",
-      "first_seen_at": "2026-11-01T06:16:57.846889+00:00",
-      "last_changed_at": "2026-11-01T06:16:57.846889+00:00",
       "change_type": "new"
     },
     {
@@ -9774,5 +9762,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-29T03:38:01.329967+00:00"
+  "updated_at": "2026-12-29T11:35:08.428012+00:00"
 }
