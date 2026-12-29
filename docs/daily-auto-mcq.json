@@ -1,19 +1,29 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "gk": [
-    "Bhavsinhji Gohil founded Bhavnagar in 1723.",
-    "Gir National Park is the only natural habitat of Asiatic lions."
+    "Gir National Park is the only natural habitat of Asiatic lions.",
+    "Sabarmati Ashram was established by Gandhi in 1917."
   ],
   "mcqs": [
     {
-      "q": "Surat is known as the city of?",
+      "q": "Gir National Park is famous for?",
       "o": [
-        "Diamonds",
-        "Silk only",
-        "Steel"
+        "Tigers",
+        "Asiatic Lions",
+        "Elephants"
+      ],
+      "a": 1,
+      "topic": "Gujarat GK"
+    },
+    {
+      "q": "Lothal is associated with which civilization?",
+      "o": [
+        "Harappan",
+        "Mauryan",
+        "Gupta"
       ],
       "a": 0,
-      "topic": "Gujarat GK"
+      "topic": "History"
     },
     {
       "q": "Sabarmati Ashram was set up in which year?",
@@ -24,16 +34,6 @@
       ],
       "a": 1,
       "topic": "Modern History"
-    },
-    {
-      "q": "Which is the tallest statue in the world?",
-      "o": [
-        "Spring Temple Buddha",
-        "Statue of Unity",
-        "Laykyun Sekkya"
-      ],
-      "a": 1,
-      "topic": "Gujarat GK"
     }
   ]
 }
