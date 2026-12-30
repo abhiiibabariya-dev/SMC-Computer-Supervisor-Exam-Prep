@@ -1,7 +1,7 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 816,
+  "total": 815,
   "new_items": 1,
   "updated_items": 0,
   "items": [
@@ -9066,6 +9066,18 @@
       "change_type": "unchanged"
     },
     {
+      "id": "568101538bb96ab3b424",
+      "source": "SMC Google News Discovery",
+      "title": "SMC Exam Date 2027 Out - Download Environment Engineer and Assistant Town Planner Exam Schedule - FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV2NWb0N4eGU3NFFlSElSX2IteThiTFNZQUJ2bWxWc2RmbFlQSjJ5dmdleXQxek9mamR3OHc3ZEJ1Q3VYT3hqOXA2UTVmSnhlaEVfSkRBQ1h1U0FQbzlpaDYza21fbk41bXo1UFlRVjZGRU9XSTcyTWIzTXRoakRRNU81d0gyZ3ZyeXNUSkxwclJmZlFhWkRGTlZ1SnJqY1RDenJ3T3NxRjB0dlhR?oc=5",
+      "priority": "critical",
+      "source_type": "discovery",
+      "checked_at": "2026-12-30T06:49:26.437517+00:00",
+      "first_seen_at": "2026-12-30T06:52:35.939493+00:00",
+      "last_changed_at": "2026-12-30T06:52:35.939493+00:00",
+      "change_type": "new"
+    },
+    {
       "id": "36eb6bc2de05da7fc0e8",
       "source": "SMC Google News Discovery",
       "title": "Probe against 3 dismissed SMC staff for hiding qualification to secure job - The Indian Express",
@@ -9279,30 +9291,6 @@
       "checked_at": "2026-12-25T08:10:07.685741+00:00",
       "first_seen_at": "2026-12-25T08:11:45.587214+00:00",
       "last_changed_at": "2026-12-25T08:11:45.587214+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "bdf34296e275ca241cc8",
-      "source": "SMC Jobs Google News Discovery 2",
-      "title": "SMC Senior Residents Recruitment 2026 - Walkin for 30 Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOenJYcW9FVERhV2szRGUyUUJObEdGMmRDdzdJd1FuLXczY3RCN281bDVLMEt4ZmtLMkxmdGthWm5ERXRwNlRGNVRPaGd0Qzd5aGdJOUh3X1NIM3RiXzY5WWxnNzBTaU5uMHRPNjRnV2ROeHJwQWlUWVVXM3JrWmFiMDFKRXZIV3BvTzVMRW5fcXZRVFpheWJxbHNfMERCZE81QlVJRmx3?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-24T16:35:04.232650+00:00",
-      "first_seen_at": "2026-12-24T16:36:32.679875+00:00",
-      "last_changed_at": "2026-12-24T16:36:32.679875+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "a7e297f7a15e0c93f15e",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Senior Residents Recruitment 2026 - Walkin for 30 Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOenJYcW9FVERhV2szRGUyUUJObEdGMmRDdzdJd1FuLXczY3RCN281bDVLMEt4ZmtLMkxmdGthWm5ERXRwNlRGNVRPaGd0Qzd5aGdJOUh3X1NIM3RiXzY5WWxnNzBTaU5uMHRPNjRnV2ROeHJwQWlUWVVXM3JrWmFiMDFKRXZIV3BvTzVMRW5fcXZRVFpheWJxbHNfMERCZE81QlVJRmx3?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-24T16:33:37.874495+00:00",
-      "first_seen_at": "2026-12-24T16:36:32.679875+00:00",
-      "last_changed_at": "2026-12-24T16:36:32.679875+00:00",
       "change_type": "new"
     },
     {
@@ -9798,5 +9786,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-30T00:23:14.985742+00:00"
+  "updated_at": "2026-12-30T06:52:35.939493+00:00"
 }
