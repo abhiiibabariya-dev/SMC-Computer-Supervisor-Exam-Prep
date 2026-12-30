@@ -1,6 +1,6 @@
 {
-  "total_items": 815,
-  "new_items": 2,
+  "total_items": 816,
+  "new_items": 1,
   "updated_items": 0,
   "errors": [
     {
@@ -66,7 +66,7 @@
     {
       "source": "Gujarat Primary Education Recruitment",
       "url": "https://rte.orpgujarat.com",
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Gujarat Social Justice & Empowerment",
@@ -96,5 +96,5 @@
   ],
   "empty_sources": [],
   "mode": "live_snapshot",
-  "last_run": "2026-12-29T19:04:07.457406+00:00"
+  "last_run": "2026-12-30T00:23:14.985742+00:00"
 }

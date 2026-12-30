@@ -1,9 +1,9 @@
 {
   "sources_scanned": 28,
-  "links_found_this_scan": 815,
-  "new_items": 2,
+  "links_found_this_scan": 816,
+  "new_items": 1,
   "updated_items": 0,
-  "total_items": 815,
+  "total_items": 816,
   "errors": [
     {
       "source": "Ahmedabad Municipal Corporation",
@@ -68,7 +68,7 @@
     {
       "source": "Gujarat Primary Education Recruitment",
       "url": "https://rte.orpgujarat.com",
-      "error": "<urlopen error timed out>"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Gujarat Social Justice & Empowerment",
@@ -109,7 +109,7 @@
     "SMC Official Recruitment",
     "SMC Official Website"
   ],
-  "smc_items": 60,
+  "smc_items": 61,
   "mode": "live_snapshot",
-  "updated_at": "2026-12-29T19:04:07.457406+00:00"
+  "updated_at": "2026-12-30T00:23:14.985742+00:00"
 }
