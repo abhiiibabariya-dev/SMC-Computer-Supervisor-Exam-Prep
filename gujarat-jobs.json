@@ -1,8 +1,8 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 815,
-  "new_items": 1,
+  "total": 814,
+  "new_items": 0,
   "updated_items": 0,
   "items": [
     {
@@ -9210,18 +9210,6 @@
       "change_type": "new"
     },
     {
-      "id": "2c207dcbc7dc6f3007d9",
-      "source": "SMC Jobs Google News Discovery 2",
-      "title": "SMC Recruitment 2026: Walk-in for 8 Vacancies - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQM2hqUDQ2Q1czRVQ1WFpmRnBqQ0N3bV92ZkFOdk1xNk00Q2trcUpROVhVdjBnU2FFVnlxenBNUExIa19nV1hrMnJUWTNIamhJZ20yQVBsckstR0ZEQVNLdGx6RUJ5ajdxeEZfeVVZeUlvWUQycHJYSS1fd1FxNDZfZkxWcEh4RThETjdzcFE5Q0lHWUROVWJV?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-26T14:06:46.551234+00:00",
-      "first_seen_at": "2026-12-26T14:08:25.791335+00:00",
-      "last_changed_at": "2026-12-26T14:08:25.791335+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "55d43b08c40ab5abbfd3",
       "source": "SMC Google News Discovery",
       "title": "Surat Municipal Corporation Senior Residents Recruitment 2026 – Walk in for 29 Posts - FreeJobAlert.Com",
@@ -9786,5 +9774,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-30T06:52:35.939493+00:00"
+  "updated_at": "2026-12-30T14:47:11.467502+00:00"
 }
