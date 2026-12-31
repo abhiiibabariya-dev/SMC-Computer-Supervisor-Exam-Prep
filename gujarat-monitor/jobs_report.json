@@ -1,9 +1,9 @@
 {
   "sources_scanned": 28,
-  "links_found_this_scan": 815,
+  "links_found_this_scan": 813,
   "new_items": 1,
   "updated_items": 0,
-  "total_items": 815,
+  "total_items": 813,
   "errors": [
     {
       "source": "Ahmedabad Municipal Corporation",
@@ -83,7 +83,7 @@
     {
       "source": "KCG Gujarat Recruitment",
       "url": "https://kcg.gujarat.gov.in/recruitments",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "The read operation timed out"
     },
     {
       "source": "OJAS Gujarat",
@@ -109,7 +109,7 @@
     "SMC Official Recruitment",
     "SMC Official Website"
   ],
-  "smc_items": 60,
+  "smc_items": 57,
   "mode": "live_snapshot",
-  "updated_at": "2026-12-30T20:58:29.685341+00:00"
+  "updated_at": "2026-12-31T01:38:41.268368+00:00"
 }
