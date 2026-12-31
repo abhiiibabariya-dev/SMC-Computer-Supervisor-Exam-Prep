@@ -1,30 +1,10 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "gk": [
-    "Gir National Park is the only natural habitat of Asiatic lions.",
-    "Surat is called the Diamond City of India."
+    "Surat is called the Diamond City of India.",
+    "Sabarmati Ashram was established by Gandhi in 1917."
   ],
   "mcqs": [
-    {
-      "q": "Surat is known as the city of?",
-      "o": [
-        "Diamonds",
-        "Silk only",
-        "Steel"
-      ],
-      "a": 0,
-      "topic": "Gujarat GK"
-    },
-    {
-      "q": "Gir National Park is famous for?",
-      "o": [
-        "Tigers",
-        "Asiatic Lions",
-        "Elephants"
-      ],
-      "a": 1,
-      "topic": "Gujarat GK"
-    },
     {
       "q": "Sabarmati Ashram was set up in which year?",
       "o": [
@@ -34,6 +14,26 @@
       ],
       "a": 1,
       "topic": "Modern History"
+    },
+    {
+      "q": "Which is the tallest statue in the world?",
+      "o": [
+        "Spring Temple Buddha",
+        "Statue of Unity",
+        "Laykyun Sekkya"
+      ],
+      "a": 1,
+      "topic": "Gujarat GK"
+    },
+    {
+      "q": "Lothal is associated with which civilization?",
+      "o": [
+        "Harappan",
+        "Mauryan",
+        "Gupta"
+      ],
+      "a": 0,
+      "topic": "History"
     }
   ]
 }
