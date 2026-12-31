@@ -1,7 +1,7 @@
 {
   "sources_scanned": 28,
   "links_found_this_scan": 812,
-  "new_items": 0,
+  "new_items": 2,
   "updated_items": 0,
   "total_items": 812,
   "errors": [
@@ -111,5 +111,5 @@
   ],
   "smc_items": 57,
   "mode": "live_snapshot",
-  "updated_at": "2026-12-31T16:43:42.191368+00:00"
+  "updated_at": "2026-12-31T22:19:35.018445+00:00"
 }
