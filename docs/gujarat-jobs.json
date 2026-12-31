@@ -1,7 +1,7 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 813,
+  "total": 812,
   "new_items": 0,
   "updated_items": 0,
   "items": [
@@ -15,18 +15,6 @@
       "checked_at": "2026-12-31T01:37:01.669493+00:00",
       "first_seen_at": "2026-12-31T01:38:41.268368+00:00",
       "last_changed_at": "2026-12-31T01:38:41.268368+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "28e7cb646282b518a247",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB MPHW Recruitment 2026 Out, Apply Online for 100 Multi-Purpose Health Worker Posts - Adda247",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EaGgzcmFFeldVRFlKaHE0emhVNzBMNXFRVjVOZ0Y5UHhlWDdxaGo1UVQ2emE1TFFnWHdRTXhGSEh1eDczdWhFblUwTXR4YlFHOHVRUVhlNlQ0WldHS3Y2OTZHT2ZzQzZIN1JjVzdldU04cDR2cmFfeGVrMUE?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-29T11:33:40.484837+00:00",
-      "first_seen_at": "2026-12-29T11:35:08.428012+00:00",
-      "last_changed_at": "2026-12-29T11:35:08.428012+00:00",
       "change_type": "new"
     },
     {
@@ -9762,5 +9750,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2026-12-31T08:35:10.137840+00:00"
+  "updated_at": "2026-12-31T16:43:42.191368+00:00"
 }

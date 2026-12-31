@@ -7,7 +7,7 @@
     "https://www.suratmunicipal.gov.in/Information/SelectionWaitingList"
   ],
   "events": [],
-  "answer_key_available": true,
+  "answer_key_available": false,
   "result_available": false,
   "selection_waiting_list_available": false,
   "application_status": "unknown",
@@ -27,5 +27,5 @@
     "sources_ok": 3,
     "sources_failed": 2
   },
-  "updated_at": "2026-12-29T19:04:09.593963+00:00"
+  "updated_at": "2026-12-31T16:43:43.899083+00:00"
 }
