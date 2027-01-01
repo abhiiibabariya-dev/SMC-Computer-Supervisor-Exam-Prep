@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "gk": [
-    "Surat is called the Diamond City of India.",
-    "Sabarmati Ashram was established by Gandhi in 1917."
+    "Gir National Park is the only natural habitat of Asiatic lions.",
+    "Gujarat’s Sardar Sarovar Dam is on the Narmada river."
   ],
   "mcqs": [
     {
-      "q": "Sabarmati Ashram was set up in which year?",
+      "q": "Lothal is associated with which civilization?",
       "o": [
-        "1915",
-        "1917",
-        "1920"
+        "Harappan",
+        "Mauryan",
+        "Gupta"
       ],
-      "a": 1,
-      "topic": "Modern History"
+      "a": 0,
+      "topic": "History"
     },
     {
       "q": "Which is the tallest statue in the world?",
@@ -26,14 +26,14 @@
       "topic": "Gujarat GK"
     },
     {
-      "q": "Lothal is associated with which civilization?",
+      "q": "Gir National Park is famous for?",
       "o": [
-        "Harappan",
-        "Mauryan",
-        "Gupta"
+        "Tigers",
+        "Asiatic Lions",
+        "Elephants"
       ],
-      "a": 0,
-      "topic": "History"
+      "a": 1,
+      "topic": "Gujarat GK"
     }
   ]
 }
