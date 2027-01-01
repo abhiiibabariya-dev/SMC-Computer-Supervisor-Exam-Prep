@@ -1,10 +1,214 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 812,
-  "new_items": 0,
+  "total": 829,
+  "new_items": 17,
   "updated_items": 0,
   "items": [
+    {
+      "id": "772c4b8dc162ace4dc72",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "ફોર્મ ભરતી વખતે અપલોડ કરવાના ડોક્યુમેન્ટ",
+      "url": "https://rte.orpgujarat.com/Content/Docs/UserManual/required-douments.pdf",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "f3fa8bbacfec7ee0740b",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "ઓનલાઈન અરજી",
+      "url": "https://rte.orpgujarat.com/ApplicationForm",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "e18b42f1a85d4d8edba3",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "અરજીની સ્થિતિ",
+      "url": "https://rte.orpgujarat.com/ApplicationFormStatus",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "40984ef97e90f4d56084",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "ST અરજીની સ્થિતિ",
+      "url": "https://rte.orpgujarat.com/ApplicationFormStatus",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "d37a1c7a324770da0159",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "RTE-4",
+      "url": "https://rte4.orpgujarat.com/ApplicationFormStatus/AdmitCard",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "89c34ac979a56fe46ac6",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "RTE-3",
+      "url": "https://rte3.orpgujarat.com/ApplicationFormStatus/AdmitCard",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "275ce05bafd923178318",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "RTE-2",
+      "url": "https://rte2.orpgujarat.com/ApplicationFormStatus/AdmitCard",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "f79613f13c195bb98169",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "RTE-1",
+      "url": "https://rte1.orpgujarat.com/ApplicationFormStatus/AdmitCard",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "cd00f83812c2e9ddb851",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "RD ફોર્મ ભરતી વખતે અપલોડ કરવાના ડોક્યુમેન્ટ",
+      "url": "https://rte.orpgujarat.com/Content/Docs/UserManual/required-douments.pdf",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "d684482f41eaec4bfd63",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "Print Application",
+      "url": "https://rte.orpgujarat.com/ApplicationFormStatus/Print",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "3709cf5986dee6ee0308",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "PR પ્રિન્ટ અરજી",
+      "url": "https://rte.orpgujarat.com/ApplicationFormStatus/Print",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "f9055fc11349c57bb67a",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "PA ADMIT CARD (પ્રવેશ પત્ર)",
+      "url": "https://rte.orpgujarat.com/ApplicationFormStatus/AdmitCard",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "aa06c221c71f349a6034",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "https://rte.orpgujarat.com/Content/Docs/RTE ADVERTISEMENT 2026-2.pdf_27_03_2026_08_05.pdf",
+      "url": "https://rte.orpgujarat.com/Content/Docs/RTE ADVERTISEMENT 2026-2.pdf_27_03_2026_08_05.pdf",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "f2474edcdb136bddbbeb",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "Gujarat Primary Education Recruitment official recruitment/update page",
+      "url": "https://rte.orpgujarat.com",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "1d99126bc208fe9074d4",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "Application Status",
+      "url": "https://rte.orpgujarat.com/ApplicationFormStatus",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "15addfcdd563bb345284",
+      "source": "Gujarat Primary Education Recruitment",
+      "title": "Application Forms",
+      "url": "https://rte.orpgujarat.com/ApplicationForm",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:19:12.141771+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
+    {
+      "id": "787ab4784ce4cd0fc430",
+      "source": "Gujarat Health Department",
+      "title": "હેડનર્સ વર્ગ-૩ તથા આસી. નર્સીંગ સુપ્રિન્‍ટેન્‍ડેન્‍ટ વર્ગ-૩ ની તા.૦૧/૦૧/૨૦૨૭ ની પરિસ્થિતિ દર્શાવતી કામચલાઉ પ્રવરતા યાદી પ્રસિધ્ધ કરવા બાબત",
+      "url": "https://gujhealth.gujarat.gov.in/Portal/News/1879_1_A-N-S-01-01-2027-Situation%e2%80%93Provisional-Validity.pdf",
+      "priority": "high",
+      "source_type": "government",
+      "checked_at": "2027-01-01T10:18:20.092021+00:00",
+      "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
+      "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
+      "change_type": "new"
+    },
     {
       "id": "36a2855e3a2345191ce9",
       "source": "Gujarat Jobs Google News Discovery",
@@ -9750,5 +9954,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2027-01-01T02:49:25.939636+00:00"
+  "updated_at": "2027-01-01T10:21:05.155170+00:00"
 }
