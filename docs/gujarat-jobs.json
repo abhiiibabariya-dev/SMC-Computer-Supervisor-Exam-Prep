@@ -1,8 +1,8 @@
 {
   "region": "Gujarat",
   "focus": "Gujarat Government Jobs and SMC Recruitment",
-  "total": 829,
-  "new_items": 17,
+  "total": 797,
+  "new_items": 0,
   "updated_items": 0,
   "items": [
     {
@@ -207,42 +207,6 @@
       "checked_at": "2027-01-01T10:18:20.092021+00:00",
       "first_seen_at": "2027-01-01T10:21:05.155170+00:00",
       "last_changed_at": "2027-01-01T10:21:05.155170+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "36a2855e3a2345191ce9",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB Junior Industry Inspector Recruitment 2026 - Apply Online for 60 Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTjZBRnJucUxZc0dMS3A1U254MXZrZUFUTUo1V0c1dzhZQ3kyQVZablNmbTFKUGI4YlNHb3NtbWQ0V2MxZElrVXVReVpmZENweHd1OVhkUnF5QTlPM0UzSlBVbWJOWENCVnBtLW9jWFQwZHotVW5QTDFHLVhIQTY0MGdibjVYUEpySnMwM0JwLThsdGNQNlRMYzViQTl5aHhMRnpLMDN3dW9DdmRKZVh3TUNDY3N1aGUwcWxFUQ?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-31T01:37:01.669493+00:00",
-      "first_seen_at": "2026-12-31T01:38:41.268368+00:00",
-      "last_changed_at": "2026-12-31T01:38:41.268368+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "e2dcd3c427ae74121f6c",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB FSO Recruitment 2026 Notification Out – Apply Online for 84 Food Safety Officer Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeHlWaTdkZDJrWDZpdFpiODRZUlBWbnRGSzg2NlRyTlBXTXphdUYzcnBrTHNQR0ExOUlFMFNlUzlGTXUxSXdQQ3p1WWcyUG5uX1FLWkZNRDZhaTRoel8wUk1SaGVlcGw0TVpHZ0I5N3pfREFNTGFiVFNoRmg3bDBLUnY0YUdlZ1F3Ykt0T1hhZHg4UQ?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-29T11:33:40.484837+00:00",
-      "first_seen_at": "2026-12-29T11:35:08.428012+00:00",
-      "last_changed_at": "2026-12-29T11:35:08.428012+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "df8ff5db31fd90571f42",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB Assistant Technical, Class III Recruitment 2026 – Apply Online for 14 Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV3g2YXA3clpYRURyVlByMDE1NUxJdDdqR2VubFFUSHYzeWw1cXJaNnFyX0JncUNpdnhJX1RDVUpGX2w5bzVJU2Zidk5HNjhiSkJJQmU4M3ZJZndJZlU0aTgyd3NVc1lfeXRFeElLZzdiSFhRdzRPcGp1TFMtVFNDU2VuaWkzd2ViNnNCTTRENEdKT0V3V0dTUXRzMU1pV0E?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-29T03:36:16.589352+00:00",
-      "first_seen_at": "2026-12-29T03:38:01.329967+00:00",
-      "last_changed_at": "2026-12-29T03:38:01.329967+00:00",
       "change_type": "new"
     },
     {
@@ -606,18 +570,6 @@
       "change_type": "new"
     },
     {
-      "id": "75511a182295c3893827",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB CCE 2.0 Exam Date 2026 Out, Exam Starts on 16 Dec for 1237 Various Posts - Career Power",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SRGxZUWxyNlRsNkc3VU5vT3NfNnRNalVJQ2NxWl9mU1pXVGdnNzhMVzRIMUozazRhN1IyTDZhc0xUWS1JOVpnQnJLNi1zcEpKSHNEMklnQ3dWT0lSMUtwZE40aFg?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-12-15T08:01:35.833150+00:00",
-      "first_seen_at": "2026-12-15T08:03:14.305692+00:00",
-      "last_changed_at": "2026-12-15T08:03:14.305692+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "f369eaa446a29f8dac19",
       "source": "Gujarat High Court Recruitment",
       "title": "IMPORTANT NOTICE: [Exam Date] Practical (Skill) Test for Direct Recruitment process to the post of WIREMAN on the establishment of the High Court of Gujarat. [No.RC/B/1304/2026 (WM) - 129/202627]",
@@ -642,18 +594,6 @@
       "change_type": "new"
     },
     {
-      "id": "45e4052fd5be0acf3741",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB Physiotherapist Recruitment 2026 - Apply Online for 138 Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUVNkb0hFVGEtN2xwSVJiUlUyNkpXN28zaEVwNDdnenotMGJnT0xHNmM4YTllTVEtRDdJZndwb25oU3QtU3kwZ0dsd0JxYy01bjlVeE1hVzAwY0R4T3Z4ck5fdjl4Zm05aE9LNjFKMmI4TUZEcndyMU43MENja1J3Uy1rWUpKRnZmaU5JdmdKU1lyN3lHcEN3NlI3d0I0UWY0d1loSEQ5ZjN0TEFCbjkxdQ?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-11-26T20:04:53.945315+00:00",
-      "first_seen_at": "2026-11-26T20:06:23.610212+00:00",
-      "last_changed_at": "2026-11-26T20:06:23.610212+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "3e8382a79e33f83ce6b8",
       "source": "Gujarat High Court Recruitment",
       "title": "Provisional List of Candidates for appearing in the Main Written Examination (Objective Type-MCQs) to be conducted on 29/11/2026 (Sunday) for Direct Recruitment process to the Posts of Librarian on the establishments of District Judiciary and Librarian cum Research Assistant on the establishment of ",
@@ -663,18 +603,6 @@
       "checked_at": "2026-11-03T16:03:07.310803+00:00",
       "first_seen_at": "2026-11-03T16:05:52.982539+00:00",
       "last_changed_at": "2026-11-03T16:05:52.982539+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "b612cca3cd5e835be258",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB Female Health Worker Recruitment 2026 Notification Out - Apply Online for 155 Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRURCTGoxRVd6QVhDeFRhWGlLMVRhU0NRVDJFYTJ6VFNxTmxBYno0ZkF0Qmg5N1ltUlEyUlI2eHVXQ1JnYkhEQmh4Z29fVEdkaS1KbW9HYUlweV9uYWtndUpiUTZXbUhGeFE4T09ZRk91MFVqci1vTjhUV1FGSVFTY1N6QjNMTlVSa20xeFduNURjLTJ0dzBnQzJLT2JodnNjcWNPV1dHWmsxdG9LbmM3THVJVjVQajA?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-11-01T13:31:45.445972+00:00",
-      "first_seen_at": "2026-11-01T13:33:27.336253+00:00",
-      "last_changed_at": "2026-11-01T13:33:27.336253+00:00",
       "change_type": "new"
     },
     {
@@ -939,18 +867,6 @@
       "checked_at": "2026-10-06T20:09:03.970445+00:00",
       "first_seen_at": "2026-10-06T20:10:41.955251+00:00",
       "last_changed_at": "2026-10-06T20:10:41.955251+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "4dcd8ebd494ef48a79ac",
-      "source": "Gujarat Jobs Google News Discovery",
-      "title": "GSSSB CCE Recruitment 2026 For 5370 Group A & B Posts, Apply Online Till 20 Feb - Adda247",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcXVnVFBOZTZPUVl1WTBNb0dVeURJN1NOalZfVUJOMjI2SWJCMkhmWVVQRjBBT1pJclFISGdOYmx4bl9xc0lXZ2Zyam1lWjlyMDRQUUFYN2pYVUJnMkxESm5zN01nQk9FWFBYdXZvSkp0bXRHSVp3cXFFSkFNZk1YQ1J0cw?oc=5",
-      "priority": "high",
-      "source_type": "discovery",
-      "checked_at": "2026-10-05T05:27:39.136587+00:00",
-      "first_seen_at": "2026-10-05T05:29:09.728243+00:00",
-      "last_changed_at": "2026-10-05T05:29:09.728243+00:00",
       "change_type": "new"
     },
     {
@@ -9282,18 +9198,6 @@
       "change_type": "new"
     },
     {
-      "id": "f23bf0866018c62f5bbd",
-      "source": "SMC Google News Discovery",
-      "title": "Surat Municipal Corporation GIS Technician Recruitment 2026 – Walk in - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVy1TS1Q1V0RELUlBX3JGdEoyZ0I4bDBDSDlaWlV0cko2ZTMxSzZiSVRWUW1WeTQteTBvMUE5Z1BPLTNfODZxVE5sRlpuVkxaS1B1aHZnSFg2S29kMy01RVhUOEZ1SHllOWtoUHdhX2tLQV91dDJyU1NJR3RZSE1URWRhTTZqcjlqRG1meXhLRFBYN21xclpYX29haXJicWVha2U5dzhsR21LY1VycDdSUnhOMFFlQWNoYnh3SnF5MUpKTGlS?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-31T22:16:39.460650+00:00",
-      "first_seen_at": "2026-12-31T22:19:35.018445+00:00",
-      "last_changed_at": "2026-12-31T22:19:35.018445+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "36eb6bc2de05da7fc0e8",
       "source": "SMC Google News Discovery",
       "title": "Probe against 3 dismissed SMC staff for hiding qualification to secure job - The Indian Express",
@@ -9313,18 +9217,6 @@
       "priority": "critical",
       "source_type": "discovery",
       "checked_at": "2026-12-29T19:02:38.043168+00:00",
-      "first_seen_at": "2026-12-29T19:04:07.457406+00:00",
-      "last_changed_at": "2026-12-29T19:04:07.457406+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "e47f604f2da75e38e45c",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Admit Card 2026 Out - Download Staff Nurse and Deputy Town Planner Call Letter - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZm5rcm9QUk4tTzQxUmFDVVlINDR0dmpiR2xmT1BheHJGbWI3NFVPT2tDcXpieVdlUk5RLVdoZUN4Z00wUkN0VmthdXliUDNPV3JjSlRSaVhhOE5SalNWNk1jczZCZFlrejNOQkVIc0d5NEp6Yi1qOEVNNHJRbHRhOWdkRFQyWlpHZE9SbTljN05vSnFrVUZhaFYyOUp6WTZ2UGxJ?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-29T19:01:10.875416+00:00",
       "first_seen_at": "2026-12-29T19:04:07.457406+00:00",
       "last_changed_at": "2026-12-29T19:04:07.457406+00:00",
       "change_type": "new"
@@ -9378,18 +9270,6 @@
       "change_type": "new"
     },
     {
-      "id": "da7e897733ee049a07fa",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Jobs 2026: 2,295 Vacancies for Candidates Ranging from 6th Grade Pass to Post-Graduates; Recruitment for Posts Including Staff Nurse and Clerk.. - Dailyhunt",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNeWV2STJ5OUp0QjU4QTZLRGt1cmliVnAzWXplbHlMOTVERmJqLWFoYmdBMmdaN1Zlel9kSXR1NEZCUWFhX0lEUjZmMVJKYnhZdUNCZ2NaV0xRUTNUTWZpNkNWWktDYW95OHEzV0paUGxCLVBBNEh6My1aa1U4Z0hESjR5di00VGN6b1daai1XSktVRG1VMFNuWnF3TngzMUFvVERJMXViZzV1dTkyMFRkQWpub2lVX2J0di14MmsxYWZWYTdXUVhmcDlSSzdnVDdlQVotUjhSWHBhSldCdlpENGZGbEh4c3V1OWJBQ2g4OC11ZVAwMGxrUk8zb1lzMWlDeGN3d3ZxWFJxazA1Wkh4eVNRYTlDRHFkMklNZFVIT3hSR0hLSEd4UzR2VGItYnZSUVhCa09oOGNpWUFGVVhrM0dRUk9PSzR1eWhQSV82Q0c3MUd4azVwYkJqanI?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-28T21:02:56.361872+00:00",
-      "first_seen_at": "2026-12-28T21:05:50.537123+00:00",
-      "last_changed_at": "2026-12-28T21:05:50.537123+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "4fad085206b137cff13b",
       "source": "SMC Jobs Google News Discovery 2",
       "title": "Surat Municipal Corporation Senior Residents Recruitment 2026 – Walk in for 29 Posts - FreeJobAlert.Com",
@@ -9402,18 +9282,6 @@
       "change_type": "new"
     },
     {
-      "id": "55d43b08c40ab5abbfd3",
-      "source": "SMC Google News Discovery",
-      "title": "Surat Municipal Corporation Senior Residents Recruitment 2026 – Walk in for 29 Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTlZuaDNVdlNnSWUtRmtLaEg5OTNCbWhaeUpLNHFZSTBKMjM3RU8zUnp0Mi1DeGttaUUwZEJWOTM0X25PWWdqNzZmeEF6QXNBTS1jNEd1RFF1cHlYc3BveUdfMHNaeDF2c25pa2ZhYjJQU0hQLVNKMDhvcHJ3UGdzb3hkRW1XdHhrdVFITWtBQlFrMVd1azdOeHVXVGNNcFBtVEpWTDNoOTFCMHBhWXZyN0FtT3pWX1dRRkZ2ZGNqWFM3UlRyRXdR?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-26T14:05:27.931296+00:00",
-      "first_seen_at": "2026-12-26T14:08:25.791335+00:00",
-      "last_changed_at": "2026-12-26T14:08:25.791335+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "90d6cc66b5e1e9f154f5",
       "source": "SMC Jobs Google News Discovery 2",
       "title": "SMC Staff Nurse Recruitment 2026, Application Form (Started), 150 Vacancies, Apply Online - PW",
@@ -9421,30 +9289,6 @@
       "priority": "critical",
       "source_type": "discovery",
       "checked_at": "2026-12-25T15:47:04.985594+00:00",
-      "first_seen_at": "2026-12-25T15:48:42.920719+00:00",
-      "last_changed_at": "2026-12-25T15:48:42.920719+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "abb378cc30eacfbd8d57",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Staff Nurse Recruitment 2026, Application Form (Started), 150 Vacancies, Apply Online - PW",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QQ0RQRU1LUUJvRDNGMjVZS3Mxa2dGdHJNdXBDSXpjTGhyTFQ5blF4TlRaVUl3NVNhaS1yUmxqRndxQnd0bFNidGtEalFFUVFzWXRib3Ficlp6TEhHNnpQUEYtVmRFQXJaWUo5MW01Y25sZ3dt?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-25T15:45:48.105854+00:00",
-      "first_seen_at": "2026-12-25T15:48:42.920719+00:00",
-      "last_changed_at": "2026-12-25T15:48:42.920719+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "e0b03b21461adfcd5ea5",
-      "source": "SMC Google News Discovery",
-      "title": "SMC recruitment 2026: Application starts for over 1900 posts, details here - India Today",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdmZmMVYyWWlabmFQOTYwUzlBWFlqWjZRVFJOVW92T3V1OHllbnctZVNyUXJMRUFQZW1VaVFOSkRWX0xOVXlRVUlPYzlud0N5ZWhwZHJQSHBXQnhjeTNqbDNReWV2d1FpQ0k5bHk5VVVncU85bGliOU83bUVPeDhybFpYVkRXRFBsem1HUVgzb0NneFExRmx1TDMySXRJVWJOZGZVOHVfVXItcC05ZE53cGxpVjM1V2w4ZFF2SWVVbkFfUQ?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-25T15:45:48.105854+00:00",
       "first_seen_at": "2026-12-25T15:48:42.920719+00:00",
       "last_changed_at": "2026-12-25T15:48:42.920719+00:00",
       "change_type": "new"
@@ -9474,18 +9318,6 @@
       "change_type": "new"
     },
     {
-      "id": "bf66dc3bd7799a2b0e8f",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Recruitment 2026 – Apply Online for 18 Chief Fire Officer, Instrumentation Technician Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMldQUy1lbzVqUWRyMWhnXzZRU3g2cjhuU2NaUEhnamdjS1diRlNKQnhrRzVLZlBON1B3YVFYOENMUUM5WEd6VlhrSXo3T3lnbDF4ZGlzTmNGSkJmeWFvRFdqak1KeFFIV0NLb0xUOE5peWx1WjR0bGVHWnV1Z3FWRG1ES3E5OVEtLUNmMC05ZkpmWFloQVVmd1NETWRGSG9GZWo5VVJ0N3k1NjM5NjZZUDFKdVZyX25tdTFCdWdHUnlIRG5RVkZ6Y0EwLVJDUG5GSURnYg?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-24T02:25:46.575080+00:00",
-      "first_seen_at": "2026-12-24T02:28:41.824197+00:00",
-      "last_changed_at": "2026-12-24T02:28:41.824197+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "4858818aba2c18cb72be",
       "source": "SMC Jobs Google News Discovery 2",
       "title": "SMC Honorary Super Speciality Consultant Recruitment 2026 – Apply Offline for 25 Posts - FreeJobAlert.Com",
@@ -9510,18 +9342,6 @@
       "change_type": "new"
     },
     {
-      "id": "b49b08794f2e103ada04",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Recruitment 2026 – Apply Online for 70 Deputy Town Planner, Assistant Town Planner Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNODJoaEE1V2hxd295eUJ6OXVlVFNuTG1XakFSMXVQazV1M0lvQ0tuRC0tUnhnZkRGM3dYZ2U3bHVrR0VzcEZzaWFsUmVqZGpYNU5NZGJCUUhMMGh0SDd0VklxdU5CNFBTQXRyVENGeUU1S3p5b3QxY1lOVUNxeGl3cnpmcTAwT1ZlN2RVZzRrbDZsbGJCNUZMd09td1l1d29weFhqNjRsWnlLMmpENlgwd2lUSllWN2M5S0d2UVhTa3NReUN4NHcwWFRSbkpna3dJ?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-16T14:54:59.337579+00:00",
-      "first_seen_at": "2026-12-16T14:57:54.178457+00:00",
-      "last_changed_at": "2026-12-16T14:57:54.178457+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "c75aed7d49fb402ffdb6",
       "source": "SMC Jobs Google News Discovery 2",
       "title": "SMC Recruitment 2026 – Apply Online for 18 Supervisor, Assistant Engineer and More Posts - FreeJobAlert.Com",
@@ -9531,66 +9351,6 @@
       "checked_at": "2026-12-16T03:39:02.636471+00:00",
       "first_seen_at": "2026-12-16T03:40:41.422198+00:00",
       "last_changed_at": "2026-12-16T03:40:41.422198+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "d71ea7f5b2a21e84e117",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Recruitment 2026 – Apply Online for 18 Supervisor, Assistant Engineer and More Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS0hRMk5ycnFZUE5FdnpvQWJIQnlqUVR6RGZUWDg5X1ZQRVBjdWRIODVxSTZOMTRlX0F2NUVOQnJLZW5fUUFxaWVDMXYyclZZNV9zTUFvVVlyNHd0MGQ5V1pQQ2labm5NSkhUNHd4bXY2S21vUWo0STFHUV9DWm9PandQOGhVZ1N4S1kzSDRLNGJKdXh4b1l1cVhFdmNfLU1UQUVYTDZlOGJQQ1FGWGlLVUcyNHpCX2ZDSF9jQnl4dGNzWENuXzRXOXpYMA?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-06T08:01:44.910268+00:00",
-      "first_seen_at": "2026-12-06T08:04:40.254006+00:00",
-      "last_changed_at": "2026-12-06T08:04:40.254006+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "b54dc0900cb977945dcd",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Sports Coach Recruitment 2026 - Apply Online - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOemxMMWd5U0cydmhkd1hZTy1qMkwwbWVpZmg2UU1CbUU3cWpnVlpIcmpjY3YtTjktcExwYTNtMTNnY1JHOHBPcjZlWmFpeGYwbmVSRWRtUEQ3RC1pdm9wRUoyNzY2Z2dsQjNkNjFhcmd3cG9JQ2ZLOU8xcDdmam9PMXJ0d2ZQUkZjUjE5VzBDNFpjeng0ZkRZ?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-04T19:10:29.172870+00:00",
-      "first_seen_at": "2026-12-04T19:13:24.313785+00:00",
-      "last_changed_at": "2026-12-04T19:13:24.313785+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "ac7993a7ee4ee650d2ae",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Honorary Super Speciality Consultant Recruitment 2026 – Apply Offline for 25 Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcHdxMEFpOGFmaG5PRFVxOUtHVmd0QnNjczkwTVR4Q3ZpNWZTZ1lJU3RmNXJJQjh4SlFjU1Q5Q2htWDRSc0tIcG9HVW4zNTJ1NzJTcWMtRzJVUTNmcDJMS01seC1TTkpTRE5HZGZXNTBIc2VlYUNiajVreC1Ba3BQa2w0Y1o5QUlSaU9URzZzZzVYbk5SME9lZjRyY3ZQMWhibFFMOU9EcmN6ZkVlLV9XWmVRQlNfLW8tek9qRkR0UnhCb0poRWZJSW5n?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-04T19:10:29.172870+00:00",
-      "first_seen_at": "2026-12-04T19:13:24.313785+00:00",
-      "last_changed_at": "2026-12-04T19:13:24.313785+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "6106f6194fc025722a74",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Biomedical Engineer Recruitment 2026 - Apply Online - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSVhnVGgtMF92cF80NkdYV1VwQ0NZdGlVSjdDMXhCNldOZUVoaWhnZTFnN2hscGdMR3RHMVRJbGRMbzNlTWF4Mmh3QWJ4LXNpUmM0Z3ZxbER0VTZ4dG11QURwa1E0dENnazRBczBRLUdUZWZUdmphUVg0eTRDdXZJVDJ6elhnd0ljR0JIdHpLWG1nbnhlT0taT1VqVjRVWDN1?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-04T19:10:29.172870+00:00",
-      "first_seen_at": "2026-12-04T19:13:24.313785+00:00",
-      "last_changed_at": "2026-12-04T19:13:24.313785+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "410f653b35a133b2333e",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Apprentice Recruitment 2026 Notification Out – Apply Online for Apprentice Posts - Careers360",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUViWkw0ZWZzSnBid3RRa1c5S0FfbERJdkc1MWthU0swODV5a18wRWllVHZpV00xNmZ5cnE0VTBucTRHNWRLYVNXcUIxWHoteGdBcnFtdERQSEJoSXdlOHliRm9ac0RyU1BMcFZ5cDg5NHRVMHAxTVhDd2JCZUZzNg?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-12-04T19:10:29.172870+00:00",
-      "first_seen_at": "2026-12-04T19:13:24.313785+00:00",
-      "last_changed_at": "2026-12-04T19:13:24.313785+00:00",
       "change_type": "new"
     },
     {
@@ -9618,18 +9378,6 @@
       "change_type": "new"
     },
     {
-      "id": "2c8aa0118bad92e39767",
-      "source": "SMC Google News Discovery",
-      "title": "Surat Municipal Corporation Recruitment 2026 - Apply Online for 10 Staff Nurse, Lab Technician Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT2xKQnBITE1BOVJvVk5XeC1XUWI2eFNnbFRUbjl4SzJEaTdvUmpMc25UeDQ3M2tlWjlpY3B0OER5MnRid0ozVmFxb2JFc2swdDY3OWxEd0R3VHFQRzVFdU9YQlRvWEJFZWZKSHZ6VXFMX3RRR3VCVUZNaDRwMld0dzlrdTJIOHpMdW1JdGpjS0YyNlowOXl1VXRTdENkdWcwYWNiQmZqb0ZDNF9IT1lScnc4MW00bmR4TE9GV1V4NzlIajBnNjN3UkVjMHZIWDQ5QmNkX2dUQzFoazg?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-11-20T17:13:22.428812+00:00",
-      "first_seen_at": "2026-11-20T17:16:16.120160+00:00",
-      "last_changed_at": "2026-11-20T17:16:16.120160+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "2c0715eb3622581431d9",
       "source": "SMC Jobs Google News Discovery 2",
       "title": "SMC Sports Coach Recruitment 2026 - Apply Online - FreeJobAlert.Com",
@@ -9639,18 +9387,6 @@
       "checked_at": "2026-10-28T23:28:28.541573+00:00",
       "first_seen_at": "2026-10-28T23:30:08.926855+00:00",
       "last_changed_at": "2026-10-28T23:30:08.926855+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "9899416373f49bbcad85",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Recruitment 2026 Out, Last Date To Apply Online for 120 Various Posts - Adda247",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsN2QxM3I1SmVJUVB4bnlNOFVqMHdTa2Y1U1pCVDNVd2d2T29xQzVtZDJSZk05VVBienJiVzJsWG9IZVhXVEFIOHFRMUNUQUZfTnVTY0RBbklNbUNVdmp4SjFSMGFJWUFZbUdfcjRkVUlzczBNQWZ1cg?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-10-26T21:47:44.751285+00:00",
-      "first_seen_at": "2026-10-26T21:50:31.951605+00:00",
-      "last_changed_at": "2026-10-26T21:50:31.951605+00:00",
       "change_type": "new"
     },
     {
@@ -9675,42 +9411,6 @@
       "checked_at": "2026-10-13T18:32:32.871635+00:00",
       "first_seen_at": "2026-10-13T18:34:10.802665+00:00",
       "last_changed_at": "2026-10-13T18:34:10.802665+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "9ef79088a731ea82b0e5",
-      "source": "SMC Google News Discovery",
-      "title": "SMC recruitment 2026 opens 1924 posts for clerks, engineers and medical officers; apply from April 1 - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNcjZtVkliamJmVl9kajM0cy01cTl3TWhzZE9xOFhPNTJpUTVubm5palBLV3Q0LW03YmNiR2REUS1uMmxqTWtRUHRIcGNwYVhrSEg2NWY0ZmV4bmdlM29jVkV3dUhacUNIa1h4YXBWNWg3LVFDSEt4czN0SzlDUHp5dmJxU1I4bThnM2tGbHJnWjhqcjAwTkFOOEVYVzNIWHhmN2hPQzA5QlFTWmpRODYyU0J1WEhsOHQwbElET2dXc1UxQ3VUcXlya0dYRFVaQ3liU2U1MVpraEtqUXUycmZBNkNiSFRWSU5UVWl0NkZQeWpMVEVDZ2NOUklVUWgycENvcjA2dUZn0gGLAkFVX3lxTE1aX1owakxkcWR4S3huSVRBZ0dfN2hlUDN5MDVicTdPLXJldk9Hc3Vsa2Z3WWV4WHRFV3lvaVlvNV9fTnp5YUE5V0JmRkFIbFE1YzAzWWdUZ1lVMHJTdkJQNEQxRXNRWkptdE5kVlpkZkQtYm95elpxNmlKUzNTTDdtSTNtMUhMNFM5aHowVGhwekpMby1lSHAtZnpIYzYzRWREZDN4dzI2RmRfTGMzWHhjSEV0eUZTeWNGZkZwcURyYWEwOFBfa0U2emFzMHZMeUVpbjhCamtBZzAxNnRUNmlPb3pDdXU1enJxekpYZGMzb09JaTh2WnkzUlJGYmtIVnJwdmxJU2hfd185Yw?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-10-13T18:31:24.644888+00:00",
-      "first_seen_at": "2026-10-13T18:34:10.802665+00:00",
-      "last_changed_at": "2026-10-13T18:34:10.802665+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "52cb48ad541dd884e638",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Recruitment 2026 Notification Out for 1924 Vacancies, Check Eligibility & Last Date - Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSE1aSEtES3VDWFRCanNHWThyZ2lNaGZlZkZleDVmbndoQTFUZ0NFQ0RfUlBsTnNTUlVwVVhReEZZcHg2RTIzR0VLWHFlUW1GR25tbGN2UFYtVzloOG1QSHd6UUZBSXd5OHZCYWVLZGxSbDlWTDZiZUlhN3daVHdKV3ptaEZUdzhoajU0WGNFZWJXN3NSNXFETmJYRDVjNGNtM3BmV0ZYd0E4THZnMm93R0c4SFdSY2xSem5mUW8yUi1JYkpkZDlGelZfUnIxVkdEQy00?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-10-12T08:03:51.053587+00:00",
-      "first_seen_at": "2026-10-12T08:06:38.599168+00:00",
-      "last_changed_at": "2026-10-12T08:06:38.599168+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "6e2719850fe5cc83e7d8",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Recruitment 2026 Out at suratmunicipal.gov.in - Apply online for 2,295 Clerk, Pharmacist, Engineer and More Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTUNFZzUwdlJyZ3JGQW9rVFc3TzZqNlhST1A1WG1CamJJdG5jSnNSWnh5MnFrVmpCaDNoZ1FMWHZiVWZSRGpVRU1TdTFHVllfZTdBOGdBLWRHMTFfZFBQb2gzaExUekVmcElBZUhtaldCZURvZEt5YjNGYmZyYm9Vb2tKRDNySDhmRmdqNktSdW9hNUQ1Q0tQcEtOaXVld2JHMjRCVUR3RXlKdWJrTWdSRUFaRkZKNHVySTF6Q1JGRFlMOExFWW1FVTJreUFwYmN6ejdmRnV0eEotSDg?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-10-11T07:16:58.534400+00:00",
-      "first_seen_at": "2026-10-11T07:19:45.516436+00:00",
-      "last_changed_at": "2026-10-11T07:19:45.516436+00:00",
       "change_type": "new"
     },
     {
@@ -9750,42 +9450,6 @@
       "change_type": "new"
     },
     {
-      "id": "53d6b2900cddbdc01d58",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Staff Nurse Vacancy 2026 Out, Check official PDF and Apply Online Link - Adda247",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wTkNTTnQwNlBKM0U3NUNLVnNwWGR0UnE0UG1RRXphWWNXNV9XQWU1Y0lJdGVTZzNUcS1jN1NtVnh1ZmFpcW5obDJFNjZkUDdvcWxIX095alM4SGZUcUhxRTU3NEtBWTJnYk8xT25HUDhqN3YtRUE?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-10-05T05:26:23.053540+00:00",
-      "first_seen_at": "2026-10-05T05:29:09.728243+00:00",
-      "last_changed_at": "2026-10-05T05:29:09.728243+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "bc4cda7f36eaf99e7990",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Recruitment 2026 Notification Out for 2295 Posts, Apply Online Last Date Today - Adda247",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWdpV3lWLU4tWHJEQko1MTZQa3ltdkN4OHEtbzBQM0VwMmNzM0FsVURNeEpGblJMdXFVLVhCQUZzVDl5TmtJcmRJX05JS0N3R2U5Y19qTUFDYnhtOFA3d3JxS19yS2FNRktBWWVXakF3VHpSWWpkLUtCWGg3V3plU3g2QVZhRXNndUkw?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-10-05T05:26:23.053540+00:00",
-      "first_seen_at": "2026-10-05T05:29:09.728243+00:00",
-      "last_changed_at": "2026-10-05T05:29:09.728243+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "ecff0914665ed82ecc01",
-      "source": "SMC Google News Discovery",
-      "title": "SMC recruitment 2026: Application window opens for over 1900 posts, check complete details here - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRjQ4R3NXSVhWSHlfZThkSXY0Wm81N0FSMXJUZlpFZ3E3bUtwV19ILW1GcDRBMVdqaGMzbzN5U0RORTh5TXd5N05PaVctdEFiNmdIYzBfdDZMX0drSUZjcnExc0UwWVpnRHdDVUJnNGVvMi1RUXpVSHBQUF9uUGI3Z2N1Y3VDaXA3RnN6Z2xhVWNXWTE3RE51T1VWSHgwVmxWYmlSekRUaVVja2JZN180M28xMTJrWHJYUzNZVjNzYk1YMUtyMl9MbWs2X244Mjg3S0NXQktiMUsteDNEOWlwWG1HNktmcWM1Mzh6SE5DLTFrWHlTeGRjYzFIbG83bEnSAYQCQVVfeXFMTjE2Qkw4djVRTkdzTmtPSkd3Vm1FVkJCNUFLbGRRdlF5RjF2MGVzVS1jbGhsb0ZHWVhCaGN5SEVQYUM3SnFvQzRJa3R5dUZneVdzQ0NwNVFKR2dibkRDWm9NSlVGZGpoNWdPTHpBa2YxdGwzcXQwbUZsSFBDenhVR1JCZ1ZlaHZKMEpnNGw5VjFleXhQOXJnQU1SNk1oVXpMNjhrQ3pVeW5YSmljOTJ2dXFQcE1nZUxfaDlKdENneGhLZnF0QWZrWHhSUTN3OG1KdFk3bGNrcW05d3hxcENJYzY1M3U0MGdwTXF5SnlEbThsaENyVEpkLVpDemxjUUozVkNwNXo?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-10-04T18:11:19.318862+00:00",
-      "first_seen_at": "2026-10-04T18:14:07.114209+00:00",
-      "last_changed_at": "2026-10-04T18:14:07.114209+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "5b2d9aa07477b4ea2ee7",
       "source": "SMC Google News Discovery",
       "title": "Sanitation workers demand permanent SMC jobs - The Times of India",
@@ -9810,18 +9474,6 @@
       "change_type": "new"
     },
     {
-      "id": "3411dd0a79ccaa0fac17",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Recruitment 2026: Notification, Vacancies, Application Process - PW",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pYnJyQnpDZ2Z4QUNqa1ZsYkNVRFF5YktPTXlWZzBtLVBXTFdXSm1GalVvX29EQlh1LWZkWUc2YnlGOXhZclk5WVlzWGhSTW5NX3dqWnpYQ0Q3VUhoU19CYWNR?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-10-03T16:39:37.421180+00:00",
-      "first_seen_at": "2026-10-03T16:42:23.857831+00:00",
-      "last_changed_at": "2026-10-03T16:42:23.857831+00:00",
-      "change_type": "new"
-    },
-    {
       "id": "da0be8c14852f3db3c44",
       "source": "SMC Jobs Google News Discovery 2",
       "title": "SMC Exam Date 2026 Out, Check Official Schedule for 2295 Clerk, MO & Other Posts - Career Power",
@@ -9829,18 +9481,6 @@
       "priority": "critical",
       "source_type": "discovery",
       "checked_at": "2026-10-03T12:37:01.647932+00:00",
-      "first_seen_at": "2026-10-03T12:38:39.820201+00:00",
-      "last_changed_at": "2026-10-03T12:38:39.820201+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "3582a361c4effaf3ea93",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Exam Date 2026 Out, Check Official Schedule for 2295 Clerk, MO & Other Posts - Career Power",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yenV5NjFkNHRtWVBTSUJaTEIwcHZJOFRRLVV5S05KREZueUJNR25wcEhXdU1pYkZjMGd3Um5wNE5uUGwwT0cwSkd0NXdDU3I5UFVtaHI0M0JXcDFwUWxpMGhR?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-10-03T12:35:53.105717+00:00",
       "first_seen_at": "2026-10-03T12:38:39.820201+00:00",
       "last_changed_at": "2026-10-03T12:38:39.820201+00:00",
       "change_type": "new"
@@ -9855,30 +9495,6 @@
       "checked_at": "2026-10-03T07:09:09.277455+00:00",
       "first_seen_at": "2026-10-03T07:10:46.405107+00:00",
       "last_changed_at": "2026-10-03T07:10:46.405107+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "785d3ea07d6d1ec0be65",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Apprentices Recruitment 2026 Notification Out - Apply Online for 1000 Posts - FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZFh5SWZ3RG1wUEZTUW1xQ0JJOUUzZERMMEFKaHdTS1JfUWFwdnZXT2NFYUJmbFQzeVhSRi11Y0dOeUEwUWloUGF4ZjNmc0ZiUjBDRjdVREtIajJIZDViR3ZWUjJsdjZjbndGdDE5bmlJNkY0YzhyZ3o4ZTBCX3QxX1p0S1lHVzdZNjREX0pnaUpaVF9DZUVQYmlJbWFsaURQUThiTGlPUjVSdw?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-10-03T07:08:00.179932+00:00",
-      "first_seen_at": "2026-10-03T07:10:46.405107+00:00",
-      "last_changed_at": "2026-10-03T07:10:46.405107+00:00",
-      "change_type": "new"
-    },
-    {
-      "id": "73c5473dbc182e57fe63",
-      "source": "SMC Google News Discovery",
-      "title": "SMC Syllabus 2026 and Exam Pattern for Clerk, Driver & More Posts - Career Power",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fQ09KUTlYdGdwMlJUejdzRTlXWkpFLWxNVWZrVldyS29uMmY1SVNfcGVPaVAxa1U5OHhTdGI3RWRKTlBKT19JNDhYRjBXSE4yRVFXSnR1cw?oc=5",
-      "priority": "critical",
-      "source_type": "discovery",
-      "checked_at": "2026-10-02T14:03:06.772623+00:00",
-      "first_seen_at": "2026-10-02T14:05:55.282042+00:00",
-      "last_changed_at": "2026-10-02T14:05:55.282042+00:00",
       "change_type": "new"
     },
     {
@@ -9954,5 +9570,5 @@
       "change_type": "unchanged"
     }
   ],
-  "updated_at": "2027-01-01T10:21:05.155170+00:00"
+  "updated_at": "2027-01-01T18:19:42.172372+00:00"
 }
