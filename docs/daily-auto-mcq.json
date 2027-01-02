@@ -1,19 +1,19 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "gk": [
     "Gir National Park is the only natural habitat of Asiatic lions.",
-    "Gujarat’s Sardar Sarovar Dam is on the Narmada river."
+    "Statue of Unity is the world’s tallest statue at 182 m, in Gujarat."
   ],
   "mcqs": [
     {
-      "q": "Lothal is associated with which civilization?",
+      "q": "Gir National Park is famous for?",
       "o": [
-        "Harappan",
-        "Mauryan",
-        "Gupta"
+        "Tigers",
+        "Asiatic Lions",
+        "Elephants"
       ],
-      "a": 0,
-      "topic": "History"
+      "a": 1,
+      "topic": "Gujarat GK"
     },
     {
       "q": "Which is the tallest statue in the world?",
@@ -26,14 +26,14 @@
       "topic": "Gujarat GK"
     },
     {
-      "q": "Gir National Park is famous for?",
+      "q": "Narmada river flows into which sea?",
       "o": [
-        "Tigers",
-        "Asiatic Lions",
-        "Elephants"
+        "Bay of Bengal",
+        "Arabian Sea",
+        "Red Sea"
       ],
       "a": 1,
-      "topic": "Gujarat GK"
+      "topic": "Geography"
     }
   ]
 }
