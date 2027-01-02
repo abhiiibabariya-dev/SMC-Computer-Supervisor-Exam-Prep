@@ -36,6 +36,11 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "source": "Gujarat Biotechnology Research Centre",
+      "url": "https://www.gbrc.gujarat.gov.in/WebCMS/Start/Announcement",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.gbrc.gujarat.gov.in'. (_ssl.c:1011)>"
+    },
+    {
       "source": "Gujarat Education Department",
       "url": "https://education.gujarat.gov.in",
       "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
@@ -96,7 +101,6 @@
   ],
   "successful_sources": [
     "Bhavnagar Municipal Corporation",
-    "Gujarat Biotechnology Research Centre",
     "Gujarat High Court Recruitment",
     "Gujarat Jobs Google News Discovery",
     "Gujarat Primary Education Recruitment",
@@ -109,5 +113,5 @@
   ],
   "smc_items": 32,
   "mode": "live_snapshot",
-  "updated_at": "2027-01-01T18:19:42.172372+00:00"
+  "updated_at": "2027-01-02T10:56:33.541105+00:00"
 }
